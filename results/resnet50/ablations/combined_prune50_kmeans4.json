@@ -1,0 +1,14 @@
+{
+  "ablation": "pruning + k-means",
+  "row": "combined_prune50_kmeans4",
+  "accuracy": 97.19,
+  "accuracy_no_recovery": 84.68,
+  "size_mb": 9.231728,
+  "compression_ratio": 10.217650260059655,
+  "weight_sparsity_pct": 50.0,
+  "baseline_seed": 0,
+  "cfg_hash": "a3ba4835c4",
+  "smoke": false,
+  "model": "resnet50",
+  "baseline_run_id": "54cfa16abbc44c14b272495d7c6b126e"
+}

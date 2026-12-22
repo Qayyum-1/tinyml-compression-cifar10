@@ -1,0 +1,472 @@
+{
+  "row": "int8_int",
+  "seed": 0,
+  "baseline_seed": 0,
+  "accuracy": 97.27,
+  "accuracy_drop_pp": 0.38000000000000966,
+  "accuracy_no_recovery": null,
+  "size_bytes": 23688237.0,
+  "size_mb": 23.688237,
+  "compression_ratio": 3.982000348949565,
+  "checks": {
+    "output_shape": [
+      256,
+      10
+    ],
+    "finite": true,
+    "max_abs_logit_diff": 3.4157485961914062,
+    "logit_cosine": 0.9963598847389221,
+    "fixed_batch_top1_agree_pct": 100.0,
+    "test_top1_agree_pct": 98.989999294281
+  },
+  "checkpoint": ".\\checkpoints\\resnet50\\s0\\int8_int.ts",
+  "checkpoint_kind": "torchscript",
+  "minutes": 14.92,
+  "note": "PyTorch x86/fbgemm INT8 kernels (int8 x int8 -> int32, requantize)",
+  "file_size_mb": 24.284388,
+  "qparams": [
+    {
+      "layer": "conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.2521550953388214,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0018403064459562302,
+      "w_scale_max": 0.01836317405104637
+    },
+    {
+      "layer": "layer1.0.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.1089809238910675,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0011098633985966444,
+      "w_scale_max": 0.014665991999208927
+    },
+    {
+      "layer": "layer1.0.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.15037105977535248,
+      "out_zero_point": 0,
+      "w_scale_min": 0.00025655250647105277,
+      "w_scale_max": 0.004343154840171337
+    },
+    {
+      "layer": "layer1.0.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.22149154543876648,
+      "out_zero_point": 67,
+      "w_scale_min": 1.1920928955078125e-07,
+      "w_scale_max": 0.013967681676149368
+    },
+    {
+      "layer": "layer1.0.downsample.0",
+      "type": "Conv2d",
+      "out_scale": 0.40034905076026917,
+      "out_zero_point": 82,
+      "w_scale_min": 1.1920928955078125e-07,
+      "w_scale_max": 0.016914386302232742
+    },
+    {
+      "layer": "layer1.1.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.10550221800804138,
+      "out_zero_point": 0,
+      "w_scale_min": 1.1920928955078125e-07,
+      "w_scale_max": 0.029706094413995743
+    },
+    {
+      "layer": "layer1.1.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.12606532871723175,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0012581207556650043,
+      "w_scale_max": 0.008289014920592308
+    },
+    {
+      "layer": "layer1.1.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.31726473569869995,
+      "out_zero_point": 92,
+      "w_scale_min": 1.4767419997951947e-06,
+      "w_scale_max": 0.015174098312854767
+    },
+    {
+      "layer": "layer1.2.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.08607926219701767,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0013015378499403596,
+      "w_scale_max": 0.017799580469727516
+    },
+    {
+      "layer": "layer1.2.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.08293604850769043,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0009582667844370008,
+      "w_scale_max": 0.008149942383170128
+    },
+    {
+      "layer": "layer1.2.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.2335657775402069,
+      "out_zero_point": 81,
+      "w_scale_min": 1.0037540505436482e-06,
+      "w_scale_max": 0.036972593516111374
+    },
+    {
+      "layer": "layer2.0.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.13184694945812225,
+      "out_zero_point": 0,
+      "w_scale_min": 0.00120411510579288,
+      "w_scale_max": 0.008001402951776981
+    },
+    {
+      "layer": "layer2.0.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.09307238459587097,
+      "out_zero_point": 0,
+      "w_scale_min": 0.000254718674113974,
+      "w_scale_max": 0.0021950742229819298
+    },
+    {
+      "layer": "layer2.0.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.18110091984272003,
+      "out_zero_point": 69,
+      "w_scale_min": 1.1920928955078125e-07,
+      "w_scale_max": 0.013937725685536861
+    },
+    {
+      "layer": "layer2.0.downsample.0",
+      "type": "Conv2d",
+      "out_scale": 0.20579996705055237,
+      "out_zero_point": 71,
+      "w_scale_min": 1.1920928955078125e-07,
+      "w_scale_max": 0.017974872142076492
+    },
+    {
+      "layer": "layer2.1.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.06477361172437668,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0003832739021163434,
+      "w_scale_max": 0.005146107170730829
+    },
+    {
+      "layer": "layer2.1.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.07215713709592819,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0007750408258289099,
+      "w_scale_max": 0.004799179267138243
+    },
+    {
+      "layer": "layer2.1.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.1976819932460785,
+      "out_zero_point": 83,
+      "w_scale_min": 3.5711468626686838e-06,
+      "w_scale_max": 0.019047755748033524
+    },
+    {
+      "layer": "layer2.2.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.05914255231618881,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0005692875129170716,
+      "w_scale_max": 0.005118150729686022
+    },
+    {
+      "layer": "layer2.2.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.07940170168876648,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0007041763747110963,
+      "w_scale_max": 0.010070951655507088
+    },
+    {
+      "layer": "layer2.2.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.15076260268688202,
+      "out_zero_point": 70,
+      "w_scale_min": 1.6716513755454798e-06,
+      "w_scale_max": 0.01548811700195074
+    },
+    {
+      "layer": "layer2.3.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.06934714317321777,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0005955335800535977,
+      "w_scale_max": 0.0034934489522129297
+    },
+    {
+      "layer": "layer2.3.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.09786571562290192,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0006502976757474244,
+      "w_scale_max": 0.005332579370588064
+    },
+    {
+      "layer": "layer2.3.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.16708187758922577,
+      "out_zero_point": 71,
+      "w_scale_min": 5.997997618578665e-07,
+      "w_scale_max": 0.017364205792546272
+    },
+    {
+      "layer": "layer3.0.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.1035303846001625,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0009561095503158867,
+      "w_scale_max": 0.007280111778527498
+    },
+    {
+      "layer": "layer3.0.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.06649365276098251,
+      "out_zero_point": 0,
+      "w_scale_min": 0.00028722648858092725,
+      "w_scale_max": 0.003367297351360321
+    },
+    {
+      "layer": "layer3.0.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.16849379241466522,
+      "out_zero_point": 61,
+      "w_scale_min": 2.1837381609657314e-06,
+      "w_scale_max": 0.009925858117640018
+    },
+    {
+      "layer": "layer3.0.downsample.0",
+      "type": "Conv2d",
+      "out_scale": 0.12445948272943497,
+      "out_zero_point": 67,
+      "w_scale_min": 3.062948599108495e-05,
+      "w_scale_max": 0.01030448917299509
+    },
+    {
+      "layer": "layer3.1.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.05482734367251396,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0002706623636186123,
+      "w_scale_max": 0.004726583603769541
+    },
+    {
+      "layer": "layer3.1.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.057894956320524216,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0005800266517326236,
+      "w_scale_max": 0.009321899153292179
+    },
+    {
+      "layer": "layer3.1.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.13575859367847443,
+      "out_zero_point": 72,
+      "w_scale_min": 9.821933417697437e-07,
+      "w_scale_max": 0.02027386613190174
+    },
+    {
+      "layer": "layer3.2.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.061797089874744415,
+      "out_zero_point": 0,
+      "w_scale_min": 0.00038137793308123946,
+      "w_scale_max": 0.003435850841924548
+    },
+    {
+      "layer": "layer3.2.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.080220527946949,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0008112706709653139,
+      "w_scale_max": 0.00999677274376154
+    },
+    {
+      "layer": "layer3.2.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.15946711599826813,
+      "out_zero_point": 69,
+      "w_scale_min": 1.8855143935070373e-06,
+      "w_scale_max": 0.0239576268941164
+    },
+    {
+      "layer": "layer3.3.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.17250174283981323,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0004872384888585657,
+      "w_scale_max": 0.004110995680093765
+    },
+    {
+      "layer": "layer3.3.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.2075122892856598,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0006687773275189102,
+      "w_scale_max": 0.009760215878486633
+    },
+    {
+      "layer": "layer3.3.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.3379569947719574,
+      "out_zero_point": 51,
+      "w_scale_min": 0.0002235559222754091,
+      "w_scale_max": 0.01838771626353264
+    },
+    {
+      "layer": "layer3.4.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.30621570348739624,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0004798249574378133,
+      "w_scale_max": 0.005048741120845079
+    },
+    {
+      "layer": "layer3.4.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.1999964416027069,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0007651516934856772,
+      "w_scale_max": 0.005975508131086826
+    },
+    {
+      "layer": "layer3.4.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.36605969071388245,
+      "out_zero_point": 84,
+      "w_scale_min": 2.663897703314433e-06,
+      "w_scale_max": 0.019066162407398224
+    },
+    {
+      "layer": "layer3.5.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.12301912158727646,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0005070928018540144,
+      "w_scale_max": 0.0035453143063932657
+    },
+    {
+      "layer": "layer3.5.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.09816434979438782,
+      "out_zero_point": 0,
+      "w_scale_min": 0.000763951800763607,
+      "w_scale_max": 0.005263784900307655
+    },
+    {
+      "layer": "layer3.5.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.2090839445590973,
+      "out_zero_point": 90,
+      "w_scale_min": 3.511144541334943e-06,
+      "w_scale_max": 0.011459044180810452
+    },
+    {
+      "layer": "layer4.0.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.08749908208847046,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0006904418696649373,
+      "w_scale_max": 0.006040170323103666
+    },
+    {
+      "layer": "layer4.0.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.07995865494012833,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0004255135136190802,
+      "w_scale_max": 0.0023856298066675663
+    },
+    {
+      "layer": "layer4.0.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.3248256742954254,
+      "out_zero_point": 66,
+      "w_scale_min": 0.00012303235416766256,
+      "w_scale_max": 0.012002808041870594
+    },
+    {
+      "layer": "layer4.0.downsample.0",
+      "type": "Conv2d",
+      "out_scale": 0.6195501089096069,
+      "out_zero_point": 66,
+      "w_scale_min": 0.0012478171847760677,
+      "w_scale_max": 0.017547903582453728
+    },
+    {
+      "layer": "layer4.1.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.18151794373989105,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0003354000800754875,
+      "w_scale_max": 0.0029541729018092155
+    },
+    {
+      "layer": "layer4.1.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.12700200080871582,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0006309137097559869,
+      "w_scale_max": 0.005950096528977156
+    },
+    {
+      "layer": "layer4.1.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.5434716939926147,
+      "out_zero_point": 56,
+      "w_scale_min": 0.0009748430456966162,
+      "w_scale_max": 0.022206800058484077
+    },
+    {
+      "layer": "layer4.2.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.24817010760307312,
+      "out_zero_point": 0,
+      "w_scale_min": 0.00020028471772093326,
+      "w_scale_max": 0.0031752856448292732
+    },
+    {
+      "layer": "layer4.2.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.0880020409822464,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0005723941721953452,
+      "w_scale_max": 0.008732407353818417
+    },
+    {
+      "layer": "layer4.2.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.4555948078632355,
+      "out_zero_point": 90,
+      "w_scale_min": 0.003141027642413974,
+      "w_scale_max": 0.03227432817220688
+    },
+    {
+      "layer": "fc",
+      "type": "Linear",
+      "out_scale": 0.2283371239900589,
+      "out_zero_point": 29,
+      "w_scale_min": 0.0015986583894118667,
+      "w_scale_max": 0.0037898982409387827
+    }
+  ],
+  "interpreter_check": {
+    "images": 100,
+    "top1_agree_pct": 100.0,
+    "max_abs_diff_lsb": 5.000001044151626
+  },
+  "cfg_hash": "a3ba4835c4",
+  "smoke": false,
+  "model": "resnet50",
+  "baseline_run_id": "54cfa16abbc44c14b272495d7c6b126e",
+  "latency_ms_cpu": 15.258299998095026,
+  "latency_threads": 4
+}

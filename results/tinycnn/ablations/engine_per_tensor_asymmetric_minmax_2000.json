@@ -1,0 +1,78 @@
+{
+  "ablation": "own engine weight scheme/calibration",
+  "row": "engine_per_tensor_asymmetric_minmax_2000",
+  "scheme": "per_tensor_asymmetric",
+  "method": "minmax",
+  "calib_images": 2000,
+  "accuracy": 75.36,
+  "storage_bytes": 137285,
+  "int_vs_sim_max_lsb": 0.0,
+  "qparam_table": [
+    {
+      "tensor": "input",
+      "scale": 0.00392156862745098,
+      "zero_point": 0
+    },
+    {
+      "tensor": "conv1 output",
+      "scale": 0.017765004027123544,
+      "zero_point": 0,
+      "weight_scheme": "per_tensor_asymmetric",
+      "weight_scale_min": 0.008766805424409755,
+      "weight_scale_max": 0.008766805424409755,
+      "weight_zero_point_min": 127,
+      "weight_zero_point_max": 127,
+      "M0_example": 2127824002,
+      "shift_example": 40,
+      "int32_bias_min": -28105,
+      "int32_bias_max": 21266
+    },
+    {
+      "tensor": "conv2 output",
+      "scale": 0.03703818227730545,
+      "zero_point": 0,
+      "weight_scheme": "per_tensor_asymmetric",
+      "weight_scale_min": 0.005957138070873186,
+      "weight_scale_max": 0.005957138070873186,
+      "weight_zero_point_min": 124,
+      "weight_zero_point_max": 124,
+      "M0_example": 1570808138,
+      "shift_example": 39,
+      "int32_bias_min": -4248,
+      "int32_bias_max": 11319
+    },
+    {
+      "tensor": "fc1 output",
+      "scale": 0.062057266983331416,
+      "zero_point": 0,
+      "weight_scheme": "per_tensor_asymmetric",
+      "weight_scale_min": 0.001961513769392874,
+      "weight_scale_max": 0.001961513769392874,
+      "weight_zero_point_min": 146,
+      "weight_zero_point_max": 146,
+      "M0_example": 1287206450,
+      "shift_example": 40,
+      "int32_bias_min": -1645,
+      "int32_bias_max": 4536
+    },
+    {
+      "tensor": "fc2 output",
+      "scale": 0.11795446358475031,
+      "zero_point": 110,
+      "weight_scheme": "per_tensor_asymmetric",
+      "weight_scale_min": 0.005441422555960861,
+      "weight_scale_max": 0.005441422555960861,
+      "weight_zero_point_min": 107,
+      "weight_zero_point_max": 107,
+      "M0_example": 1573839891,
+      "shift_example": 39,
+      "int32_bias_min": -1150,
+      "int32_bias_max": 1459
+    }
+  ],
+  "baseline_seed": 0,
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401"
+}

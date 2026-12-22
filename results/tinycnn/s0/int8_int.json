@@ -1,0 +1,152 @@
+{
+  "row": "int8_int",
+  "seed": 0,
+  "baseline_seed": 0,
+  "accuracy": 75.35,
+  "accuracy_drop_pp": 0.020000000000010232,
+  "accuracy_no_recovery": null,
+  "size_bytes": 137753,
+  "size_mb": 0.137753,
+  "compression_ratio": 3.97447605496795,
+  "checks": {
+    "output_shape": [
+      256,
+      10
+    ],
+    "finite": true,
+    "max_abs_logit_diff": 0.3501497507095337,
+    "logit_cosine": 0.999801754951477,
+    "fixed_batch_top1_agree_pct": 99.21875,
+    "test_top1_agree_pct": 99.08000230789185
+  },
+  "checkpoint": ".\\checkpoints\\tinycnn\\s0\\int8_engine_spec.pt",
+  "checkpoint_kind": "engine",
+  "minutes": 0.51,
+  "calibration": "min/max over 2000 validation images",
+  "weights": "per-channel symmetric int8, activations asymmetric uint8",
+  "qparam_table": [
+    {
+      "tensor": "input",
+      "scale": 0.00392156862745098,
+      "zero_point": 0
+    },
+    {
+      "tensor": "conv1 output",
+      "scale": 0.017765004027123544,
+      "zero_point": 0,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.0024970807428435077,
+      "weight_scale_max": 0.00883027136795164,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 1666151163,
+      "shift_example": 40,
+      "int32_bias_min": -42349,
+      "int32_bias_max": 54630
+    },
+    {
+      "tensor": "conv2 output",
+      "scale": 0.03703818227730545,
+      "zero_point": 0,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.001797969416370542,
+      "weight_scale_max": 0.006144630158041406,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 1620246995,
+      "shift_example": 39,
+      "int32_bias_min": -6683,
+      "int32_bias_max": 16803
+    },
+    {
+      "tensor": "fc1 output",
+      "scale": 0.062057266983331416,
+      "zero_point": 0,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.00013654674660033129,
+      "weight_scale_max": 0.0022540967764816885,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 1720432891,
+      "shift_example": 42,
+      "int32_bias_min": -3134,
+      "int32_bias_max": 7616
+    },
+    {
+      "tensor": "fc2 output",
+      "scale": 0.11795446358475031,
+      "zero_point": 110,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.003576004599023053,
+      "weight_scale_max": 0.006350858474340964,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 1170256376,
+      "shift_example": 39,
+      "int32_bias_min": -1189,
+      "int32_bias_max": 1801
+    }
+  ],
+  "int_vs_sim_max_lsb": 0.0,
+  "int_vs_sim_exact_pct": 100.0,
+  "error_vs_fp32": {
+    "mse": 0.004761360776296092,
+    "max_abs_err": 1.6261709624645757,
+    "sqnr_db": 34.09801959991455,
+    "cosine": 0.9998111953557829
+  },
+  "layer_sqnr_db": {
+    "conv1": 39.74719762802124,
+    "conv2": 33.60645055770874,
+    "fc1": 35.05227327346802,
+    "fc2": 34.12973165512085
+  },
+  "example": {
+    "label": 3,
+    "int8_output": [
+      80,
+      107,
+      97,
+      151,
+      105,
+      140,
+      109,
+      98,
+      128,
+      72
+    ],
+    "dequantized_logits": [
+      -3.5386339075425095,
+      -0.35386339075425094,
+      -1.533408026601754,
+      4.836133006974763,
+      -0.5897723179237515,
+      3.5386339075425095,
+      -0.11795446358475031,
+      -1.4154535630170038,
+      2.1231803445255055,
+      -4.482269616220512
+    ],
+    "fp32_logits": [
+      -3.4293642044067383,
+      -0.4950808584690094,
+      -1.3595621585845947,
+      4.952486515045166,
+      -0.50220787525177,
+      3.6567444801330566,
+      -0.10580027103424072,
+      -1.3858819007873535,
+      1.9555245637893677,
+      -4.641225814819336
+    ],
+    "output_scale": 0.11795446358475031,
+    "output_zero_point": 110
+  },
+  "accumulator_dtype": "int32",
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401",
+  "latency_ms_cpu": 1.3796499988529831,
+  "latency_threads": 4
+}

@@ -1,0 +1,13 @@
+{
+  "ablation": "INT8 granularity/calibration",
+  "row": "int8_perchannel_minmax_100",
+  "per_channel": true,
+  "observer": "minmax",
+  "calib_images": 100,
+  "accuracy": 75.23,
+  "baseline_seed": 0,
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401"
+}

@@ -1,0 +1,13 @@
+{
+  "key": {
+    "cfg_hash": "01cd3ab74b",
+    "smoke": false,
+    "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401"
+  },
+  "recovery": {
+    "mode": "lr_rewind",
+    "kd": false
+  },
+  "schedule_unstructured_75": "oneshot",
+  "schedule_structured_75": "oneshot"
+}

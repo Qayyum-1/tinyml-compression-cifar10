@@ -1,0 +1,950 @@
+2026-12-06 04:46:18 === tinycnn | device cuda | smoke=False | data {'train': 45000, 'val': 5000, 'test': 10000}
+2026-12-06 04:46:18 ##### stage baseline
+2026-12-06 04:46:18 [baseline s0] training 60 epochs
+2026-12-06 04:46:18   [fp32 s0] start val 10.52%
+2026-12-06 04:46:19   [fp32 s0] epoch 1/60 loss 2.0982 val 33.66% (0.8s)
+2026-12-06 04:46:20   [fp32 s0] epoch 2/60 loss 1.7662 val 41.54% (0.7s)
+2026-12-06 04:46:20   [fp32 s0] epoch 3/60 loss 1.5968 val 46.00% (0.7s)
+2026-12-06 04:46:21   [fp32 s0] epoch 4/60 loss 1.5048 val 48.54% (0.7s)
+2026-12-06 04:46:22   [fp32 s0] epoch 5/60 loss 1.4241 val 53.54% (0.7s)
+2026-12-06 04:46:22   [fp32 s0] epoch 6/60 loss 1.3586 val 53.34% (0.7s)
+2026-12-06 04:46:23   [fp32 s0] epoch 7/60 loss 1.2908 val 58.76% (0.7s)
+2026-12-06 04:46:24   [fp32 s0] epoch 8/60 loss 1.2374 val 57.18% (0.7s)
+2026-12-06 04:46:25   [fp32 s0] epoch 9/60 loss 1.2037 val 60.42% (0.7s)
+2026-12-06 04:46:25   [fp32 s0] epoch 10/60 loss 1.1542 val 62.72% (0.7s)
+2026-12-06 04:46:26   [fp32 s0] epoch 11/60 loss 1.1221 val 64.02% (0.7s)
+2026-12-06 04:46:27   [fp32 s0] epoch 12/60 loss 1.0972 val 65.18% (0.7s)
+2026-12-06 04:46:27   [fp32 s0] epoch 13/60 loss 1.0703 val 65.84% (0.7s)
+2026-12-06 04:46:28   [fp32 s0] epoch 14/60 loss 1.0507 val 64.32% (0.7s)
+2026-12-06 04:46:29   [fp32 s0] epoch 15/60 loss 1.0373 val 66.94% (0.6s)
+2026-12-06 04:46:30   [fp32 s0] epoch 16/60 loss 1.0199 val 68.10% (0.7s)
+2026-12-06 04:46:30   [fp32 s0] epoch 17/60 loss 0.9947 val 65.88% (0.7s)
+2026-12-06 04:46:31   [fp32 s0] epoch 18/60 loss 0.9805 val 68.04% (0.7s)
+2026-12-06 04:46:32   [fp32 s0] epoch 19/60 loss 0.9653 val 68.56% (0.7s)
+2026-12-06 04:46:32   [fp32 s0] epoch 20/60 loss 0.9522 val 68.38% (0.7s)
+2026-12-06 04:46:33   [fp32 s0] epoch 21/60 loss 0.9370 val 69.74% (0.7s)
+2026-12-06 04:46:34   [fp32 s0] epoch 22/60 loss 0.9238 val 69.42% (0.6s)
+2026-12-06 04:46:34   [fp32 s0] epoch 23/60 loss 0.9038 val 69.20% (0.7s)
+2026-12-06 04:46:35   [fp32 s0] epoch 24/60 loss 0.8998 val 70.12% (0.7s)
+2026-12-06 04:46:36   [fp32 s0] epoch 25/60 loss 0.8864 val 70.28% (0.7s)
+2026-12-06 04:46:36   [fp32 s0] epoch 26/60 loss 0.8741 val 71.36% (0.7s)
+2026-12-06 04:46:37   [fp32 s0] epoch 27/60 loss 0.8667 val 71.08% (0.7s)
+2026-12-06 04:46:38   [fp32 s0] epoch 28/60 loss 0.8575 val 71.46% (0.7s)
+2026-12-06 04:46:38   [fp32 s0] epoch 29/60 loss 0.8445 val 71.12% (0.7s)
+2026-12-06 04:46:39   [fp32 s0] epoch 30/60 loss 0.8485 val 70.90% (0.8s)
+2026-12-06 04:46:40   [fp32 s0] epoch 31/60 loss 0.8385 val 72.36% (0.7s)
+2026-12-06 04:46:41   [fp32 s0] epoch 32/60 loss 0.8246 val 71.78% (0.7s)
+2026-12-06 04:46:41   [fp32 s0] epoch 33/60 loss 0.8147 val 73.22% (0.6s)
+2026-12-06 04:46:42   [fp32 s0] epoch 34/60 loss 0.8091 val 73.00% (0.7s)
+2026-12-06 04:46:43   [fp32 s0] epoch 35/60 loss 0.8015 val 72.62% (0.7s)
+2026-12-06 04:46:43   [fp32 s0] epoch 36/60 loss 0.7921 val 73.10% (0.7s)
+2026-12-06 04:46:44   [fp32 s0] epoch 37/60 loss 0.7901 val 72.62% (0.7s)
+2026-12-06 04:46:45   [fp32 s0] epoch 38/60 loss 0.7836 val 72.90% (0.7s)
+2026-12-06 04:46:45   [fp32 s0] epoch 39/60 loss 0.7763 val 74.10% (0.7s)
+2026-12-06 04:46:46   [fp32 s0] epoch 40/60 loss 0.7747 val 74.02% (0.6s)
+2026-12-06 04:46:47   [fp32 s0] epoch 41/60 loss 0.7638 val 74.10% (0.7s)
+2026-12-06 04:46:47   [fp32 s0] epoch 42/60 loss 0.7585 val 74.26% (0.7s)
+2026-12-06 04:46:48   [fp32 s0] epoch 43/60 loss 0.7549 val 74.02% (0.7s)
+2026-12-06 04:46:49   [fp32 s0] epoch 44/60 loss 0.7487 val 74.74% (0.6s)
+2026-12-06 04:46:50   [fp32 s0] epoch 45/60 loss 0.7390 val 75.00% (0.7s)
+2026-12-06 04:46:50   [fp32 s0] epoch 46/60 loss 0.7388 val 74.82% (0.7s)
+2026-12-06 04:46:51   [fp32 s0] epoch 47/60 loss 0.7348 val 74.86% (0.7s)
+2026-12-06 04:46:52   [fp32 s0] epoch 48/60 loss 0.7339 val 75.18% (0.7s)
+2026-12-06 04:46:52   [fp32 s0] epoch 49/60 loss 0.7277 val 74.92% (0.7s)
+2026-12-06 04:46:53   [fp32 s0] epoch 50/60 loss 0.7228 val 75.28% (0.7s)
+2026-12-06 04:46:54   [fp32 s0] epoch 51/60 loss 0.7219 val 75.26% (0.7s)
+2026-12-06 04:46:54   [fp32 s0] epoch 52/60 loss 0.7163 val 75.64% (0.7s)
+2026-12-06 04:46:55   [fp32 s0] epoch 53/60 loss 0.7125 val 75.34% (0.8s)
+2026-12-06 04:46:56   [fp32 s0] epoch 54/60 loss 0.7163 val 75.32% (0.7s)
+2026-12-06 04:46:57   [fp32 s0] epoch 55/60 loss 0.7144 val 75.08% (0.7s)
+2026-12-06 04:46:57   [fp32 s0] epoch 56/60 loss 0.7133 val 75.40% (0.7s)
+2026-12-06 04:46:58   [fp32 s0] epoch 57/60 loss 0.7099 val 75.36% (0.7s)
+2026-12-06 04:46:59   [fp32 s0] epoch 58/60 loss 0.7088 val 75.40% (0.7s)
+2026-12-06 04:46:59   [fp32 s0] epoch 59/60 loss 0.7094 val 75.32% (0.7s)
+2026-12-06 04:47:00   [fp32 s0] epoch 60/60 loss 0.7066 val 75.36% (0.7s)
+2026-12-06 04:47:00   -> fp32 s0: acc 75.37% | size 0.5475 MB | 1.00x | agree 100.00%
+2026-12-06 04:47:00 [baseline s1] training 60 epochs
+2026-12-06 04:47:00   [fp32 s1] start val 10.88%
+2026-12-06 04:47:01   [fp32 s1] epoch 1/60 loss 2.0966 val 28.90% (0.7s)
+2026-12-06 04:47:02   [fp32 s1] epoch 2/60 loss 1.7647 val 42.24% (0.7s)
+2026-12-06 04:47:02   [fp32 s1] epoch 3/60 loss 1.5560 val 48.92% (0.7s)
+2026-12-06 04:47:03   [fp32 s1] epoch 4/60 loss 1.4525 val 51.88% (0.7s)
+2026-12-06 04:47:04   [fp32 s1] epoch 5/60 loss 1.3932 val 54.82% (0.7s)
+2026-12-06 04:47:04   [fp32 s1] epoch 6/60 loss 1.3165 val 57.70% (0.7s)
+2026-12-06 04:47:05   [fp32 s1] epoch 7/60 loss 1.2542 val 60.20% (0.7s)
+2026-12-06 04:47:06   [fp32 s1] epoch 8/60 loss 1.2017 val 60.72% (0.7s)
+2026-12-06 04:47:06   [fp32 s1] epoch 9/60 loss 1.1724 val 61.50% (0.6s)
+2026-12-06 04:47:07   [fp32 s1] epoch 10/60 loss 1.1370 val 61.92% (0.7s)
+2026-12-06 04:47:08   [fp32 s1] epoch 11/60 loss 1.1053 val 64.50% (0.7s)
+2026-12-06 04:47:08   [fp32 s1] epoch 12/60 loss 1.0777 val 64.76% (0.7s)
+2026-12-06 04:47:09   [fp32 s1] epoch 13/60 loss 1.0582 val 64.96% (0.7s)
+2026-12-06 04:47:10   [fp32 s1] epoch 14/60 loss 1.0423 val 64.64% (0.7s)
+2026-12-06 04:47:11   [fp32 s1] epoch 15/60 loss 1.0269 val 66.40% (0.7s)
+2026-12-06 04:47:11   [fp32 s1] epoch 16/60 loss 1.0194 val 65.16% (0.7s)
+2026-12-06 04:47:12   [fp32 s1] epoch 17/60 loss 0.9938 val 66.42% (0.8s)
+2026-12-06 04:47:13   [fp32 s1] epoch 18/60 loss 0.9818 val 66.76% (0.7s)
+2026-12-06 04:47:14   [fp32 s1] epoch 19/60 loss 0.9752 val 68.02% (0.6s)
+2026-12-06 04:47:14   [fp32 s1] epoch 20/60 loss 0.9666 val 67.50% (0.7s)
+2026-12-06 04:47:15   [fp32 s1] epoch 21/60 loss 0.9416 val 67.92% (0.6s)
+2026-12-06 04:47:16   [fp32 s1] epoch 22/60 loss 0.9357 val 69.58% (0.7s)
+2026-12-06 04:47:16   [fp32 s1] epoch 23/60 loss 0.9277 val 67.64% (0.7s)
+2026-12-06 04:47:17   [fp32 s1] epoch 24/60 loss 0.9189 val 69.04% (0.7s)
+2026-12-06 04:47:18   [fp32 s1] epoch 25/60 loss 0.9135 val 69.32% (0.7s)
+2026-12-06 04:47:18   [fp32 s1] epoch 26/60 loss 0.8973 val 69.02% (0.7s)
+2026-12-06 04:47:19   [fp32 s1] epoch 27/60 loss 0.8887 val 68.68% (0.7s)
+2026-12-06 04:47:20   [fp32 s1] epoch 28/60 loss 0.8768 val 70.14% (0.7s)
+2026-12-06 04:47:21   [fp32 s1] epoch 29/60 loss 0.8741 val 71.70% (0.7s)
+2026-12-06 04:47:21   [fp32 s1] epoch 30/60 loss 0.8629 val 70.52% (0.7s)
+2026-12-06 04:47:22   [fp32 s1] epoch 31/60 loss 0.8608 val 70.12% (0.7s)
+2026-12-06 04:47:23   [fp32 s1] epoch 32/60 loss 0.8506 val 70.82% (0.7s)
+2026-12-06 04:47:23   [fp32 s1] epoch 33/60 loss 0.8424 val 70.86% (0.7s)
+2026-12-06 04:47:24   [fp32 s1] epoch 34/60 loss 0.8402 val 69.64% (0.7s)
+2026-12-06 04:47:25   [fp32 s1] epoch 35/60 loss 0.8332 val 72.18% (0.7s)
+2026-12-06 04:47:25   [fp32 s1] epoch 36/60 loss 0.8284 val 72.52% (0.7s)
+2026-12-06 04:47:26   [fp32 s1] epoch 37/60 loss 0.8186 val 71.62% (0.7s)
+2026-12-06 04:47:27   [fp32 s1] epoch 38/60 loss 0.8174 val 72.26% (0.8s)
+2026-12-06 04:47:28   [fp32 s1] epoch 39/60 loss 0.8081 val 72.10% (0.7s)
+2026-12-06 04:47:29   [fp32 s1] epoch 40/60 loss 0.8009 val 72.56% (0.8s)
+2026-12-06 04:47:29   [fp32 s1] epoch 41/60 loss 0.7977 val 72.70% (0.7s)
+2026-12-06 04:47:30   [fp32 s1] epoch 42/60 loss 0.7922 val 72.38% (0.7s)
+2026-12-06 04:47:31   [fp32 s1] epoch 43/60 loss 0.7831 val 73.60% (0.7s)
+2026-12-06 04:47:31   [fp32 s1] epoch 44/60 loss 0.7814 val 73.46% (0.7s)
+2026-12-06 04:47:32   [fp32 s1] epoch 45/60 loss 0.7738 val 73.62% (0.7s)
+2026-12-06 04:47:33   [fp32 s1] epoch 46/60 loss 0.7726 val 73.26% (0.7s)
+2026-12-06 04:47:33   [fp32 s1] epoch 47/60 loss 0.7668 val 73.64% (0.7s)
+2026-12-06 04:47:34   [fp32 s1] epoch 48/60 loss 0.7639 val 73.84% (0.7s)
+2026-12-06 04:47:35   [fp32 s1] epoch 49/60 loss 0.7576 val 73.86% (0.7s)
+2026-12-06 04:47:35   [fp32 s1] epoch 50/60 loss 0.7555 val 73.94% (0.6s)
+2026-12-06 04:47:36   [fp32 s1] epoch 51/60 loss 0.7528 val 73.96% (0.7s)
+2026-12-06 04:47:37   [fp32 s1] epoch 52/60 loss 0.7497 val 73.80% (0.7s)
+2026-12-06 04:47:38   [fp32 s1] epoch 53/60 loss 0.7525 val 74.10% (0.7s)
+2026-12-06 04:47:38   [fp32 s1] epoch 54/60 loss 0.7506 val 74.16% (0.7s)
+2026-12-06 04:47:39   [fp32 s1] epoch 55/60 loss 0.7495 val 74.04% (0.7s)
+2026-12-06 04:47:40   [fp32 s1] epoch 56/60 loss 0.7443 val 74.04% (0.7s)
+2026-12-06 04:47:40   [fp32 s1] epoch 57/60 loss 0.7421 val 73.92% (0.8s)
+2026-12-06 04:47:41   [fp32 s1] epoch 58/60 loss 0.7400 val 74.06% (0.7s)
+2026-12-06 04:47:42   [fp32 s1] epoch 59/60 loss 0.7439 val 74.04% (0.7s)
+2026-12-06 04:47:43   [fp32 s1] epoch 60/60 loss 0.7411 val 74.00% (0.7s)
+2026-12-06 04:47:43   -> fp32 s1: acc 74.36% | size 0.5475 MB | 1.00x | agree 100.00%
+2026-12-06 04:47:43 [baseline s2] training 60 epochs
+2026-12-06 04:47:43   [fp32 s2] start val 10.28%
+2026-12-06 04:47:43   [fp32 s2] epoch 1/60 loss 2.1462 val 32.64% (0.7s)
+2026-12-06 04:47:44   [fp32 s2] epoch 2/60 loss 1.7875 val 41.60% (0.8s)
+2026-12-06 04:47:45   [fp32 s2] epoch 3/60 loss 1.5919 val 46.20% (0.7s)
+2026-12-06 04:47:46   [fp32 s2] epoch 4/60 loss 1.5002 val 51.20% (0.7s)
+2026-12-06 04:47:46   [fp32 s2] epoch 5/60 loss 1.4105 val 53.86% (0.7s)
+2026-12-06 04:47:47   [fp32 s2] epoch 6/60 loss 1.3387 val 54.88% (0.6s)
+2026-12-06 04:47:48   [fp32 s2] epoch 7/60 loss 1.2719 val 59.68% (0.7s)
+2026-12-06 04:47:48   [fp32 s2] epoch 8/60 loss 1.2195 val 60.60% (0.7s)
+2026-12-06 04:47:49   [fp32 s2] epoch 9/60 loss 1.1686 val 59.02% (0.7s)
+2026-12-06 04:47:50   [fp32 s2] epoch 10/60 loss 1.1343 val 64.90% (0.6s)
+2026-12-06 04:47:50   [fp32 s2] epoch 11/60 loss 1.0972 val 65.42% (0.7s)
+2026-12-06 04:47:51   [fp32 s2] epoch 12/60 loss 1.0650 val 65.48% (0.7s)
+2026-12-06 04:47:52   [fp32 s2] epoch 13/60 loss 1.0424 val 66.16% (0.6s)
+2026-12-06 04:47:52   [fp32 s2] epoch 14/60 loss 1.0246 val 66.96% (0.7s)
+2026-12-06 04:47:53   [fp32 s2] epoch 15/60 loss 1.0213 val 66.30% (0.7s)
+2026-12-06 04:47:54   [fp32 s2] epoch 16/60 loss 1.0002 val 66.96% (0.7s)
+2026-12-06 04:47:55   [fp32 s2] epoch 17/60 loss 0.9724 val 67.86% (0.7s)
+2026-12-06 04:47:55   [fp32 s2] epoch 18/60 loss 0.9623 val 68.32% (0.7s)
+2026-12-06 04:47:56   [fp32 s2] epoch 19/60 loss 0.9458 val 69.62% (0.7s)
+2026-12-06 04:47:57   [fp32 s2] epoch 20/60 loss 0.9285 val 67.84% (0.7s)
+2026-12-06 04:47:57   [fp32 s2] epoch 21/60 loss 0.9279 val 69.38% (0.7s)
+2026-12-06 04:47:58   [fp32 s2] epoch 22/60 loss 0.9050 val 69.98% (0.7s)
+2026-12-06 04:47:59   [fp32 s2] epoch 23/60 loss 0.8967 val 70.38% (0.7s)
+2026-12-06 04:48:00   [fp32 s2] epoch 24/60 loss 0.8922 val 70.64% (0.7s)
+2026-12-06 04:48:00   [fp32 s2] epoch 25/60 loss 0.8819 val 71.48% (0.7s)
+2026-12-06 04:48:01   [fp32 s2] epoch 26/60 loss 0.8691 val 70.22% (0.7s)
+2026-12-06 04:48:02   [fp32 s2] epoch 27/60 loss 0.8679 val 70.44% (0.7s)
+2026-12-06 04:48:02   [fp32 s2] epoch 28/60 loss 0.8465 val 72.18% (0.7s)
+2026-12-06 04:48:03   [fp32 s2] epoch 29/60 loss 0.8430 val 71.70% (0.7s)
+2026-12-06 04:48:04   [fp32 s2] epoch 30/60 loss 0.8400 val 72.54% (0.7s)
+2026-12-06 04:48:04   [fp32 s2] epoch 31/60 loss 0.8282 val 73.00% (0.7s)
+2026-12-06 04:48:05   [fp32 s2] epoch 32/60 loss 0.8250 val 72.84% (0.7s)
+2026-12-06 04:48:06   [fp32 s2] epoch 33/60 loss 0.8128 val 73.36% (0.7s)
+2026-12-06 04:48:07   [fp32 s2] epoch 34/60 loss 0.8046 val 73.08% (0.7s)
+2026-12-06 04:48:07   [fp32 s2] epoch 35/60 loss 0.8059 val 72.34% (0.7s)
+2026-12-06 04:48:08   [fp32 s2] epoch 36/60 loss 0.7965 val 73.74% (0.7s)
+2026-12-06 04:48:09   [fp32 s2] epoch 37/60 loss 0.7869 val 74.36% (0.7s)
+2026-12-06 04:48:09   [fp32 s2] epoch 38/60 loss 0.7788 val 74.32% (0.7s)
+2026-12-06 04:48:10   [fp32 s2] epoch 39/60 loss 0.7796 val 74.20% (0.7s)
+2026-12-06 04:48:11   [fp32 s2] epoch 40/60 loss 0.7754 val 74.08% (0.7s)
+2026-12-06 04:48:12   [fp32 s2] epoch 41/60 loss 0.7645 val 73.74% (0.7s)
+2026-12-06 04:48:12   [fp32 s2] epoch 42/60 loss 0.7578 val 74.24% (0.7s)
+2026-12-06 04:48:13   [fp32 s2] epoch 43/60 loss 0.7532 val 73.70% (0.7s)
+2026-12-06 04:48:14   [fp32 s2] epoch 44/60 loss 0.7510 val 74.78% (0.7s)
+2026-12-06 04:48:14   [fp32 s2] epoch 45/60 loss 0.7417 val 73.82% (0.7s)
+2026-12-06 04:48:15   [fp32 s2] epoch 46/60 loss 0.7473 val 75.18% (0.8s)
+2026-12-06 04:48:16   [fp32 s2] epoch 47/60 loss 0.7358 val 75.38% (0.8s)
+2026-12-06 04:48:17   [fp32 s2] epoch 48/60 loss 0.7324 val 75.34% (0.7s)
+2026-12-06 04:48:17   [fp32 s2] epoch 49/60 loss 0.7293 val 75.22% (0.7s)
+2026-12-06 04:48:18   [fp32 s2] epoch 50/60 loss 0.7285 val 75.52% (0.7s)
+2026-12-06 04:48:19   [fp32 s2] epoch 51/60 loss 0.7237 val 75.68% (0.7s)
+2026-12-06 04:48:19   [fp32 s2] epoch 52/60 loss 0.7198 val 75.66% (0.7s)
+2026-12-06 04:48:20   [fp32 s2] epoch 53/60 loss 0.7148 val 75.80% (0.7s)
+2026-12-06 04:48:21   [fp32 s2] epoch 54/60 loss 0.7171 val 75.82% (0.7s)
+2026-12-06 04:48:21   [fp32 s2] epoch 55/60 loss 0.7116 val 75.78% (0.7s)
+2026-12-06 04:48:22   [fp32 s2] epoch 56/60 loss 0.7128 val 75.56% (0.7s)
+2026-12-06 04:48:23   [fp32 s2] epoch 57/60 loss 0.7137 val 75.78% (0.7s)
+2026-12-06 04:48:24   [fp32 s2] epoch 58/60 loss 0.7105 val 75.82% (0.7s)
+2026-12-06 04:48:24   [fp32 s2] epoch 59/60 loss 0.7082 val 75.84% (0.7s)
+2026-12-06 04:48:25   [fp32 s2] epoch 60/60 loss 0.7056 val 75.86% (0.7s)
+2026-12-06 04:48:25   -> fp32 s2: acc 75.88% | size 0.5475 MB | 1.00x | agree 100.00%
+2026-12-06 04:48:25 ##### stage baseline done in 2.1 min
+2026-12-06 04:48:25 ##### stage select
+2026-12-06 04:48:25 [select] recovery_finetune_ce
+2026-12-06 04:48:25   [recovery_finetune_ce round 1/1] start val 75.34%
+2026-12-06 04:48:26   [recovery_finetune_ce round 1/1] epoch 1/15 loss 0.7302 val 74.70% (0.7s)
+2026-12-06 04:48:27   [recovery_finetune_ce round 1/1] epoch 2/15 loss 0.7271 val 74.70% (0.7s)
+2026-12-06 04:48:27   [recovery_finetune_ce round 1/1] epoch 3/15 loss 0.7260 val 74.96% (0.7s)
+2026-12-06 04:48:28   [recovery_finetune_ce round 1/1] epoch 4/15 loss 0.7237 val 74.46% (0.7s)
+2026-12-06 04:48:29   [recovery_finetune_ce round 1/1] epoch 5/15 loss 0.7252 val 74.04% (0.7s)
+2026-12-06 04:48:30   [recovery_finetune_ce round 1/1] epoch 6/15 loss 0.7270 val 74.90% (0.8s)
+2026-12-06 04:48:30   [recovery_finetune_ce round 1/1] epoch 7/15 loss 0.7243 val 75.14% (0.8s)
+2026-12-06 04:48:31   [recovery_finetune_ce round 1/1] epoch 8/15 loss 0.7205 val 75.08% (0.8s)
+2026-12-06 04:48:32   [recovery_finetune_ce round 1/1] epoch 9/15 loss 0.7265 val 74.48% (0.8s)
+2026-12-06 04:48:33   [recovery_finetune_ce round 1/1] epoch 10/15 loss 0.7184 val 74.82% (0.8s)
+2026-12-06 04:48:34   [recovery_finetune_ce round 1/1] epoch 11/15 loss 0.7231 val 75.06% (0.7s)
+2026-12-06 04:48:34   [recovery_finetune_ce round 1/1] epoch 12/15 loss 0.7164 val 74.92% (0.8s)
+2026-12-06 04:48:35   [recovery_finetune_ce round 1/1] epoch 13/15 loss 0.7183 val 75.34% (0.8s)
+2026-12-06 04:48:36   [recovery_finetune_ce round 1/1] epoch 14/15 loss 0.7177 val 75.60% (0.7s)
+2026-12-06 04:48:37   [recovery_finetune_ce round 1/1] epoch 15/15 loss 0.7204 val 74.82% (0.8s)
+2026-12-06 04:48:37     recovery_finetune_ce: val 75.60% test 75.63%
+2026-12-06 04:48:37 [select] recovery_finetune_kd
+2026-12-06 04:48:37   [recovery_finetune_kd round 1/1] start val 75.34%
+2026-12-06 04:48:38   [recovery_finetune_kd round 1/1] epoch 1/15 loss 0.0888 val 74.96% (1.0s)
+2026-12-06 04:48:39   [recovery_finetune_kd round 1/1] epoch 2/15 loss 0.0833 val 75.14% (1.0s)
+2026-12-06 04:48:40   [recovery_finetune_kd round 1/1] epoch 3/15 loss 0.0819 val 75.28% (1.0s)
+2026-12-06 04:48:41   [recovery_finetune_kd round 1/1] epoch 4/15 loss 0.0809 val 75.32% (1.0s)
+2026-12-06 04:48:42   [recovery_finetune_kd round 1/1] epoch 5/15 loss 0.0805 val 75.20% (1.0s)
+2026-12-06 04:48:43   [recovery_finetune_kd round 1/1] epoch 6/15 loss 0.0802 val 75.30% (1.1s)
+2026-12-06 04:48:44   [recovery_finetune_kd round 1/1] epoch 7/15 loss 0.0798 val 75.42% (1.0s)
+2026-12-06 04:48:45   [recovery_finetune_kd round 1/1] epoch 8/15 loss 0.0790 val 75.34% (1.0s)
+2026-12-06 04:48:46   [recovery_finetune_kd round 1/1] epoch 9/15 loss 0.0794 val 75.30% (1.0s)
+2026-12-06 04:48:47   [recovery_finetune_kd round 1/1] epoch 10/15 loss 0.0786 val 75.26% (1.1s)
+2026-12-06 04:48:48   [recovery_finetune_kd round 1/1] epoch 11/15 loss 0.0790 val 75.38% (1.1s)
+2026-12-06 04:48:50   [recovery_finetune_kd round 1/1] epoch 12/15 loss 0.0783 val 75.34% (1.0s)
+2026-12-06 04:48:51   [recovery_finetune_kd round 1/1] epoch 13/15 loss 0.0783 val 75.32% (1.0s)
+2026-12-06 04:48:52   [recovery_finetune_kd round 1/1] epoch 14/15 loss 0.0783 val 75.28% (1.0s)
+2026-12-06 04:48:53   [recovery_finetune_kd round 1/1] epoch 15/15 loss 0.0784 val 75.30% (1.0s)
+2026-12-06 04:48:53     recovery_finetune_kd: val 75.42% test 75.24%
+2026-12-06 04:48:53 [select] recovery_lr_rewind_ce
+2026-12-06 04:48:53   [recovery_lr_rewind_ce round 1/1] start val 75.34%
+2026-12-06 04:48:53   [recovery_lr_rewind_ce round 1/1] epoch 1/15 loss 0.8306 val 71.78% (0.7s)
+2026-12-06 04:48:54   [recovery_lr_rewind_ce round 1/1] epoch 2/15 loss 0.8226 val 72.44% (0.7s)
+2026-12-06 04:48:55   [recovery_lr_rewind_ce round 1/1] epoch 3/15 loss 0.8138 val 72.68% (0.7s)
+2026-12-06 04:48:56   [recovery_lr_rewind_ce round 1/1] epoch 4/15 loss 0.8036 val 71.58% (0.7s)
+2026-12-06 04:48:56   [recovery_lr_rewind_ce round 1/1] epoch 5/15 loss 0.7932 val 73.76% (0.7s)
+2026-12-06 04:48:57   [recovery_lr_rewind_ce round 1/1] epoch 6/15 loss 0.7837 val 73.30% (0.7s)
+2026-12-06 04:48:58   [recovery_lr_rewind_ce round 1/1] epoch 7/15 loss 0.7669 val 73.52% (0.7s)
+2026-12-06 04:48:59   [recovery_lr_rewind_ce round 1/1] epoch 8/15 loss 0.7488 val 74.06% (0.8s)
+2026-12-06 04:48:59   [recovery_lr_rewind_ce round 1/1] epoch 9/15 loss 0.7414 val 73.78% (0.7s)
+2026-12-06 04:49:00   [recovery_lr_rewind_ce round 1/1] epoch 10/15 loss 0.7232 val 74.80% (0.8s)
+2026-12-06 04:49:01   [recovery_lr_rewind_ce round 1/1] epoch 11/15 loss 0.7181 val 75.76% (0.8s)
+2026-12-06 04:49:02   [recovery_lr_rewind_ce round 1/1] epoch 12/15 loss 0.7037 val 75.74% (0.7s)
+2026-12-06 04:49:03   [recovery_lr_rewind_ce round 1/1] epoch 13/15 loss 0.6976 val 76.16% (0.8s)
+2026-12-06 04:49:03   [recovery_lr_rewind_ce round 1/1] epoch 14/15 loss 0.6936 val 76.10% (0.8s)
+2026-12-06 04:49:04   [recovery_lr_rewind_ce round 1/1] epoch 15/15 loss 0.6930 val 76.04% (0.8s)
+2026-12-06 04:49:04     recovery_lr_rewind_ce: val 76.16% test 75.69%
+2026-12-06 04:49:04 [select] recovery_lr_rewind_kd
+2026-12-06 04:49:04   [recovery_lr_rewind_kd round 1/1] start val 75.34%
+2026-12-06 04:49:05   [recovery_lr_rewind_kd round 1/1] epoch 1/15 loss 0.0858 val 75.40% (1.0s)
+2026-12-06 04:49:06   [recovery_lr_rewind_kd round 1/1] epoch 2/15 loss 0.0814 val 75.36% (1.0s)
+2026-12-06 04:49:08   [recovery_lr_rewind_kd round 1/1] epoch 3/15 loss 0.0808 val 75.50% (1.0s)
+2026-12-06 04:49:09   [recovery_lr_rewind_kd round 1/1] epoch 4/15 loss 0.0798 val 75.18% (1.0s)
+2026-12-06 04:49:10   [recovery_lr_rewind_kd round 1/1] epoch 5/15 loss 0.0792 val 75.28% (1.0s)
+2026-12-06 04:49:11   [recovery_lr_rewind_kd round 1/1] epoch 6/15 loss 0.0790 val 75.26% (1.0s)
+2026-12-06 04:49:12   [recovery_lr_rewind_kd round 1/1] epoch 7/15 loss 0.0786 val 75.14% (1.0s)
+2026-12-06 04:49:13   [recovery_lr_rewind_kd round 1/1] epoch 8/15 loss 0.0775 val 75.28% (1.0s)
+2026-12-06 04:49:14   [recovery_lr_rewind_kd round 1/1] epoch 9/15 loss 0.0778 val 75.38% (1.0s)
+2026-12-06 04:49:15   [recovery_lr_rewind_kd round 1/1] epoch 10/15 loss 0.0768 val 75.32% (1.0s)
+2026-12-06 04:49:16   [recovery_lr_rewind_kd round 1/1] epoch 11/15 loss 0.0772 val 75.38% (1.1s)
+2026-12-06 04:49:17   [recovery_lr_rewind_kd round 1/1] epoch 12/15 loss 0.0764 val 75.44% (1.0s)
+2026-12-06 04:49:18   [recovery_lr_rewind_kd round 1/1] epoch 13/15 loss 0.0764 val 75.42% (1.0s)
+2026-12-06 04:49:19   [recovery_lr_rewind_kd round 1/1] epoch 14/15 loss 0.0764 val 75.48% (1.1s)
+2026-12-06 04:49:20   [recovery_lr_rewind_kd round 1/1] epoch 15/15 loss 0.0766 val 75.46% (1.1s)
+2026-12-06 04:49:20     recovery_lr_rewind_kd: val 75.50% test 75.17%
+2026-12-06 04:49:20 [select] chosen on validation: {'mode': 'lr_rewind', 'kd': False}
+2026-12-06 04:49:20 ##### stage select done in 0.9 min
+2026-12-06 04:49:20 ##### stage prune
+2026-12-06 04:49:20 [prune s0] unstructured_25
+2026-12-06 04:49:20   [unstructured_25 oneshot round 1/1] start val 75.40%
+2026-12-06 04:49:21   [unstructured_25 oneshot round 1/1] epoch 1/15 loss 0.8403 val 71.62% (0.8s)
+2026-12-06 04:49:22   [unstructured_25 oneshot round 1/1] epoch 2/15 loss 0.8323 val 73.10% (0.8s)
+2026-12-06 04:49:22   [unstructured_25 oneshot round 1/1] epoch 3/15 loss 0.8202 val 71.32% (0.7s)
+2026-12-06 04:49:23   [unstructured_25 oneshot round 1/1] epoch 4/15 loss 0.8086 val 71.18% (0.8s)
+2026-12-06 04:49:24   [unstructured_25 oneshot round 1/1] epoch 5/15 loss 0.7986 val 73.26% (0.8s)
+2026-12-06 04:49:25   [unstructured_25 oneshot round 1/1] epoch 6/15 loss 0.7853 val 72.88% (0.7s)
+2026-12-06 04:49:26   [unstructured_25 oneshot round 1/1] epoch 7/15 loss 0.7680 val 72.74% (0.7s)
+2026-12-06 04:49:26   [unstructured_25 oneshot round 1/1] epoch 8/15 loss 0.7514 val 74.00% (0.7s)
+2026-12-06 04:49:27   [unstructured_25 oneshot round 1/1] epoch 9/15 loss 0.7402 val 73.82% (0.7s)
+2026-12-06 04:49:28   [unstructured_25 oneshot round 1/1] epoch 10/15 loss 0.7203 val 75.10% (0.8s)
+2026-12-06 04:49:29   [unstructured_25 oneshot round 1/1] epoch 11/15 loss 0.7151 val 75.66% (0.8s)
+2026-12-06 04:49:29   [unstructured_25 oneshot round 1/1] epoch 12/15 loss 0.6980 val 75.58% (0.7s)
+2026-12-06 04:49:30   [unstructured_25 oneshot round 1/1] epoch 13/15 loss 0.6919 val 76.26% (0.8s)
+2026-12-06 04:49:31   [unstructured_25 oneshot round 1/1] epoch 14/15 loss 0.6871 val 75.76% (0.7s)
+2026-12-06 04:49:32   [unstructured_25 oneshot round 1/1] epoch 15/15 loss 0.6855 val 75.82% (0.8s)
+2026-12-06 04:49:32     unstructured_25 oneshot: val 76.26%
+2026-12-06 04:49:32   -> unstructured_25 s0: acc 75.81% | size 0.4278 MB | 1.28x | agree 92.72%
+2026-12-06 04:49:32 [prune s0] unstructured_50
+2026-12-06 04:49:32   [unstructured_50 oneshot round 1/1] start val 75.34%
+2026-12-06 04:49:33   [unstructured_50 oneshot round 1/1] epoch 1/15 loss 0.8291 val 72.48% (0.8s)
+2026-12-06 04:49:33   [unstructured_50 oneshot round 1/1] epoch 2/15 loss 0.8217 val 72.42% (0.8s)
+2026-12-06 04:49:34   [unstructured_50 oneshot round 1/1] epoch 3/15 loss 0.8135 val 71.86% (0.7s)
+2026-12-06 04:49:35   [unstructured_50 oneshot round 1/1] epoch 4/15 loss 0.8033 val 71.70% (0.8s)
+2026-12-06 04:49:36   [unstructured_50 oneshot round 1/1] epoch 5/15 loss 0.7908 val 73.54% (0.8s)
+2026-12-06 04:49:37   [unstructured_50 oneshot round 1/1] epoch 6/15 loss 0.7819 val 72.92% (0.8s)
+2026-12-06 04:49:37   [unstructured_50 oneshot round 1/1] epoch 7/15 loss 0.7649 val 73.96% (0.7s)
+2026-12-06 04:49:38   [unstructured_50 oneshot round 1/1] epoch 8/15 loss 0.7493 val 74.18% (0.7s)
+2026-12-06 04:49:39   [unstructured_50 oneshot round 1/1] epoch 9/15 loss 0.7414 val 73.90% (0.7s)
+2026-12-06 04:49:40   [unstructured_50 oneshot round 1/1] epoch 10/15 loss 0.7229 val 75.14% (0.8s)
+2026-12-06 04:49:40   [unstructured_50 oneshot round 1/1] epoch 11/15 loss 0.7181 val 75.52% (0.7s)
+2026-12-06 04:49:41   [unstructured_50 oneshot round 1/1] epoch 12/15 loss 0.7030 val 76.02% (0.8s)
+2026-12-06 04:49:42   [unstructured_50 oneshot round 1/1] epoch 13/15 loss 0.6975 val 76.30% (0.8s)
+2026-12-06 04:49:43   [unstructured_50 oneshot round 1/1] epoch 14/15 loss 0.6931 val 76.06% (0.7s)
+2026-12-06 04:49:43   [unstructured_50 oneshot round 1/1] epoch 15/15 loss 0.6926 val 76.08% (0.8s)
+2026-12-06 04:49:43     unstructured_50 oneshot: val 76.30%
+2026-12-06 04:49:44   -> unstructured_50 s0: acc 75.83% | size 0.2911 MB | 1.88x | agree 93.14%
+2026-12-06 04:49:44 [prune s0] unstructured_75
+2026-12-06 04:49:44   [unstructured_75 oneshot round 1/1] start val 70.92%
+2026-12-06 04:49:44   [unstructured_75 oneshot round 1/1] epoch 1/15 loss 0.8527 val 72.22% (0.7s)
+2026-12-06 04:49:45   [unstructured_75 oneshot round 1/1] epoch 2/15 loss 0.8331 val 71.74% (0.7s)
+2026-12-06 04:49:46   [unstructured_75 oneshot round 1/1] epoch 3/15 loss 0.8187 val 72.28% (0.8s)
+2026-12-06 04:49:47   [unstructured_75 oneshot round 1/1] epoch 4/15 loss 0.8118 val 71.68% (0.8s)
+2026-12-06 04:49:47   [unstructured_75 oneshot round 1/1] epoch 5/15 loss 0.7998 val 73.54% (0.7s)
+2026-12-06 04:49:48   [unstructured_75 oneshot round 1/1] epoch 6/15 loss 0.7945 val 73.50% (0.8s)
+2026-12-06 04:49:49   [unstructured_75 oneshot round 1/1] epoch 7/15 loss 0.7772 val 73.24% (0.8s)
+2026-12-06 04:49:50   [unstructured_75 oneshot round 1/1] epoch 8/15 loss 0.7642 val 73.90% (0.7s)
+2026-12-06 04:49:50   [unstructured_75 oneshot round 1/1] epoch 9/15 loss 0.7605 val 72.42% (0.8s)
+2026-12-06 04:49:51   [unstructured_75 oneshot round 1/1] epoch 10/15 loss 0.7440 val 74.44% (0.9s)
+2026-12-06 04:49:52   [unstructured_75 oneshot round 1/1] epoch 11/15 loss 0.7404 val 74.72% (0.8s)
+2026-12-06 04:49:53   [unstructured_75 oneshot round 1/1] epoch 12/15 loss 0.7271 val 74.70% (0.8s)
+2026-12-06 04:49:54   [unstructured_75 oneshot round 1/1] epoch 13/15 loss 0.7217 val 75.10% (0.8s)
+2026-12-06 04:49:55   [unstructured_75 oneshot round 1/1] epoch 14/15 loss 0.7192 val 74.88% (0.7s)
+2026-12-06 04:49:55   [unstructured_75 oneshot round 1/1] epoch 15/15 loss 0.7191 val 74.96% (0.7s)
+2026-12-06 04:49:55     unstructured_75 oneshot: val 75.10%
+2026-12-06 04:49:55   [unstructured_75 iterative round 1/3] start val 75.30%
+2026-12-06 04:49:56   [unstructured_75 iterative round 1/3] epoch 1/5 loss 0.8318 val 72.82% (0.8s)
+2026-12-06 04:49:57   [unstructured_75 iterative round 1/3] epoch 2/5 loss 0.8076 val 73.64% (0.8s)
+2026-12-06 04:49:58   [unstructured_75 iterative round 1/3] epoch 3/5 loss 0.7731 val 74.58% (0.7s)
+2026-12-06 04:49:58   [unstructured_75 iterative round 1/3] epoch 4/5 loss 0.7345 val 74.70% (0.8s)
+2026-12-06 04:49:59   [unstructured_75 iterative round 1/3] epoch 5/5 loss 0.7155 val 75.06% (0.8s)
+2026-12-06 04:49:59   WARNING [unstructured_75 iterative round 1/3]: training never beat the starting validation accuracy (75.30%); kept the starting weights. Consider a lower learning rate.
+2026-12-06 04:49:59   [unstructured_75 iterative round 2/3] start val 74.50%
+2026-12-06 04:50:00   [unstructured_75 iterative round 2/3] epoch 1/5 loss 0.8232 val 72.14% (0.8s)
+2026-12-06 04:50:01   [unstructured_75 iterative round 2/3] epoch 2/5 loss 0.8103 val 73.26% (0.7s)
+2026-12-06 04:50:02   [unstructured_75 iterative round 2/3] epoch 3/5 loss 0.7740 val 74.04% (0.7s)
+2026-12-06 04:50:02   [unstructured_75 iterative round 2/3] epoch 4/5 loss 0.7387 val 74.72% (0.7s)
+2026-12-06 04:50:03   [unstructured_75 iterative round 2/3] epoch 5/5 loss 0.7229 val 75.32% (0.7s)
+2026-12-06 04:50:03   [unstructured_75 iterative round 3/3] start val 72.76%
+2026-12-06 04:50:04   [unstructured_75 iterative round 3/3] epoch 1/5 loss 0.7807 val 72.84% (0.8s)
+2026-12-06 04:50:05   [unstructured_75 iterative round 3/3] epoch 2/5 loss 0.7698 val 73.50% (0.8s)
+2026-12-06 04:50:05   [unstructured_75 iterative round 3/3] epoch 3/5 loss 0.7477 val 74.20% (0.8s)
+2026-12-06 04:50:06   [unstructured_75 iterative round 3/3] epoch 4/5 loss 0.7356 val 74.60% (0.7s)
+2026-12-06 04:50:07   [unstructured_75 iterative round 3/3] epoch 5/5 loss 0.7309 val 75.06% (0.8s)
+2026-12-06 04:50:07     unstructured_75 iterative: val 75.06%
+2026-12-06 04:50:07     chosen on validation: oneshot
+2026-12-06 04:50:07   -> unstructured_75 s0: acc 75.26% | size 0.1543 MB | 3.55x | agree 91.88%
+2026-12-06 04:50:07 [prune s0] structured_25
+2026-12-06 04:50:07   [structured_25 oneshot] start val 70.04%
+2026-12-06 04:50:08   [structured_25 oneshot] epoch 1/15 loss 0.9025 val 70.88% (0.8s)
+2026-12-06 04:50:09   [structured_25 oneshot] epoch 2/15 loss 0.8734 val 70.68% (0.7s)
+2026-12-06 04:50:10   [structured_25 oneshot] epoch 3/15 loss 0.8622 val 70.56% (0.6s)
+2026-12-06 04:50:10   [structured_25 oneshot] epoch 4/15 loss 0.8484 val 70.20% (0.7s)
+2026-12-06 04:50:11   [structured_25 oneshot] epoch 5/15 loss 0.8374 val 71.40% (0.7s)
+2026-12-06 04:50:12   [structured_25 oneshot] epoch 6/15 loss 0.8195 val 72.02% (0.7s)
+2026-12-06 04:50:12   [structured_25 oneshot] epoch 7/15 loss 0.8035 val 72.66% (0.7s)
+2026-12-06 04:50:13   [structured_25 oneshot] epoch 8/15 loss 0.7830 val 73.32% (0.7s)
+2026-12-06 04:50:14   [structured_25 oneshot] epoch 9/15 loss 0.7704 val 72.14% (0.7s)
+2026-12-06 04:50:14   [structured_25 oneshot] epoch 10/15 loss 0.7496 val 74.16% (0.7s)
+2026-12-06 04:50:15   [structured_25 oneshot] epoch 11/15 loss 0.7451 val 74.92% (0.7s)
+2026-12-06 04:50:16   [structured_25 oneshot] epoch 12/15 loss 0.7271 val 75.14% (0.7s)
+2026-12-06 04:50:16   [structured_25 oneshot] epoch 13/15 loss 0.7216 val 75.22% (0.7s)
+2026-12-06 04:50:17   [structured_25 oneshot] epoch 14/15 loss 0.7137 val 75.38% (0.7s)
+2026-12-06 04:50:18   [structured_25 oneshot] epoch 15/15 loss 0.7122 val 75.30% (0.7s)
+2026-12-06 04:50:18     structured_25 oneshot: val 75.38%
+2026-12-06 04:50:18   -> structured_25 s0: acc 75.49% | size 0.4125 MB | 1.33x | agree 90.54%
+2026-12-06 04:50:18 [prune s0] structured_50
+2026-12-06 04:50:18   [structured_50 oneshot] start val 51.54%
+2026-12-06 04:50:19   [structured_50 oneshot] epoch 1/15 loss 1.0308 val 69.44% (0.7s)
+2026-12-06 04:50:19   [structured_50 oneshot] epoch 2/15 loss 0.9534 val 70.42% (0.6s)
+2026-12-06 04:50:20   [structured_50 oneshot] epoch 3/15 loss 0.9335 val 69.74% (0.6s)
+2026-12-06 04:50:21   [structured_50 oneshot] epoch 4/15 loss 0.9162 val 69.78% (0.6s)
+2026-12-06 04:50:21   [structured_50 oneshot] epoch 5/15 loss 0.8950 val 70.14% (0.7s)
+2026-12-06 04:50:22   [structured_50 oneshot] epoch 6/15 loss 0.8802 val 70.02% (0.7s)
+2026-12-06 04:50:23   [structured_50 oneshot] epoch 7/15 loss 0.8672 val 70.86% (0.8s)
+2026-12-06 04:50:24   [structured_50 oneshot] epoch 8/15 loss 0.8451 val 70.92% (0.8s)
+2026-12-06 04:50:24   [structured_50 oneshot] epoch 9/15 loss 0.8333 val 71.46% (0.8s)
+2026-12-06 04:50:25   [structured_50 oneshot] epoch 10/15 loss 0.8125 val 72.36% (0.7s)
+2026-12-06 04:50:26   [structured_50 oneshot] epoch 11/15 loss 0.8075 val 73.14% (0.7s)
+2026-12-06 04:50:26   [structured_50 oneshot] epoch 12/15 loss 0.7889 val 73.56% (0.7s)
+2026-12-06 04:50:27   [structured_50 oneshot] epoch 13/15 loss 0.7826 val 73.90% (0.7s)
+2026-12-06 04:50:28   [structured_50 oneshot] epoch 14/15 loss 0.7778 val 73.98% (0.6s)
+2026-12-06 04:50:29   [structured_50 oneshot] epoch 15/15 loss 0.7779 val 74.24% (0.7s)
+2026-12-06 04:50:29     structured_50 oneshot: val 74.24%
+2026-12-06 04:50:29   -> structured_50 s0: acc 73.86% | size 0.2774 MB | 1.97x | agree 86.82%
+2026-12-06 04:50:29 [prune s0] structured_75
+2026-12-06 04:50:29   [structured_75 oneshot] start val 31.02%
+2026-12-06 04:50:29   [structured_75 oneshot] epoch 1/15 loss 1.2060 val 65.32% (0.7s)
+2026-12-06 04:50:30   [structured_75 oneshot] epoch 2/15 loss 1.0781 val 66.66% (0.6s)
+2026-12-06 04:50:31   [structured_75 oneshot] epoch 3/15 loss 1.0590 val 66.80% (0.6s)
+2026-12-06 04:50:31   [structured_75 oneshot] epoch 4/15 loss 1.0340 val 66.04% (0.6s)
+2026-12-06 04:50:32   [structured_75 oneshot] epoch 5/15 loss 1.0128 val 67.18% (0.6s)
+2026-12-06 04:50:33   [structured_75 oneshot] epoch 6/15 loss 1.0012 val 67.88% (0.6s)
+2026-12-06 04:50:33   [structured_75 oneshot] epoch 7/15 loss 0.9843 val 68.62% (0.7s)
+2026-12-06 04:50:34   [structured_75 oneshot] epoch 8/15 loss 0.9601 val 66.86% (0.6s)
+2026-12-06 04:50:35   [structured_75 oneshot] epoch 9/15 loss 0.9460 val 69.60% (0.6s)
+2026-12-06 04:50:35   [structured_75 oneshot] epoch 10/15 loss 0.9282 val 69.82% (0.6s)
+2026-12-06 04:50:36   [structured_75 oneshot] epoch 11/15 loss 0.9204 val 70.18% (0.6s)
+2026-12-06 04:50:36   [structured_75 oneshot] epoch 12/15 loss 0.9024 val 70.70% (0.7s)
+2026-12-06 04:50:37   [structured_75 oneshot] epoch 13/15 loss 0.8958 val 70.86% (0.6s)
+2026-12-06 04:50:38   [structured_75 oneshot] epoch 14/15 loss 0.8904 val 71.12% (0.7s)
+2026-12-06 04:50:38   [structured_75 oneshot] epoch 15/15 loss 0.8920 val 71.16% (0.7s)
+2026-12-06 04:50:38     structured_75 oneshot: val 71.16%
+2026-12-06 04:50:39   [structured_75 iterative round 1/3] start val 65.84%
+2026-12-06 04:50:39   [structured_75 iterative round 1/3] epoch 1/5 loss 0.9352 val 70.58% (0.8s)
+2026-12-06 04:50:40   [structured_75 iterative round 1/3] epoch 2/5 loss 0.8861 val 71.94% (0.7s)
+2026-12-06 04:50:41   [structured_75 iterative round 1/3] epoch 3/5 loss 0.8471 val 72.82% (0.6s)
+2026-12-06 04:50:42   [structured_75 iterative round 1/3] epoch 4/5 loss 0.7996 val 73.54% (0.7s)
+2026-12-06 04:50:42   [structured_75 iterative round 1/3] epoch 5/5 loss 0.7748 val 73.94% (0.7s)
+2026-12-06 04:50:42   [structured_75 iterative round 2/3] start val 56.36%
+2026-12-06 04:50:43   [structured_75 iterative round 2/3] epoch 1/5 loss 1.0142 val 69.08% (0.7s)
+2026-12-06 04:50:44   [structured_75 iterative round 2/3] epoch 2/5 loss 0.9442 val 69.56% (0.7s)
+2026-12-06 04:50:44   [structured_75 iterative round 2/3] epoch 3/5 loss 0.9071 val 70.92% (0.7s)
+2026-12-06 04:50:45   [structured_75 iterative round 2/3] epoch 4/5 loss 0.8697 val 71.08% (0.7s)
+2026-12-06 04:50:46   [structured_75 iterative round 2/3] epoch 5/5 loss 0.8478 val 71.62% (0.6s)
+2026-12-06 04:50:46   [structured_75 iterative round 3/3] start val 47.48%
+2026-12-06 04:50:46   [structured_75 iterative round 3/3] epoch 1/5 loss 1.0718 val 66.24% (0.6s)
+2026-12-06 04:50:47   [structured_75 iterative round 3/3] epoch 2/5 loss 1.0025 val 68.26% (0.6s)
+2026-12-06 04:50:48   [structured_75 iterative round 3/3] epoch 3/5 loss 0.9667 val 68.90% (0.7s)
+2026-12-06 04:50:48   [structured_75 iterative round 3/3] epoch 4/5 loss 0.9375 val 69.40% (0.6s)
+2026-12-06 04:50:49   [structured_75 iterative round 3/3] epoch 5/5 loss 0.9162 val 69.68% (0.6s)
+2026-12-06 04:50:49     structured_75 iterative: val 69.68%
+2026-12-06 04:50:49     chosen on validation: oneshot
+2026-12-06 04:50:49   -> structured_75 s0: acc 70.86% | size 0.1381 MB | 3.96x | agree 81.25%
+2026-12-06 04:50:49 [prune s1] unstructured_25
+2026-12-06 04:50:49   [unstructured_25 oneshot round 1/1] start val 74.06%
+2026-12-06 04:50:50   [unstructured_25 oneshot round 1/1] epoch 1/15 loss 0.8742 val 71.28% (0.8s)
+2026-12-06 04:50:51   [unstructured_25 oneshot round 1/1] epoch 2/15 loss 0.8636 val 71.52% (0.8s)
+2026-12-06 04:50:51   [unstructured_25 oneshot round 1/1] epoch 3/15 loss 0.8570 val 71.54% (0.7s)
+2026-12-06 04:50:52   [unstructured_25 oneshot round 1/1] epoch 4/15 loss 0.8365 val 71.52% (0.8s)
+2026-12-06 04:50:53   [unstructured_25 oneshot round 1/1] epoch 5/15 loss 0.8341 val 71.98% (0.7s)
+2026-12-06 04:50:54   [unstructured_25 oneshot round 1/1] epoch 6/15 loss 0.8161 val 72.40% (0.8s)
+2026-12-06 04:50:55   [unstructured_25 oneshot round 1/1] epoch 7/15 loss 0.7986 val 72.44% (0.8s)
+2026-12-06 04:50:55   [unstructured_25 oneshot round 1/1] epoch 8/15 loss 0.7882 val 73.50% (0.8s)
+2026-12-06 04:50:56   [unstructured_25 oneshot round 1/1] epoch 9/15 loss 0.7796 val 73.08% (0.9s)
+2026-12-06 04:50:57   [unstructured_25 oneshot round 1/1] epoch 10/15 loss 0.7562 val 74.12% (0.7s)
+2026-12-06 04:50:58   [unstructured_25 oneshot round 1/1] epoch 11/15 loss 0.7474 val 73.96% (0.7s)
+2026-12-06 04:50:59   [unstructured_25 oneshot round 1/1] epoch 12/15 loss 0.7341 val 74.20% (0.7s)
+2026-12-06 04:50:59   [unstructured_25 oneshot round 1/1] epoch 13/15 loss 0.7289 val 74.38% (0.8s)
+2026-12-06 04:51:00   [unstructured_25 oneshot round 1/1] epoch 14/15 loss 0.7232 val 74.90% (0.7s)
+2026-12-06 04:51:01   [unstructured_25 oneshot round 1/1] epoch 15/15 loss 0.7207 val 74.72% (0.7s)
+2026-12-06 04:51:01     unstructured_25 oneshot: val 74.90%
+2026-12-06 04:51:01   -> unstructured_25 s1: acc 74.95% | size 0.4278 MB | 1.28x | agree 93.41%
+2026-12-06 04:51:01 [prune s1] unstructured_50
+2026-12-06 04:51:01   [unstructured_50 oneshot round 1/1] start val 73.48%
+2026-12-06 04:51:02   [unstructured_50 oneshot round 1/1] epoch 1/15 loss 0.8626 val 71.34% (0.7s)
+2026-12-06 04:51:02   [unstructured_50 oneshot round 1/1] epoch 2/15 loss 0.8520 val 71.54% (0.7s)
+2026-12-06 04:51:03   [unstructured_50 oneshot round 1/1] epoch 3/15 loss 0.8443 val 71.74% (0.7s)
+2026-12-06 04:51:04   [unstructured_50 oneshot round 1/1] epoch 4/15 loss 0.8321 val 71.46% (0.8s)
+2026-12-06 04:51:05   [unstructured_50 oneshot round 1/1] epoch 5/15 loss 0.8260 val 72.12% (0.7s)
+2026-12-06 04:51:06   [unstructured_50 oneshot round 1/1] epoch 6/15 loss 0.8107 val 72.80% (0.7s)
+2026-12-06 04:51:06   [unstructured_50 oneshot round 1/1] epoch 7/15 loss 0.7963 val 72.88% (0.7s)
+2026-12-06 04:51:07   [unstructured_50 oneshot round 1/1] epoch 8/15 loss 0.7863 val 73.48% (0.7s)
+2026-12-06 04:51:08   [unstructured_50 oneshot round 1/1] epoch 9/15 loss 0.7785 val 72.86% (0.8s)
+2026-12-06 04:51:09   [unstructured_50 oneshot round 1/1] epoch 10/15 loss 0.7578 val 73.86% (0.8s)
+2026-12-06 04:51:09   [unstructured_50 oneshot round 1/1] epoch 11/15 loss 0.7507 val 74.08% (0.7s)
+2026-12-06 04:51:10   [unstructured_50 oneshot round 1/1] epoch 12/15 loss 0.7369 val 74.08% (0.7s)
+2026-12-06 04:51:11   [unstructured_50 oneshot round 1/1] epoch 13/15 loss 0.7333 val 74.54% (0.8s)
+2026-12-06 04:51:12   [unstructured_50 oneshot round 1/1] epoch 14/15 loss 0.7289 val 74.42% (0.8s)
+2026-12-06 04:51:13   [unstructured_50 oneshot round 1/1] epoch 15/15 loss 0.7264 val 74.62% (0.8s)
+2026-12-06 04:51:13     unstructured_50 oneshot: val 74.62%
+2026-12-06 04:51:13   -> unstructured_50 s1: acc 74.76% | size 0.2911 MB | 1.88x | agree 93.46%
+2026-12-06 04:51:13 [prune s1] unstructured_75
+2026-12-06 04:51:13   [unstructured_75 oneshot round 1/1] start val 68.34%
+2026-12-06 04:51:13   [unstructured_75 oneshot round 1/1] epoch 1/15 loss 0.8804 val 71.06% (0.8s)
+2026-12-06 04:51:14   [unstructured_75 oneshot round 1/1] epoch 2/15 loss 0.8603 val 71.70% (0.7s)
+2026-12-06 04:51:15   [unstructured_75 oneshot round 1/1] epoch 3/15 loss 0.8485 val 70.88% (0.8s)
+2026-12-06 04:51:16   [unstructured_75 oneshot round 1/1] epoch 4/15 loss 0.8363 val 70.12% (0.7s)
+2026-12-06 04:51:16   [unstructured_75 oneshot round 1/1] epoch 5/15 loss 0.8334 val 72.42% (0.7s)
+2026-12-06 04:51:17   [unstructured_75 oneshot round 1/1] epoch 6/15 loss 0.8214 val 72.18% (0.7s)
+2026-12-06 04:51:18   [unstructured_75 oneshot round 1/1] epoch 7/15 loss 0.8075 val 72.32% (0.8s)
+2026-12-06 04:51:19   [unstructured_75 oneshot round 1/1] epoch 8/15 loss 0.7979 val 73.12% (0.8s)
+2026-12-06 04:51:20   [unstructured_75 oneshot round 1/1] epoch 9/15 loss 0.7947 val 73.08% (0.8s)
+2026-12-06 04:51:20   [unstructured_75 oneshot round 1/1] epoch 10/15 loss 0.7769 val 73.76% (0.7s)
+2026-12-06 04:51:21   [unstructured_75 oneshot round 1/1] epoch 11/15 loss 0.7710 val 73.66% (0.8s)
+2026-12-06 04:51:22   [unstructured_75 oneshot round 1/1] epoch 12/15 loss 0.7584 val 73.58% (0.8s)
+2026-12-06 04:51:23   [unstructured_75 oneshot round 1/1] epoch 13/15 loss 0.7578 val 74.06% (0.8s)
+2026-12-06 04:51:23   [unstructured_75 oneshot round 1/1] epoch 14/15 loss 0.7524 val 74.30% (0.7s)
+2026-12-06 04:51:24   [unstructured_75 oneshot round 1/1] epoch 15/15 loss 0.7525 val 74.24% (0.7s)
+2026-12-06 04:51:24     unstructured_75 oneshot: val 74.30%
+2026-12-06 04:51:24   -> unstructured_75 s1: acc 74.32% | size 0.1543 MB | 3.55x | agree 91.83%
+2026-12-06 04:51:24 [prune s1] structured_25
+2026-12-06 04:51:24   [structured_25 oneshot] start val 68.90%
+2026-12-06 04:51:25   [structured_25 oneshot] epoch 1/15 loss 0.9204 val 70.86% (0.6s)
+2026-12-06 04:51:26   [structured_25 oneshot] epoch 2/15 loss 0.8955 val 69.82% (0.7s)
+2026-12-06 04:51:26   [structured_25 oneshot] epoch 3/15 loss 0.8834 val 70.94% (0.7s)
+2026-12-06 04:51:27   [structured_25 oneshot] epoch 4/15 loss 0.8682 val 70.76% (0.7s)
+2026-12-06 04:51:28   [structured_25 oneshot] epoch 5/15 loss 0.8551 val 71.44% (0.7s)
+2026-12-06 04:51:28   [structured_25 oneshot] epoch 6/15 loss 0.8425 val 71.76% (0.7s)
+2026-12-06 04:51:29   [structured_25 oneshot] epoch 7/15 loss 0.8236 val 71.58% (0.6s)
+2026-12-06 04:51:30   [structured_25 oneshot] epoch 8/15 loss 0.8131 val 72.62% (0.7s)
+2026-12-06 04:51:31   [structured_25 oneshot] epoch 9/15 loss 0.8047 val 72.54% (0.7s)
+2026-12-06 04:51:31   [structured_25 oneshot] epoch 10/15 loss 0.7803 val 72.94% (0.6s)
+2026-12-06 04:51:32   [structured_25 oneshot] epoch 11/15 loss 0.7693 val 73.14% (0.6s)
+2026-12-06 04:51:33   [structured_25 oneshot] epoch 12/15 loss 0.7547 val 73.98% (0.7s)
+2026-12-06 04:51:33   [structured_25 oneshot] epoch 13/15 loss 0.7495 val 74.00% (0.7s)
+2026-12-06 04:51:34   [structured_25 oneshot] epoch 14/15 loss 0.7446 val 74.14% (0.6s)
+2026-12-06 04:51:35   [structured_25 oneshot] epoch 15/15 loss 0.7411 val 74.14% (0.7s)
+2026-12-06 04:51:35     structured_25 oneshot: val 74.14%
+2026-12-06 04:51:35   -> structured_25 s1: acc 74.57% | size 0.4125 MB | 1.33x | agree 91.44%
+2026-12-06 04:51:35 [prune s1] structured_50
+2026-12-06 04:51:35   [structured_50 oneshot] start val 59.52%
+2026-12-06 04:51:35   [structured_50 oneshot] epoch 1/15 loss 1.0104 val 68.56% (0.6s)
+2026-12-06 04:51:36   [structured_50 oneshot] epoch 2/15 loss 0.9693 val 69.28% (0.6s)
+2026-12-06 04:51:37   [structured_50 oneshot] epoch 3/15 loss 0.9488 val 68.66% (0.6s)
+2026-12-06 04:51:37   [structured_50 oneshot] epoch 4/15 loss 0.9296 val 69.36% (0.6s)
+2026-12-06 04:51:38   [structured_50 oneshot] epoch 5/15 loss 0.9208 val 69.62% (0.6s)
+2026-12-06 04:51:38   [structured_50 oneshot] epoch 6/15 loss 0.9014 val 70.02% (0.7s)
+2026-12-06 04:51:39   [structured_50 oneshot] epoch 7/15 loss 0.8815 val 70.66% (0.7s)
+2026-12-06 04:51:40   [structured_50 oneshot] epoch 8/15 loss 0.8720 val 70.14% (0.7s)
+2026-12-06 04:51:40   [structured_50 oneshot] epoch 9/15 loss 0.8633 val 71.10% (0.6s)
+2026-12-06 04:51:41   [structured_50 oneshot] epoch 10/15 loss 0.8412 val 71.62% (0.6s)
+2026-12-06 04:51:42   [structured_50 oneshot] epoch 11/15 loss 0.8283 val 71.66% (0.6s)
+2026-12-06 04:51:42   [structured_50 oneshot] epoch 12/15 loss 0.8172 val 71.96% (0.7s)
+2026-12-06 04:51:43   [structured_50 oneshot] epoch 13/15 loss 0.8125 val 72.44% (0.7s)
+2026-12-06 04:51:44   [structured_50 oneshot] epoch 14/15 loss 0.8057 val 72.52% (0.7s)
+2026-12-06 04:51:45   [structured_50 oneshot] epoch 15/15 loss 0.8026 val 72.48% (0.7s)
+2026-12-06 04:51:45     structured_50 oneshot: val 72.52%
+2026-12-06 04:51:45   -> structured_50 s1: acc 73.10% | size 0.2774 MB | 1.97x | agree 87.72%
+2026-12-06 04:51:45 [prune s1] structured_75
+2026-12-06 04:51:45   [structured_75 oneshot] start val 30.28%
+2026-12-06 04:51:45   [structured_75 oneshot] epoch 1/15 loss 1.2644 val 62.54% (0.6s)
+2026-12-06 04:51:46   [structured_75 oneshot] epoch 2/15 loss 1.1318 val 63.22% (0.6s)
+2026-12-06 04:51:47   [structured_75 oneshot] epoch 3/15 loss 1.0946 val 62.72% (0.6s)
+2026-12-06 04:51:47   [structured_75 oneshot] epoch 4/15 loss 1.0699 val 64.28% (0.6s)
+2026-12-06 04:51:48   [structured_75 oneshot] epoch 5/15 loss 1.0615 val 64.70% (0.6s)
+2026-12-06 04:51:49   [structured_75 oneshot] epoch 6/15 loss 1.0388 val 66.66% (0.6s)
+2026-12-06 04:51:49   [structured_75 oneshot] epoch 7/15 loss 1.0196 val 66.50% (0.6s)
+2026-12-06 04:51:50   [structured_75 oneshot] epoch 8/15 loss 1.0057 val 65.92% (0.6s)
+2026-12-06 04:51:50   [structured_75 oneshot] epoch 9/15 loss 0.9961 val 67.00% (0.6s)
+2026-12-06 04:51:51   [structured_75 oneshot] epoch 10/15 loss 0.9771 val 67.20% (0.6s)
+2026-12-06 04:51:52   [structured_75 oneshot] epoch 11/15 loss 0.9629 val 67.48% (0.6s)
+2026-12-06 04:51:52   [structured_75 oneshot] epoch 12/15 loss 0.9516 val 67.96% (0.7s)
+2026-12-06 04:51:53   [structured_75 oneshot] epoch 13/15 loss 0.9466 val 68.60% (0.6s)
+2026-12-06 04:51:54   [structured_75 oneshot] epoch 14/15 loss 0.9384 val 68.66% (0.6s)
+2026-12-06 04:51:54   [structured_75 oneshot] epoch 15/15 loss 0.9366 val 68.50% (0.6s)
+2026-12-06 04:51:54     structured_75 oneshot: val 68.66%
+2026-12-06 04:51:54   -> structured_75 s1: acc 69.38% | size 0.1381 MB | 3.96x | agree 79.81%
+2026-12-06 04:51:54 [prune s2] unstructured_25
+2026-12-06 04:51:54   [unstructured_25 oneshot round 1/1] start val 75.64%
+2026-12-06 04:51:55   [unstructured_25 oneshot round 1/1] epoch 1/15 loss 0.8458 val 71.18% (0.7s)
+2026-12-06 04:51:56   [unstructured_25 oneshot round 1/1] epoch 2/15 loss 0.8392 val 70.86% (0.8s)
+2026-12-06 04:51:57   [unstructured_25 oneshot round 1/1] epoch 3/15 loss 0.8287 val 72.46% (0.7s)
+2026-12-06 04:51:57   [unstructured_25 oneshot round 1/1] epoch 4/15 loss 0.8105 val 74.06% (0.7s)
+2026-12-06 04:51:58   [unstructured_25 oneshot round 1/1] epoch 5/15 loss 0.8029 val 73.90% (0.8s)
+2026-12-06 04:51:59   [unstructured_25 oneshot round 1/1] epoch 6/15 loss 0.7920 val 72.46% (0.8s)
+2026-12-06 04:52:00   [unstructured_25 oneshot round 1/1] epoch 7/15 loss 0.7704 val 74.40% (0.8s)
+2026-12-06 04:52:01   [unstructured_25 oneshot round 1/1] epoch 8/15 loss 0.7589 val 74.18% (0.8s)
+2026-12-06 04:52:01   [unstructured_25 oneshot round 1/1] epoch 9/15 loss 0.7437 val 75.28% (0.7s)
+2026-12-06 04:52:02   [unstructured_25 oneshot round 1/1] epoch 10/15 loss 0.7305 val 75.22% (0.8s)
+2026-12-06 04:52:03   [unstructured_25 oneshot round 1/1] epoch 11/15 loss 0.7142 val 75.06% (0.7s)
+2026-12-06 04:52:04   [unstructured_25 oneshot round 1/1] epoch 12/15 loss 0.6980 val 76.08% (0.7s)
+2026-12-06 04:52:05   [unstructured_25 oneshot round 1/1] epoch 13/15 loss 0.6967 val 76.02% (0.7s)
+2026-12-06 04:52:05   [unstructured_25 oneshot round 1/1] epoch 14/15 loss 0.6890 val 76.20% (0.7s)
+2026-12-06 04:52:06   [unstructured_25 oneshot round 1/1] epoch 15/15 loss 0.6850 val 76.08% (0.8s)
+2026-12-06 04:52:06     unstructured_25 oneshot: val 76.20%
+2026-12-06 04:52:06   -> unstructured_25 s2: acc 75.94% | size 0.4278 MB | 1.28x | agree 93.25%
+2026-12-06 04:52:06 [prune s2] unstructured_50
+2026-12-06 04:52:06   [unstructured_50 oneshot round 1/1] start val 75.30%
+2026-12-06 04:52:07   [unstructured_50 oneshot round 1/1] epoch 1/15 loss 0.8395 val 70.78% (0.7s)
+2026-12-06 04:52:08   [unstructured_50 oneshot round 1/1] epoch 2/15 loss 0.8275 val 70.14% (0.8s)
+2026-12-06 04:52:08   [unstructured_50 oneshot round 1/1] epoch 3/15 loss 0.8207 val 72.48% (0.7s)
+2026-12-06 04:52:09   [unstructured_50 oneshot round 1/1] epoch 4/15 loss 0.8047 val 74.48% (0.7s)
+2026-12-06 04:52:10   [unstructured_50 oneshot round 1/1] epoch 5/15 loss 0.7977 val 73.96% (0.7s)
+2026-12-06 04:52:11   [unstructured_50 oneshot round 1/1] epoch 6/15 loss 0.7876 val 72.80% (0.7s)
+2026-12-06 04:52:11   [unstructured_50 oneshot round 1/1] epoch 7/15 loss 0.7680 val 74.72% (0.7s)
+2026-12-06 04:52:12   [unstructured_50 oneshot round 1/1] epoch 8/15 loss 0.7566 val 73.94% (0.8s)
+2026-12-06 04:52:13   [unstructured_50 oneshot round 1/1] epoch 9/15 loss 0.7442 val 74.96% (0.7s)
+2026-12-06 04:52:14   [unstructured_50 oneshot round 1/1] epoch 10/15 loss 0.7318 val 75.20% (0.8s)
+2026-12-06 04:52:15   [unstructured_50 oneshot round 1/1] epoch 11/15 loss 0.7179 val 75.20% (0.8s)
+2026-12-06 04:52:15   [unstructured_50 oneshot round 1/1] epoch 12/15 loss 0.7038 val 76.32% (0.8s)
+2026-12-06 04:52:16   [unstructured_50 oneshot round 1/1] epoch 13/15 loss 0.7023 val 76.26% (0.8s)
+2026-12-06 04:52:17   [unstructured_50 oneshot round 1/1] epoch 14/15 loss 0.6944 val 76.22% (0.7s)
+2026-12-06 04:52:18   [unstructured_50 oneshot round 1/1] epoch 15/15 loss 0.6927 val 76.06% (0.7s)
+2026-12-06 04:52:18     unstructured_50 oneshot: val 76.32%
+2026-12-06 04:52:18   -> unstructured_50 s2: acc 76.15% | size 0.2911 MB | 1.88x | agree 93.21%
+2026-12-06 04:52:18 [prune s2] unstructured_75
+2026-12-06 04:52:18   [unstructured_75 oneshot round 1/1] start val 71.12%
+2026-12-06 04:52:19   [unstructured_75 oneshot round 1/1] epoch 1/15 loss 0.8544 val 70.30% (0.7s)
+2026-12-06 04:52:19   [unstructured_75 oneshot round 1/1] epoch 2/15 loss 0.8373 val 72.02% (0.7s)
+2026-12-06 04:52:20   [unstructured_75 oneshot round 1/1] epoch 3/15 loss 0.8268 val 73.52% (0.7s)
+2026-12-06 04:52:21   [unstructured_75 oneshot round 1/1] epoch 4/15 loss 0.8110 val 74.30% (0.8s)
+2026-12-06 04:52:22   [unstructured_75 oneshot round 1/1] epoch 5/15 loss 0.8094 val 73.58% (0.7s)
+2026-12-06 04:52:22   [unstructured_75 oneshot round 1/1] epoch 6/15 loss 0.7983 val 72.94% (0.7s)
+2026-12-06 04:52:23   [unstructured_75 oneshot round 1/1] epoch 7/15 loss 0.7806 val 73.42% (0.7s)
+2026-12-06 04:52:24   [unstructured_75 oneshot round 1/1] epoch 8/15 loss 0.7713 val 73.96% (0.8s)
+2026-12-06 04:52:25   [unstructured_75 oneshot round 1/1] epoch 9/15 loss 0.7621 val 74.84% (0.7s)
+2026-12-06 04:52:25   [unstructured_75 oneshot round 1/1] epoch 10/15 loss 0.7545 val 74.98% (0.7s)
+2026-12-06 04:52:26   [unstructured_75 oneshot round 1/1] epoch 11/15 loss 0.7387 val 74.94% (0.7s)
+2026-12-06 04:52:27   [unstructured_75 oneshot round 1/1] epoch 12/15 loss 0.7282 val 75.14% (0.8s)
+2026-12-06 04:52:28   [unstructured_75 oneshot round 1/1] epoch 13/15 loss 0.7261 val 75.02% (0.7s)
+2026-12-06 04:52:28   [unstructured_75 oneshot round 1/1] epoch 14/15 loss 0.7219 val 75.42% (0.7s)
+2026-12-06 04:52:29   [unstructured_75 oneshot round 1/1] epoch 15/15 loss 0.7199 val 75.46% (0.7s)
+2026-12-06 04:52:29     unstructured_75 oneshot: val 75.46%
+2026-12-06 04:52:29   -> unstructured_75 s2: acc 75.66% | size 0.1543 MB | 3.55x | agree 92.98%
+2026-12-06 04:52:29 [prune s2] structured_25
+2026-12-06 04:52:29   [structured_25 oneshot] start val 71.36%
+2026-12-06 04:52:30   [structured_25 oneshot] epoch 1/15 loss 0.8880 val 68.44% (0.6s)
+2026-12-06 04:52:31   [structured_25 oneshot] epoch 2/15 loss 0.8672 val 71.04% (0.7s)
+2026-12-06 04:52:32   [structured_25 oneshot] epoch 3/15 loss 0.8532 val 71.62% (0.7s)
+2026-12-06 04:52:32   [structured_25 oneshot] epoch 4/15 loss 0.8387 val 72.38% (0.7s)
+2026-12-06 04:52:33   [structured_25 oneshot] epoch 5/15 loss 0.8307 val 73.40% (0.6s)
+2026-12-06 04:52:34   [structured_25 oneshot] epoch 6/15 loss 0.8175 val 71.30% (0.7s)
+2026-12-06 04:52:34   [structured_25 oneshot] epoch 7/15 loss 0.7983 val 73.76% (0.7s)
+2026-12-06 04:52:35   [structured_25 oneshot] epoch 8/15 loss 0.7841 val 73.20% (0.6s)
+2026-12-06 04:52:36   [structured_25 oneshot] epoch 9/15 loss 0.7661 val 74.66% (0.6s)
+2026-12-06 04:52:36   [structured_25 oneshot] epoch 10/15 loss 0.7524 val 74.68% (0.7s)
+2026-12-06 04:52:37   [structured_25 oneshot] epoch 11/15 loss 0.7365 val 74.80% (0.6s)
+2026-12-06 04:52:38   [structured_25 oneshot] epoch 12/15 loss 0.7211 val 75.72% (0.7s)
+2026-12-06 04:52:38   [structured_25 oneshot] epoch 13/15 loss 0.7176 val 75.76% (0.6s)
+2026-12-06 04:52:39   [structured_25 oneshot] epoch 14/15 loss 0.7083 val 75.98% (0.7s)
+2026-12-06 04:52:40   [structured_25 oneshot] epoch 15/15 loss 0.7064 val 76.02% (0.7s)
+2026-12-06 04:52:40     structured_25 oneshot: val 76.02%
+2026-12-06 04:52:40   -> structured_25 s2: acc 75.78% | size 0.4125 MB | 1.33x | agree 92.08%
+2026-12-06 04:52:40 [prune s2] structured_50
+2026-12-06 04:52:40   [structured_50 oneshot] start val 49.80%
+2026-12-06 04:52:40   [structured_50 oneshot] epoch 1/15 loss 1.0284 val 68.36% (0.7s)
+2026-12-06 04:52:41   [structured_50 oneshot] epoch 2/15 loss 0.9549 val 69.72% (0.6s)
+2026-12-06 04:52:42   [structured_50 oneshot] epoch 3/15 loss 0.9264 val 71.22% (0.6s)
+2026-12-06 04:52:42   [structured_50 oneshot] epoch 4/15 loss 0.9042 val 71.20% (0.6s)
+2026-12-06 04:52:43   [structured_50 oneshot] epoch 5/15 loss 0.8981 val 70.06% (0.6s)
+2026-12-06 04:52:44   [structured_50 oneshot] epoch 6/15 loss 0.8803 val 71.22% (0.6s)
+2026-12-06 04:52:44   [structured_50 oneshot] epoch 7/15 loss 0.8637 val 72.60% (0.6s)
+2026-12-06 04:52:45   [structured_50 oneshot] epoch 8/15 loss 0.8451 val 72.18% (0.6s)
+2026-12-06 04:52:46   [structured_50 oneshot] epoch 9/15 loss 0.8275 val 73.18% (0.6s)
+2026-12-06 04:52:46   [structured_50 oneshot] epoch 10/15 loss 0.8142 val 73.74% (0.6s)
+2026-12-06 04:52:47   [structured_50 oneshot] epoch 11/15 loss 0.7945 val 73.72% (0.7s)
+2026-12-06 04:52:48   [structured_50 oneshot] epoch 12/15 loss 0.7836 val 74.08% (0.7s)
+2026-12-06 04:52:48   [structured_50 oneshot] epoch 13/15 loss 0.7782 val 74.24% (0.7s)
+2026-12-06 04:52:49   [structured_50 oneshot] epoch 14/15 loss 0.7685 val 74.52% (0.6s)
+2026-12-06 04:52:50   [structured_50 oneshot] epoch 15/15 loss 0.7655 val 74.50% (0.6s)
+2026-12-06 04:52:50     structured_50 oneshot: val 74.52%
+2026-12-06 04:52:50   -> structured_50 s2: acc 74.44% | size 0.2774 MB | 1.97x | agree 87.57%
+2026-12-06 04:52:50 [prune s2] structured_75
+2026-12-06 04:52:50   [structured_75 oneshot] start val 24.04%
+2026-12-06 04:52:50   [structured_75 oneshot] epoch 1/15 loss 1.2931 val 61.68% (0.7s)
+2026-12-06 04:52:51   [structured_75 oneshot] epoch 2/15 loss 1.1575 val 62.42% (0.6s)
+2026-12-06 04:52:52   [structured_75 oneshot] epoch 3/15 loss 1.1240 val 64.68% (0.7s)
+2026-12-06 04:52:52   [structured_75 oneshot] epoch 4/15 loss 1.0822 val 66.06% (0.6s)
+2026-12-06 04:52:53   [structured_75 oneshot] epoch 5/15 loss 1.0562 val 66.18% (0.6s)
+2026-12-06 04:52:54   [structured_75 oneshot] epoch 6/15 loss 1.0442 val 66.56% (0.6s)
+2026-12-06 04:52:54   [structured_75 oneshot] epoch 7/15 loss 1.0243 val 67.56% (0.6s)
+2026-12-06 04:52:55   [structured_75 oneshot] epoch 8/15 loss 1.0002 val 67.40% (0.6s)
+2026-12-06 04:52:56   [structured_75 oneshot] epoch 9/15 loss 0.9822 val 68.22% (0.7s)
+2026-12-06 04:52:56   [structured_75 oneshot] epoch 10/15 loss 0.9657 val 68.52% (0.6s)
+2026-12-06 04:52:57   [structured_75 oneshot] epoch 11/15 loss 0.9472 val 68.54% (0.7s)
+2026-12-06 04:52:57   [structured_75 oneshot] epoch 12/15 loss 0.9338 val 69.26% (0.6s)
+2026-12-06 04:52:58   [structured_75 oneshot] epoch 13/15 loss 0.9287 val 69.54% (0.6s)
+2026-12-06 04:52:59   [structured_75 oneshot] epoch 14/15 loss 0.9200 val 69.58% (0.7s)
+2026-12-06 04:52:59   [structured_75 oneshot] epoch 15/15 loss 0.9198 val 69.78% (0.6s)
+2026-12-06 04:52:59     structured_75 oneshot: val 69.78%
+2026-12-06 04:52:59   -> structured_75 s2: acc 70.48% | size 0.1381 MB | 3.96x | agree 79.08%
+2026-12-06 04:52:59 ##### stage prune done in 3.7 min
+2026-12-06 04:52:59 ##### stage kmeans
+2026-12-06 04:52:59 [kmeans s0] kmeans_2
+2026-12-06 04:53:00   [kmeans_2] start val 22.80%
+2026-12-06 04:53:01   [kmeans_2] epoch 1/10 loss 1.3149 val 62.20% (1.3s)
+2026-12-06 04:53:02   [kmeans_2] epoch 2/10 loss 1.1472 val 62.56% (1.3s)
+2026-12-06 04:53:04   [kmeans_2] epoch 3/10 loss 1.1278 val 63.14% (1.4s)
+2026-12-06 04:53:05   [kmeans_2] epoch 4/10 loss 1.1091 val 63.16% (1.4s)
+2026-12-06 04:53:06   [kmeans_2] epoch 5/10 loss 1.1076 val 63.30% (1.3s)
+2026-12-06 04:53:08   [kmeans_2] epoch 6/10 loss 1.1056 val 63.60% (1.3s)
+2026-12-06 04:53:09   [kmeans_2] epoch 7/10 loss 1.0954 val 63.30% (1.3s)
+2026-12-06 04:53:10   [kmeans_2] epoch 8/10 loss 1.0903 val 63.30% (1.3s)
+2026-12-06 04:53:12   [kmeans_2] epoch 9/10 loss 1.0928 val 63.40% (1.3s)
+2026-12-06 04:53:13   [kmeans_2] epoch 10/10 loss 1.0873 val 63.38% (1.3s)
+2026-12-06 04:53:13   -> kmeans_2 s0: acc 63.98% | size 0.0347 MB | 15.76x | agree 72.78%
+2026-12-06 04:53:13 [kmeans s0] kmeans_4
+2026-12-06 04:53:13   [kmeans_4] start val 72.56%
+2026-12-06 04:53:14   [kmeans_4] epoch 1/10 loss 0.7496 val 74.10% (1.2s)
+2026-12-06 04:53:16   [kmeans_4] epoch 2/10 loss 0.7443 val 74.36% (1.3s)
+2026-12-06 04:53:17   [kmeans_4] epoch 3/10 loss 0.7419 val 74.22% (1.3s)
+2026-12-06 04:53:18   [kmeans_4] epoch 4/10 loss 0.7384 val 74.10% (1.3s)
+2026-12-06 04:53:20   [kmeans_4] epoch 5/10 loss 0.7361 val 73.46% (1.4s)
+2026-12-06 04:53:21   [kmeans_4] epoch 6/10 loss 0.7384 val 74.50% (1.3s)
+2026-12-06 04:53:22   [kmeans_4] epoch 7/10 loss 0.7339 val 75.16% (1.4s)
+2026-12-06 04:53:24   [kmeans_4] epoch 8/10 loss 0.7258 val 74.94% (1.3s)
+2026-12-06 04:53:25   [kmeans_4] epoch 9/10 loss 0.7317 val 74.78% (1.3s)
+2026-12-06 04:53:26   [kmeans_4] epoch 10/10 loss 0.7244 val 74.66% (1.3s)
+2026-12-06 04:53:26   -> kmeans_4 s0: acc 74.44% | size 0.0691 MB | 7.92x | agree 93.37%
+2026-12-06 04:53:26 [kmeans s0] kmeans_8
+2026-12-06 04:53:27   [kmeans_8] start val 75.62%
+2026-12-06 04:53:28   [kmeans_8] epoch 1/10 loss 0.7377 val 73.88% (1.3s)
+2026-12-06 04:53:29   [kmeans_8] epoch 2/10 loss 0.7368 val 74.88% (1.3s)
+2026-12-06 04:53:30   [kmeans_8] epoch 3/10 loss 0.7322 val 74.70% (1.3s)
+2026-12-06 04:53:32   [kmeans_8] epoch 4/10 loss 0.7250 val 74.58% (1.2s)
+2026-12-06 04:53:33   [kmeans_8] epoch 5/10 loss 0.7223 val 72.94% (1.3s)
+2026-12-06 04:53:34   [kmeans_8] epoch 6/10 loss 0.7216 val 75.04% (1.3s)
+2026-12-06 04:53:36   [kmeans_8] epoch 7/10 loss 0.7152 val 75.06% (1.4s)
+2026-12-06 04:53:37   [kmeans_8] epoch 8/10 loss 0.7068 val 75.14% (1.4s)
+2026-12-06 04:53:38   [kmeans_8] epoch 9/10 loss 0.7107 val 75.28% (1.3s)
+2026-12-06 04:53:40   [kmeans_8] epoch 10/10 loss 0.7030 val 75.18% (1.3s)
+2026-12-06 04:53:40   WARNING [kmeans_8]: training never beat the starting validation accuracy (75.62%); kept the starting weights. Consider a lower learning rate.
+2026-12-06 04:53:40   -> kmeans_8 s0: acc 75.45% | size 0.1413 MB | 3.87x | agree 99.20%
+2026-12-06 04:53:40 [kmeans s1] kmeans_2
+2026-12-06 04:53:40   [kmeans_2] start val 23.36%
+2026-12-06 04:53:41   [kmeans_2] epoch 1/10 loss 1.2771 val 59.40% (1.3s)
+2026-12-06 04:53:43   [kmeans_2] epoch 2/10 loss 1.1648 val 60.18% (1.3s)
+2026-12-06 04:53:44   [kmeans_2] epoch 3/10 loss 1.1500 val 60.54% (1.3s)
+2026-12-06 04:53:45   [kmeans_2] epoch 4/10 loss 1.1367 val 60.60% (1.3s)
+2026-12-06 04:53:47   [kmeans_2] epoch 5/10 loss 1.1354 val 60.68% (1.3s)
+2026-12-06 04:53:48   [kmeans_2] epoch 6/10 loss 1.1290 val 61.14% (1.3s)
+2026-12-06 04:53:49   [kmeans_2] epoch 7/10 loss 1.1290 val 60.92% (1.3s)
+2026-12-06 04:53:51   [kmeans_2] epoch 8/10 loss 1.1237 val 61.20% (1.4s)
+2026-12-06 04:53:52   [kmeans_2] epoch 9/10 loss 1.1256 val 61.00% (1.5s)
+2026-12-06 04:53:54   [kmeans_2] epoch 10/10 loss 1.1251 val 61.12% (1.3s)
+2026-12-06 04:53:54   -> kmeans_2 s1: acc 62.01% | size 0.0347 MB | 15.76x | agree 69.21%
+2026-12-06 04:53:54 [kmeans s1] kmeans_4
+2026-12-06 04:53:54   [kmeans_4] start val 64.08%
+2026-12-06 04:53:55   [kmeans_4] epoch 1/10 loss 0.8019 val 72.96% (1.3s)
+2026-12-06 04:53:56   [kmeans_4] epoch 2/10 loss 0.7802 val 73.22% (1.2s)
+2026-12-06 04:53:58   [kmeans_4] epoch 3/10 loss 0.7766 val 72.82% (1.2s)
+2026-12-06 04:53:59   [kmeans_4] epoch 4/10 loss 0.7744 val 73.16% (1.2s)
+2026-12-06 04:54:00   [kmeans_4] epoch 5/10 loss 0.7723 val 72.98% (1.3s)
+2026-12-06 04:54:01   [kmeans_4] epoch 6/10 loss 0.7674 val 73.14% (1.3s)
+2026-12-06 04:54:03   [kmeans_4] epoch 7/10 loss 0.7650 val 72.66% (1.3s)
+2026-12-06 04:54:04   [kmeans_4] epoch 8/10 loss 0.7653 val 73.04% (1.3s)
+2026-12-06 04:54:05   [kmeans_4] epoch 9/10 loss 0.7717 val 73.24% (1.3s)
+2026-12-06 04:54:07   [kmeans_4] epoch 10/10 loss 0.7650 val 73.18% (1.3s)
+2026-12-06 04:54:07   -> kmeans_4 s1: acc 73.90% | size 0.0691 MB | 7.92x | agree 92.65%
+2026-12-06 04:54:07 [kmeans s1] kmeans_8
+2026-12-06 04:54:07   [kmeans_8] start val 74.22%
+2026-12-06 04:54:08   [kmeans_8] epoch 1/10 loss 0.7721 val 72.42% (1.4s)
+2026-12-06 04:54:10   [kmeans_8] epoch 2/10 loss 0.7660 val 73.52% (1.3s)
+2026-12-06 04:54:11   [kmeans_8] epoch 3/10 loss 0.7593 val 73.34% (1.3s)
+2026-12-06 04:54:12   [kmeans_8] epoch 4/10 loss 0.7563 val 73.62% (1.3s)
+2026-12-06 04:54:14   [kmeans_8] epoch 5/10 loss 0.7521 val 73.46% (1.2s)
+2026-12-06 04:54:15   [kmeans_8] epoch 6/10 loss 0.7471 val 73.92% (1.3s)
+2026-12-06 04:54:16   [kmeans_8] epoch 7/10 loss 0.7416 val 73.60% (1.3s)
+2026-12-06 04:54:17   [kmeans_8] epoch 8/10 loss 0.7402 val 74.12% (1.3s)
+2026-12-06 04:54:19   [kmeans_8] epoch 9/10 loss 0.7464 val 74.06% (1.3s)
+2026-12-06 04:54:20   [kmeans_8] epoch 10/10 loss 0.7381 val 74.04% (1.3s)
+2026-12-06 04:54:20   WARNING [kmeans_8]: training never beat the starting validation accuracy (74.22%); kept the starting weights. Consider a lower learning rate.
+2026-12-06 04:54:20   -> kmeans_8 s1: acc 74.27% | size 0.1413 MB | 3.87x | agree 98.73%
+2026-12-06 04:54:20 [kmeans s2] kmeans_2
+2026-12-06 04:54:20   [kmeans_2] start val 46.18%
+2026-12-06 04:54:22   [kmeans_2] epoch 1/10 loss 1.1809 val 63.44% (1.2s)
+2026-12-06 04:54:23   [kmeans_2] epoch 2/10 loss 1.1133 val 63.22% (1.4s)
+2026-12-06 04:54:24   [kmeans_2] epoch 3/10 loss 1.1025 val 63.70% (1.4s)
+2026-12-06 04:54:26   [kmeans_2] epoch 4/10 loss 1.0912 val 64.28% (1.3s)
+2026-12-06 04:54:27   [kmeans_2] epoch 5/10 loss 1.0873 val 63.94% (1.3s)
+2026-12-06 04:54:28   [kmeans_2] epoch 6/10 loss 1.0889 val 64.24% (1.3s)
+2026-12-06 04:54:30   [kmeans_2] epoch 7/10 loss 1.0830 val 64.38% (1.3s)
+2026-12-06 04:54:31   [kmeans_2] epoch 8/10 loss 1.0844 val 64.48% (1.3s)
+2026-12-06 04:54:32   [kmeans_2] epoch 9/10 loss 1.0802 val 64.44% (1.3s)
+2026-12-06 04:54:34   [kmeans_2] epoch 10/10 loss 1.0708 val 64.18% (1.3s)
+2026-12-06 04:54:34   -> kmeans_2 s2: acc 64.42% | size 0.0347 MB | 15.76x | agree 72.85%
+2026-12-06 04:54:34 [kmeans s2] kmeans_4
+2026-12-06 04:54:34   [kmeans_4] start val 72.90%
+2026-12-06 04:54:35   [kmeans_4] epoch 1/10 loss 0.7477 val 74.66% (1.3s)
+2026-12-06 04:54:37   [kmeans_4] epoch 2/10 loss 0.7463 val 74.54% (1.3s)
+2026-12-06 04:54:38   [kmeans_4] epoch 3/10 loss 0.7395 val 74.56% (1.3s)
+2026-12-06 04:54:39   [kmeans_4] epoch 4/10 loss 0.7367 val 74.90% (1.4s)
+2026-12-06 04:54:41   [kmeans_4] epoch 5/10 loss 0.7367 val 74.34% (1.4s)
+2026-12-06 04:54:42   [kmeans_4] epoch 6/10 loss 0.7359 val 74.96% (1.3s)
+2026-12-06 04:54:43   [kmeans_4] epoch 7/10 loss 0.7339 val 74.84% (1.3s)
+2026-12-06 04:54:44   [kmeans_4] epoch 8/10 loss 0.7317 val 74.96% (1.2s)
+2026-12-06 04:54:46   [kmeans_4] epoch 9/10 loss 0.7281 val 74.86% (1.3s)
+2026-12-06 04:54:47   [kmeans_4] epoch 10/10 loss 0.7268 val 74.90% (1.3s)
+2026-12-06 04:54:47   -> kmeans_4 s2: acc 75.17% | size 0.0691 MB | 7.92x | agree 93.76%
+2026-12-06 04:54:47 [kmeans s2] kmeans_8
+2026-12-06 04:54:47   [kmeans_8] start val 75.92%
+2026-12-06 04:54:49   [kmeans_8] epoch 1/10 loss 0.7370 val 75.16% (1.3s)
+2026-12-06 04:54:50   [kmeans_8] epoch 2/10 loss 0.7339 val 74.78% (1.3s)
+2026-12-06 04:54:51   [kmeans_8] epoch 3/10 loss 0.7310 val 74.46% (1.3s)
+2026-12-06 04:54:53   [kmeans_8] epoch 4/10 loss 0.7269 val 75.06% (1.3s)
+2026-12-06 04:54:54   [kmeans_8] epoch 5/10 loss 0.7238 val 75.20% (1.3s)
+2026-12-06 04:54:56   [kmeans_8] epoch 6/10 loss 0.7202 val 75.44% (1.5s)
+2026-12-06 04:54:57   [kmeans_8] epoch 7/10 loss 0.7174 val 75.74% (1.4s)
+2026-12-06 04:54:58   [kmeans_8] epoch 8/10 loss 0.7128 val 75.64% (1.3s)
+2026-12-06 04:55:00   [kmeans_8] epoch 9/10 loss 0.7083 val 75.88% (1.3s)
+2026-12-06 04:55:01   [kmeans_8] epoch 10/10 loss 0.7073 val 75.86% (1.3s)
+2026-12-06 04:55:01   WARNING [kmeans_8]: training never beat the starting validation accuracy (75.92%); kept the starting weights. Consider a lower learning rate.
+2026-12-06 04:55:01   -> kmeans_8 s2: acc 75.99% | size 0.1413 MB | 3.87x | agree 98.99%
+2026-12-06 04:55:01 ##### stage kmeans done in 2.0 min
+2026-12-06 04:55:01 ##### stage int8
+2026-12-06 04:55:01 [int8 s0] int8_ptq
+2026-12-06 04:55:04   -> int8_ptq s0: acc 75.35% | size 0.1378 MB | 3.97x | agree 99.08%
+2026-12-06 04:55:04 [int8 s0] int8_int
+2026-12-06 04:55:34     integer vs simulation: max 0.0 LSB, exact 100.00%, SQNR 34.1 dB
+2026-12-06 04:55:34   -> int8_int s0: acc 75.35% | size 0.1378 MB | 3.97x | agree 99.08%
+2026-12-06 04:55:34 [int8 s0] PyTorch INT8 cross-check
+2026-12-06 04:55:38     our integer re-execution vs PyTorch INT8 kernels: {'images': 2000, 'top1_agree_pct': 99.80000257492065, 'max_abs_diff_lsb': 1.0000019014420474}
+2026-12-06 04:55:38   -> int8_fbgemm s0: acc 75.07% | size 0.1378 MB | 3.97x | agree 97.51%
+2026-12-06 04:55:38 [int8 s0] quantization-aware training
+2026-12-06 04:55:39   [int8_qat] start val 75.36%
+2026-12-06 04:55:40   [int8_qat] epoch 1/5 loss 0.7241 val 74.94% (1.3s)
+2026-12-06 04:55:41   [int8_qat] epoch 2/5 loss 0.7211 val 74.62% (1.2s)
+2026-12-06 04:55:42   [int8_qat] epoch 3/5 loss 0.7165 val 75.24% (1.2s)
+2026-12-06 04:55:44   [int8_qat] epoch 4/5 loss 0.7106 val 74.88% (1.3s)
+2026-12-06 04:55:45   [int8_qat] epoch 5/5 loss 0.7085 val 75.34% (1.2s)
+2026-12-06 04:55:45   WARNING [int8_qat]: training never beat the starting validation accuracy (75.36%); kept the starting weights. Consider a lower learning rate.
+2026-12-06 04:55:46   -> int8_qat s0: acc 75.31% | size 0.1378 MB | 3.97x | agree 97.49%
+2026-12-06 04:55:46 [int8 s1] int8_ptq
+2026-12-06 04:55:48   -> int8_ptq s1: acc 74.21% | size 0.1378 MB | 3.97x | agree 98.12%
+2026-12-06 04:55:48 [int8 s1] int8_int
+2026-12-06 04:56:20     integer vs simulation: max 0.0 LSB, exact 100.00%, SQNR 31.8 dB
+2026-12-06 04:56:20   -> int8_int s1: acc 74.21% | size 0.1378 MB | 3.97x | agree 98.12%
+2026-12-06 04:56:20 [int8 s1] PyTorch INT8 cross-check
+2026-12-06 04:56:24     our integer re-execution vs PyTorch INT8 kernels: {'images': 2000, 'top1_agree_pct': 99.55000281333923, 'max_abs_diff_lsb': 1.0000017355896238}
+2026-12-06 04:56:24   -> int8_fbgemm s1: acc 74.23% | size 0.1378 MB | 3.97x | agree 97.56%
+2026-12-06 04:56:24 [int8 s1] quantization-aware training
+2026-12-06 04:56:24   [int8_qat] start val 73.76%
+2026-12-06 04:56:26   [int8_qat] epoch 1/5 loss 0.7623 val 73.38% (1.3s)
+2026-12-06 04:56:27   [int8_qat] epoch 2/5 loss 0.7544 val 73.50% (1.2s)
+2026-12-06 04:56:28   [int8_qat] epoch 3/5 loss 0.7502 val 73.64% (1.2s)
+2026-12-06 04:56:29   [int8_qat] epoch 4/5 loss 0.7433 val 73.80% (1.3s)
+2026-12-06 04:56:31   [int8_qat] epoch 5/5 loss 0.7417 val 74.04% (1.3s)
+2026-12-06 04:56:31   -> int8_qat s1: acc 74.34% | size 0.1378 MB | 3.97x | agree 96.46%
+2026-12-06 04:56:31 [int8 s2] int8_ptq
+2026-12-06 04:56:34   -> int8_ptq s2: acc 75.82% | size 0.1378 MB | 3.97x | agree 98.41%
+2026-12-06 04:56:34 [int8 s2] int8_int
+2026-12-06 04:57:05     integer vs simulation: max 0.0 LSB, exact 100.00%, SQNR 33.5 dB
+2026-12-06 04:57:05   -> int8_int s2: acc 75.82% | size 0.1378 MB | 3.97x | agree 98.41%
+2026-12-06 04:57:05 [int8 s2] PyTorch INT8 cross-check
+2026-12-06 04:57:08     our integer re-execution vs PyTorch INT8 kernels: {'images': 2000, 'top1_agree_pct': 99.6999979019165, 'max_abs_diff_lsb': 1.0000016137588583}
+2026-12-06 04:57:08   -> int8_fbgemm s2: acc 75.77% | size 0.1378 MB | 3.97x | agree 97.47%
+2026-12-06 04:57:08 [int8 s2] quantization-aware training
+2026-12-06 04:57:09   [int8_qat] start val 75.66%
+2026-12-06 04:57:10   [int8_qat] epoch 1/5 loss 0.7243 val 75.44% (1.2s)
+2026-12-06 04:57:11   [int8_qat] epoch 2/5 loss 0.7228 val 75.52% (1.2s)
+2026-12-06 04:57:13   [int8_qat] epoch 3/5 loss 0.7190 val 75.62% (1.2s)
+2026-12-06 04:57:14   [int8_qat] epoch 4/5 loss 0.7097 val 75.54% (1.3s)
+2026-12-06 04:57:15   [int8_qat] epoch 5/5 loss 0.7087 val 75.64% (1.3s)
+2026-12-06 04:57:15   WARNING [int8_qat]: training never beat the starting validation accuracy (75.66%); kept the starting weights. Consider a lower learning rate.
+2026-12-06 04:57:16   -> int8_qat s2: acc 75.60% | size 0.1378 MB | 3.97x | agree 97.26%
+2026-12-06 04:57:16 ##### stage int8 done in 2.2 min
+2026-12-06 04:57:16 ##### stage ablations
+2026-12-06 04:57:16 [ablation] layerwise_50
+2026-12-06 04:57:16   [layerwise_50 round 1/1] start val 50.68%
+2026-12-06 04:57:17   [layerwise_50 round 1/1] epoch 1/15 loss 0.8590 val 72.76% (0.8s)
+2026-12-06 04:57:17   [layerwise_50 round 1/1] epoch 2/15 loss 0.8281 val 73.02% (0.8s)
+2026-12-06 04:57:18   [layerwise_50 round 1/1] epoch 3/15 loss 0.8199 val 72.32% (0.7s)
+2026-12-06 04:57:19   [layerwise_50 round 1/1] epoch 4/15 loss 0.8059 val 72.06% (0.8s)
+2026-12-06 04:57:20   [layerwise_50 round 1/1] epoch 5/15 loss 0.7962 val 73.60% (0.8s)
+2026-12-06 04:57:21   [layerwise_50 round 1/1] epoch 6/15 loss 0.7848 val 72.96% (0.8s)
+2026-12-06 04:57:21   [layerwise_50 round 1/1] epoch 7/15 loss 0.7717 val 73.38% (0.8s)
+2026-12-06 04:57:22   [layerwise_50 round 1/1] epoch 8/15 loss 0.7554 val 74.20% (0.8s)
+2026-12-06 04:57:23   [layerwise_50 round 1/1] epoch 9/15 loss 0.7495 val 73.50% (0.8s)
+2026-12-06 04:57:24   [layerwise_50 round 1/1] epoch 10/15 loss 0.7347 val 74.34% (0.8s)
+2026-12-06 04:57:25   [layerwise_50 round 1/1] epoch 11/15 loss 0.7307 val 74.98% (0.8s)
+2026-12-06 04:57:25   [layerwise_50 round 1/1] epoch 12/15 loss 0.7170 val 75.06% (0.7s)
+2026-12-06 04:57:26   [layerwise_50 round 1/1] epoch 13/15 loss 0.7112 val 75.28% (0.8s)
+2026-12-06 04:57:27   [layerwise_50 round 1/1] epoch 14/15 loss 0.7070 val 75.28% (0.7s)
+2026-12-06 04:57:28   [layerwise_50 round 1/1] epoch 15/15 loss 0.7073 val 75.26% (0.8s)
+2026-12-06 04:57:28 [ablation] layerwise_75
+2026-12-06 04:57:28   [layerwise_75 round 1/1] start val 16.82%
+2026-12-06 04:57:29   [layerwise_75 round 1/1] epoch 1/15 loss 1.2109 val 68.08% (0.8s)
+2026-12-06 04:57:29   [layerwise_75 round 1/1] epoch 2/15 loss 0.9598 val 70.04% (0.7s)
+2026-12-06 04:57:30   [layerwise_75 round 1/1] epoch 3/15 loss 0.9210 val 69.62% (0.8s)
+2026-12-06 04:57:31   [layerwise_75 round 1/1] epoch 4/15 loss 0.8959 val 70.54% (0.8s)
+2026-12-06 04:57:32   [layerwise_75 round 1/1] epoch 5/15 loss 0.8863 val 71.06% (0.7s)
+2026-12-06 04:57:32   [layerwise_75 round 1/1] epoch 6/15 loss 0.8727 val 70.88% (0.8s)
+2026-12-06 04:57:33   [layerwise_75 round 1/1] epoch 7/15 loss 0.8561 val 71.38% (0.7s)
+2026-12-06 04:57:34   [layerwise_75 round 1/1] epoch 8/15 loss 0.8449 val 72.46% (0.8s)
+2026-12-06 04:57:35   [layerwise_75 round 1/1] epoch 9/15 loss 0.8379 val 71.62% (0.8s)
+2026-12-06 04:57:36   [layerwise_75 round 1/1] epoch 10/15 loss 0.8255 val 72.44% (0.8s)
+2026-12-06 04:57:36   [layerwise_75 round 1/1] epoch 11/15 loss 0.8199 val 73.00% (0.8s)
+2026-12-06 04:57:37   [layerwise_75 round 1/1] epoch 12/15 loss 0.8119 val 72.94% (0.7s)
+2026-12-06 04:57:38   [layerwise_75 round 1/1] epoch 13/15 loss 0.8030 val 73.10% (0.7s)
+2026-12-06 04:57:39   [layerwise_75 round 1/1] epoch 14/15 loss 0.8031 val 73.02% (0.8s)
+2026-12-06 04:57:39   [layerwise_75 round 1/1] epoch 15/15 loss 0.8056 val 73.10% (0.8s)
+2026-12-06 04:57:40 [ablation] structured_50_random
+2026-12-06 04:57:40   [structured_50_random] start val 24.76%
+2026-12-06 04:57:40   [structured_50_random] epoch 1/15 loss 1.2019 val 65.22% (0.7s)
+2026-12-06 04:57:41   [structured_50_random] epoch 2/15 loss 1.0480 val 67.24% (0.7s)
+2026-12-06 04:57:42   [structured_50_random] epoch 3/15 loss 1.0038 val 66.22% (0.6s)
+2026-12-06 04:57:42   [structured_50_random] epoch 4/15 loss 0.9812 val 65.94% (0.6s)
+2026-12-06 04:57:43   [structured_50_random] epoch 5/15 loss 0.9593 val 68.66% (0.6s)
+2026-12-06 04:57:44   [structured_50_random] epoch 6/15 loss 0.9381 val 68.48% (0.6s)
+2026-12-06 04:57:44   [structured_50_random] epoch 7/15 loss 0.9155 val 68.96% (0.7s)
+2026-12-06 04:57:45   [structured_50_random] epoch 8/15 loss 0.8931 val 67.76% (0.7s)
+2026-12-06 04:57:46   [structured_50_random] epoch 9/15 loss 0.8856 val 69.62% (0.6s)
+2026-12-06 04:57:46   [structured_50_random] epoch 10/15 loss 0.8616 val 70.10% (0.7s)
+2026-12-06 04:57:47   [structured_50_random] epoch 11/15 loss 0.8581 val 70.80% (0.7s)
+2026-12-06 04:57:48   [structured_50_random] epoch 12/15 loss 0.8365 val 70.38% (0.7s)
+2026-12-06 04:57:48   [structured_50_random] epoch 13/15 loss 0.8297 val 71.56% (0.7s)
+2026-12-06 04:57:49   [structured_50_random] epoch 14/15 loss 0.8208 val 71.68% (0.6s)
+2026-12-06 04:57:50   [structured_50_random] epoch 15/15 loss 0.8214 val 71.60% (0.6s)
+2026-12-06 04:57:50 [ablation] kmeans_init_linear_2: 23.45%
+2026-12-06 04:57:50 [ablation] kmeans_init_random_2: 23.63%
+2026-12-06 04:57:50 [ablation] kmeans_init_linear_4: 72.77%
+2026-12-06 04:57:50 [ablation] kmeans_init_random_4: 67.73%
+2026-12-06 04:57:51 [ablation] int8_perchannel_histogram_100: 75.22%
+2026-12-06 04:57:51 [ablation] int8_perchannel_histogram_500: 75.40%
+2026-12-06 04:57:52 [ablation] int8_perchannel_histogram_2000: 75.07%
+2026-12-06 04:57:53 [ablation] int8_perchannel_minmax_100: 75.23%
+2026-12-06 04:57:53 [ablation] int8_perchannel_minmax_500: 75.14%
+2026-12-06 04:57:54 [ablation] int8_perchannel_minmax_2000: 75.13%
+2026-12-06 04:57:55 [ablation] int8_pertensor_histogram_2000: 75.03%
+2026-12-06 04:58:08 [ablation] engine_per_channel_symmetric_minmax_100: 75.39%
+2026-12-06 04:58:21 [ablation] engine_per_channel_symmetric_minmax_500: 75.39%
+2026-12-06 04:58:34 [ablation] engine_per_channel_symmetric_minmax_2000: 75.35%
+2026-12-06 04:58:48 [ablation] engine_per_channel_symmetric_percentile_100: 75.26%
+2026-12-06 04:59:02 [ablation] engine_per_channel_symmetric_percentile_500: 75.33%
+2026-12-06 04:59:15 [ablation] engine_per_channel_symmetric_percentile_2000: 75.24%
+2026-12-06 04:59:29 [ablation] engine_per_tensor_symmetric_minmax_2000: 75.36%
+2026-12-06 04:59:47 [ablation] engine_per_tensor_asymmetric_minmax_2000: 75.36%
+2026-12-06 04:59:47 [ablation] sensitivity scan
+2026-12-06 04:59:47 [ablation] combined_prune50_kmeans4
+2026-12-06 04:59:47   [combined_prune50_kmeans4] start val 71.14%
+2026-12-06 04:59:49   [combined_prune50_kmeans4] epoch 1/10 loss 0.7092 val 75.38% (1.4s)
+2026-12-06 04:59:50   [combined_prune50_kmeans4] epoch 2/10 loss 0.7002 val 75.20% (1.3s)
+2026-12-06 04:59:51   [combined_prune50_kmeans4] epoch 3/10 loss 0.6967 val 74.92% (1.4s)
+2026-12-06 04:59:53   [combined_prune50_kmeans4] epoch 4/10 loss 0.6919 val 75.46% (1.3s)
+2026-12-06 04:59:54   [combined_prune50_kmeans4] epoch 5/10 loss 0.6899 val 74.32% (1.3s)
+2026-12-06 04:59:55   [combined_prune50_kmeans4] epoch 6/10 loss 0.6914 val 75.14% (1.3s)
+2026-12-06 04:59:57   [combined_prune50_kmeans4] epoch 7/10 loss 0.6863 val 75.40% (1.3s)
+2026-12-06 04:59:58   [combined_prune50_kmeans4] epoch 8/10 loss 0.6789 val 75.44% (1.3s)
+2026-12-06 04:59:59   [combined_prune50_kmeans4] epoch 9/10 loss 0.6898 val 75.44% (1.4s)
+2026-12-06 05:00:01   [combined_prune50_kmeans4] epoch 10/10 loss 0.6845 val 75.32% (1.5s)
+2026-12-06 05:00:01 ##### stage ablations done in 2.8 min
+2026-12-06 05:00:01 ##### stage seeds
+2026-12-06 05:00:01 ##### stage seeds done in 0.0 min
+2026-12-06 05:00:01 ##### stage latency
+2026-12-06 05:00:01 [latency] CPU, batch 1, 4 threads, median of 1000 runs
+2026-12-06 05:00:01   fp32: CPU 0.154 ms, GPU 0.191 ms
+2026-12-06 05:00:02   int8_fbgemm: CPU 0.094 ms
+2026-12-06 05:00:02   int8_int: CPU 1.473 ms
+2026-12-06 05:00:02   int8_ptq: CPU 0.362 ms
+2026-12-06 05:00:02   int8_qat: CPU 0.092 ms
+2026-12-06 05:00:03   kmeans_2: CPU 0.118 ms, GPU 0.206 ms
+2026-12-06 05:00:03   kmeans_4: CPU 0.133 ms, GPU 0.196 ms
+2026-12-06 05:00:04   kmeans_8: CPU 0.138 ms, GPU 0.195 ms
+2026-12-06 05:00:04   structured_25: CPU 0.121 ms, GPU 0.200 ms
+2026-12-06 05:00:04   structured_50: CPU 0.113 ms, GPU 0.196 ms
+2026-12-06 05:00:05   structured_75: CPU 0.089 ms, GPU 0.214 ms
+2026-12-06 05:00:05   unstructured_25: CPU 0.117 ms, GPU 0.200 ms
+2026-12-06 05:00:06   unstructured_50: CPU 0.134 ms, GPU 0.185 ms
+2026-12-06 05:00:06   unstructured_75: CPU 0.140 ms, GPU 0.214 ms
+2026-12-06 05:00:06 ##### stage latency done in 0.1 min
+2026-12-06 05:00:06 All requested stages finished in 13.8 min
+2026-12-06 13:42:59 === tinycnn | device cuda | smoke=False | data {'train': 45000, 'val': 5000, 'test': 10000}
+2026-12-06 13:42:59 ##### stage latency
+2026-12-06 13:42:59 [latency] CPU, batch 1, 4 threads, median of 1000 runs
+2026-12-06 13:43:00   fp32: CPU 0.143 ms, GPU 0.197 ms
+2026-12-06 13:43:00   int8_fbgemm: CPU 0.101 ms
+2026-12-06 13:43:00   int8_int: CPU 1.380 ms
+2026-12-06 13:43:01   int8_ptq: CPU 0.356 ms
+2026-12-06 13:43:01   int8_qat: CPU 0.093 ms
+2026-12-06 13:43:01   kmeans_2: CPU 0.133 ms, GPU 0.214 ms
+2026-12-06 13:43:02   kmeans_4: CPU 0.136 ms, GPU 0.200 ms
+2026-12-06 13:43:02   kmeans_8: CPU 0.128 ms, GPU 0.192 ms
+2026-12-06 13:43:03   structured_25: CPU 0.123 ms, GPU 0.196 ms
+2026-12-06 13:43:03   structured_50: CPU 0.115 ms, GPU 0.189 ms
+2026-12-06 13:43:03   structured_75: CPU 0.100 ms, GPU 0.188 ms
+2026-12-06 13:43:04   unstructured_25: CPU 0.133 ms, GPU 0.198 ms
+2026-12-06 13:43:04   unstructured_50: CPU 0.146 ms, GPU 0.199 ms
+2026-12-06 13:43:05   unstructured_75: CPU 0.133 ms, GPU 0.190 ms
+2026-12-06 13:43:05 ##### stage latency done in 0.1 min
+2026-12-06 13:43:05 All requested stages finished in 0.1 min

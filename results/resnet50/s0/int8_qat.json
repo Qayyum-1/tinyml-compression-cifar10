@@ -1,0 +1,50 @@
+{
+  "row": "int8_qat",
+  "seed": 0,
+  "baseline_seed": 0,
+  "accuracy": 96.51,
+  "accuracy_drop_pp": 1.1400000000000006,
+  "accuracy_no_recovery": null,
+  "size_bytes": 23688237.0,
+  "size_mb": 23.688237,
+  "compression_ratio": 3.982000348949565,
+  "checks": {
+    "output_shape": [
+      256,
+      10
+    ],
+    "finite": true,
+    "max_abs_logit_diff": 6.918643951416016,
+    "logit_cosine": 0.9833460450172424,
+    "fixed_batch_top1_agree_pct": 97.265625,
+    "test_top1_agree_pct": 97.51999974250793
+  },
+  "checkpoint": ".\\checkpoints\\resnet50\\s0\\int8_qat.ts",
+  "checkpoint_kind": "torchscript",
+  "minutes": 19.19,
+  "history": [
+    {
+      "epoch": 0,
+      "val_acc": 95.88
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.042658448298951906,
+      "sec": 483.4,
+      "val_acc": 97.08
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.03304664918807253,
+      "sec": 477.3,
+      "val_acc": 96.92
+    }
+  ],
+  "file_size_mb": 24.287612,
+  "cfg_hash": "a3ba4835c4",
+  "smoke": false,
+  "model": "resnet50",
+  "baseline_run_id": "54cfa16abbc44c14b272495d7c6b126e",
+  "latency_ms_cpu": 14.667799998278497,
+  "latency_threads": 4
+}

@@ -1,0 +1,14 @@
+{
+  "ablation": "one-shot vs iterative",
+  "row": "unstructured_75",
+  "schedule": "oneshot",
+  "val_acc": 75.1,
+  "accuracy": 75.26,
+  "accuracy_no_recovery": 71.04,
+  "sparsity": 74.93315019653112,
+  "baseline_seed": 0,
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401"
+}

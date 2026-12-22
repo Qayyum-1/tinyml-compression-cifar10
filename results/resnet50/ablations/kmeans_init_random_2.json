@@ -1,0 +1,13 @@
+{
+  "ablation": "k-means init",
+  "row": "kmeans_init_random_2",
+  "bits": 2,
+  "init": "random",
+  "accuracy": 10.0,
+  "weight_mse": 0.0001374249923200228,
+  "baseline_seed": 0,
+  "cfg_hash": "a3ba4835c4",
+  "smoke": false,
+  "model": "resnet50",
+  "baseline_run_id": "54cfa16abbc44c14b272495d7c6b126e"
+}

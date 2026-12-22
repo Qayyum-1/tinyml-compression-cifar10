@@ -1,0 +1,51 @@
+{
+  "ablation": "recovery recipe",
+  "row": "recovery_finetune_ce",
+  "mode": "finetune",
+  "kd": false,
+  "val_acc": 98.12,
+  "accuracy": 97.39,
+  "accuracy_no_recovery": 96.35,
+  "history": [
+    {
+      "epoch": 0,
+      "val_acc": 96.52
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.009012462597179385,
+      "sec": 128.4,
+      "val_acc": 98.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.008587896670580804,
+      "sec": 128.4,
+      "val_acc": 98.06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.007420723403962647,
+      "sec": 128.4,
+      "val_acc": 98.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.006984845368167754,
+      "sec": 128.4,
+      "val_acc": 98.1
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.007178147997868421,
+      "sec": 128.6,
+      "val_acc": 98.12
+    }
+  ],
+  "minutes": 12.43,
+  "baseline_seed": 0,
+  "cfg_hash": "a3ba4835c4",
+  "smoke": false,
+  "model": "resnet50",
+  "baseline_run_id": "54cfa16abbc44c14b272495d7c6b126e"
+}

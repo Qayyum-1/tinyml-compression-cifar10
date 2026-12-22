@@ -1,0 +1,32 @@
+{
+  "row": "int8_ptq",
+  "seed": 1,
+  "baseline_seed": 1,
+  "accuracy": 74.21,
+  "accuracy_drop_pp": 0.15000000000000568,
+  "accuracy_no_recovery": null,
+  "size_bytes": 137753,
+  "size_mb": 0.137753,
+  "compression_ratio": 3.97447605496795,
+  "checks": {
+    "output_shape": [
+      256,
+      10
+    ],
+    "finite": true,
+    "max_abs_logit_diff": 0.3514418601989746,
+    "logit_cosine": 0.9996730089187622,
+    "fixed_batch_top1_agree_pct": 98.4375,
+    "test_top1_agree_pct": 98.11999797821045
+  },
+  "checkpoint": ".\\checkpoints\\tinycnn\\s1\\int8_engine_spec.pt",
+  "checkpoint_kind": "sim",
+  "minutes": 0.04,
+  "calibration": "min/max over 2000 validation images",
+  "weights": "per-channel symmetric int8, activations asymmetric uint8",
+  "note": "float simulation using exactly the scales and zero points of the integer row",
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "64563d0d6207428584102d887e010e56"
+}

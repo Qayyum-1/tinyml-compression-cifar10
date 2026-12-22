@@ -1,0 +1,283 @@
+2026-12-06 05:17:02 === resnet50 | device cuda | smoke=False | data {'train': 45000, 'val': 5000, 'test': 10000}
+2026-12-06 05:17:02 ##### stage baseline
+2026-12-06 05:17:02 [baseline s0] training 10 epochs
+2026-12-06 05:17:53   [fp32 s0] start val 11.40%
+2026-12-06 05:20:13   [fp32 s0] epoch 1/10 loss 0.3387 val 94.54% (130.3s)
+2026-12-06 05:22:31   [fp32 s0] epoch 2/10 loss 0.1290 val 96.06% (128.8s)
+2026-12-06 05:24:48   [fp32 s0] epoch 3/10 loss 0.0836 val 96.96% (127.5s)
+2026-12-06 05:27:04   [fp32 s0] epoch 4/10 loss 0.0521 val 96.92% (127.2s)
+2026-12-06 05:29:21   [fp32 s0] epoch 5/10 loss 0.0348 val 97.38% (127.3s)
+2026-12-06 05:31:37   [fp32 s0] epoch 6/10 loss 0.0207 val 97.76% (127.2s)
+2026-12-06 05:33:54   [fp32 s0] epoch 7/10 loss 0.0130 val 97.82% (127.2s)
+2026-12-06 05:36:10   [fp32 s0] epoch 8/10 loss 0.0091 val 97.96% (127.2s)
+2026-12-06 05:38:27   [fp32 s0] epoch 9/10 loss 0.0064 val 98.00% (127.2s)
+2026-12-06 05:40:43   [fp32 s0] epoch 10/10 loss 0.0063 val 98.04% (127.2s)
+2026-12-06 05:41:12   -> fp32 s0: acc 97.65% | size 94.3266 MB | 1.00x | agree 100.00%
+2026-12-06 05:41:12 ##### stage baseline done in 24.2 min
+2026-12-06 05:41:12 ##### stage select
+2026-12-06 05:41:12 [select] recovery_finetune_ce
+2026-12-06 05:41:40   [recovery_finetune_ce round 1/1] start val 96.52%
+2026-12-06 05:43:58   [recovery_finetune_ce round 1/1] epoch 1/5 loss 0.0090 val 98.00% (128.4s)
+2026-12-06 05:46:16   [recovery_finetune_ce round 1/1] epoch 2/5 loss 0.0086 val 98.06% (128.4s)
+2026-12-06 05:48:34   [recovery_finetune_ce round 1/1] epoch 3/5 loss 0.0074 val 98.00% (128.4s)
+2026-12-06 05:50:51   [recovery_finetune_ce round 1/1] epoch 4/5 loss 0.0070 val 98.10% (128.4s)
+2026-12-06 05:53:10   [recovery_finetune_ce round 1/1] epoch 5/5 loss 0.0072 val 98.12% (128.6s)
+2026-12-06 05:53:37     recovery_finetune_ce: val 98.12% test 97.39%
+2026-12-06 05:53:37 [select] recovery_finetune_kd
+2026-12-06 05:54:06   [recovery_finetune_kd round 1/1] start val 96.52%
+2026-12-06 05:57:05   [recovery_finetune_kd round 1/1] epoch 1/5 loss 0.1655 val 98.02% (169.9s)
+2026-12-06 06:00:08   [recovery_finetune_kd round 1/1] epoch 2/5 loss 0.1396 val 98.02% (173.2s)
+2026-12-06 06:03:07   [recovery_finetune_kd round 1/1] epoch 3/5 loss 0.1249 val 98.08% (170.0s)
+2026-12-06 06:06:06   [recovery_finetune_kd round 1/1] epoch 4/5 loss 0.1184 val 98.06% (170.0s)
+2026-12-06 06:09:06   [recovery_finetune_kd round 1/1] epoch 5/5 loss 0.1133 val 98.04% (170.0s)
+2026-12-06 06:09:34     recovery_finetune_kd: val 98.08% test 97.58%
+2026-12-06 06:09:34 [select] recovery_lr_rewind_ce
+2026-12-06 06:10:02   [recovery_lr_rewind_ce round 1/1] start val 96.52%
+2026-12-06 06:12:20   [recovery_lr_rewind_ce round 1/1] epoch 1/5 loss 0.0253 val 96.88% (128.2s)
+2026-12-06 06:14:37   [recovery_lr_rewind_ce round 1/1] epoch 2/5 loss 0.0257 val 97.52% (128.2s)
+2026-12-06 06:16:55   [recovery_lr_rewind_ce round 1/1] epoch 3/5 loss 0.0140 val 97.52% (128.2s)
+2026-12-06 06:19:12   [recovery_lr_rewind_ce round 1/1] epoch 4/5 loss 0.0085 val 97.82% (128.2s)
+2026-12-06 06:21:30   [recovery_lr_rewind_ce round 1/1] epoch 5/5 loss 0.0070 val 97.78% (128.3s)
+2026-12-06 06:21:58     recovery_lr_rewind_ce: val 97.82% test 97.37%
+2026-12-06 06:21:58 [select] recovery_lr_rewind_kd
+2026-12-06 06:22:26   [recovery_lr_rewind_kd round 1/1] start val 96.52%
+2026-12-06 06:25:26   [recovery_lr_rewind_kd round 1/1] epoch 1/5 loss 1.3910 val 94.46% (169.9s)
+2026-12-06 06:28:25   [recovery_lr_rewind_kd round 1/1] epoch 2/5 loss 0.7446 val 96.28% (169.9s)
+2026-12-06 06:31:24   [recovery_lr_rewind_kd round 1/1] epoch 3/5 loss 0.3842 val 97.74% (169.9s)
+2026-12-06 06:34:23   [recovery_lr_rewind_kd round 1/1] epoch 4/5 loss 0.2535 val 97.88% (169.9s)
+2026-12-06 06:37:23   [recovery_lr_rewind_kd round 1/1] epoch 5/5 loss 0.2188 val 97.90% (169.9s)
+2026-12-06 06:37:51     recovery_lr_rewind_kd: val 97.90% test 97.22%
+2026-12-06 06:37:51 [select] chosen on validation: {'mode': 'finetune', 'kd': False}
+2026-12-06 06:37:51 ##### stage select done in 56.6 min
+2026-12-06 06:37:51 ##### stage prune
+2026-12-06 06:37:51 [prune s0] unstructured_25
+2026-12-06 06:38:19   [unstructured_25 oneshot round 1/1] start val 97.96%
+2026-12-06 06:40:36   [unstructured_25 oneshot round 1/1] epoch 1/5 loss 0.0061 val 98.02% (128.1s)
+2026-12-06 06:42:54   [unstructured_25 oneshot round 1/1] epoch 2/5 loss 0.0063 val 98.12% (128.1s)
+2026-12-06 06:45:12   [unstructured_25 oneshot round 1/1] epoch 3/5 loss 0.0051 val 98.02% (128.2s)
+2026-12-06 06:47:29   [unstructured_25 oneshot round 1/1] epoch 4/5 loss 0.0054 val 98.08% (128.2s)
+2026-12-06 06:49:47   [unstructured_25 oneshot round 1/1] epoch 5/5 loss 0.0056 val 98.12% (128.2s)
+2026-12-06 06:49:56     unstructured_25 oneshot: val 98.12%
+2026-12-06 06:50:15   -> unstructured_25 s0: acc 97.57% | size 73.7856 MB | 1.28x | agree 99.38%
+2026-12-06 06:50:15 [prune s0] unstructured_50
+2026-12-06 06:50:44   [unstructured_50 oneshot round 1/1] start val 96.52%
+2026-12-06 06:53:01   [unstructured_50 oneshot round 1/1] epoch 1/5 loss 0.0090 val 98.00% (128.3s)
+2026-12-06 06:55:19   [unstructured_50 oneshot round 1/1] epoch 2/5 loss 0.0086 val 98.06% (128.3s)
+2026-12-06 06:57:37   [unstructured_50 oneshot round 1/1] epoch 3/5 loss 0.0074 val 98.00% (128.3s)
+2026-12-06 06:59:54   [unstructured_50 oneshot round 1/1] epoch 4/5 loss 0.0070 val 98.10% (128.2s)
+2026-12-06 07:02:12   [unstructured_50 oneshot round 1/1] epoch 5/5 loss 0.0072 val 98.12% (128.3s)
+2026-12-06 07:02:21     unstructured_50 oneshot: val 98.12%
+2026-12-06 07:02:41   -> unstructured_50 s0: acc 97.39% | size 50.3102 MB | 1.87x | agree 98.97%
+2026-12-06 07:02:41 [prune s0] unstructured_75
+2026-12-06 07:03:09   [unstructured_75 oneshot round 1/1] start val 59.92%
+2026-12-06 07:05:27   [unstructured_75 oneshot round 1/1] epoch 1/5 loss 0.0506 val 97.26% (128.2s)
+2026-12-06 07:07:44   [unstructured_75 oneshot round 1/1] epoch 2/5 loss 0.0321 val 97.36% (128.3s)
+2026-12-06 07:10:02   [unstructured_75 oneshot round 1/1] epoch 3/5 loss 0.0252 val 97.40% (128.2s)
+2026-12-06 07:12:19   [unstructured_75 oneshot round 1/1] epoch 4/5 loss 0.0224 val 97.38% (128.3s)
+2026-12-06 07:14:37   [unstructured_75 oneshot round 1/1] epoch 5/5 loss 0.0218 val 97.40% (128.3s)
+2026-12-06 07:14:46     unstructured_75 oneshot: val 97.40%
+2026-12-06 07:15:15   [unstructured_75 iterative round 1/3] start val 97.62%
+2026-12-06 07:17:32   [unstructured_75 iterative round 1/3] epoch 1/2 loss 0.0067 val 97.86% (128.3s)
+2026-12-06 07:19:50   [unstructured_75 iterative round 1/3] epoch 2/2 loss 0.0068 val 97.94% (128.2s)
+2026-12-06 07:19:59   [unstructured_75 iterative round 2/3] start val 95.06%
+2026-12-06 07:22:17   [unstructured_75 iterative round 2/3] epoch 1/2 loss 0.0086 val 97.70% (128.2s)
+2026-12-06 07:24:35   [unstructured_75 iterative round 2/3] epoch 2/2 loss 0.0068 val 97.74% (128.2s)
+2026-12-06 07:24:44   [unstructured_75 iterative round 3/3] start val 94.26%
+2026-12-06 07:27:02   [unstructured_75 iterative round 3/3] epoch 1/1 loss 0.0294 val 97.18% (128.3s)
+2026-12-06 07:27:11     unstructured_75 iterative: val 97.18%
+2026-12-06 07:27:48     chosen on validation: oneshot
+2026-12-06 07:28:08   -> unstructured_75 s0: acc 97.06% | size 26.8348 MB | 3.52x | agree 98.00%
+2026-12-06 07:28:08 [prune s0] structured_25
+2026-12-06 07:28:12     channel ratio 0.1329 -> parameter sparsity 25.15%
+2026-12-06 07:28:38   [structured_25 oneshot] start val 11.52%
+2026-12-06 07:30:47   [structured_25 oneshot] epoch 1/5 loss 0.1084 val 95.94% (120.6s)
+2026-12-06 07:32:53   [structured_25 oneshot] epoch 2/5 loss 0.0546 val 96.42% (118.6s)
+2026-12-06 07:35:00   [structured_25 oneshot] epoch 3/5 loss 0.0399 val 96.62% (118.7s)
+2026-12-06 07:37:07   [structured_25 oneshot] epoch 4/5 loss 0.0326 val 97.06% (118.7s)
+2026-12-06 07:39:14   [structured_25 oneshot] epoch 5/5 loss 0.0269 val 97.06% (118.6s)
+2026-12-06 07:39:22     structured_25 oneshot: val 97.06%
+2026-12-06 07:39:44   -> structured_25 s0: acc 96.23% | size 70.6264 MB | 1.34x | agree 96.95%
+2026-12-06 07:39:44 [prune s0] structured_50
+2026-12-06 07:39:48     channel ratio 0.2929 -> parameter sparsity 49.96%
+2026-12-06 07:40:09   [structured_50 oneshot] start val 10.18%
+2026-12-06 07:41:51   [structured_50 oneshot] epoch 1/5 loss 0.3617 val 92.14% (95.5s)
+2026-12-06 07:43:32   [structured_50 oneshot] epoch 2/5 loss 0.1864 val 93.44% (93.9s)
+2026-12-06 07:45:12   [structured_50 oneshot] epoch 3/5 loss 0.1358 val 94.32% (94.0s)
+2026-12-06 07:46:53   [structured_50 oneshot] epoch 4/5 loss 0.1081 val 94.74% (94.4s)
+2026-12-06 07:48:37   [structured_50 oneshot] epoch 5/5 loss 0.0875 val 94.88% (97.1s)
+2026-12-06 07:48:44     structured_50 oneshot: val 94.88%
+2026-12-06 07:49:02   -> structured_50 s0: acc 94.76% | size 47.2437 MB | 2.00x | agree 95.22%
+2026-12-06 07:49:02 [prune s0] structured_75
+2026-12-06 07:49:07     channel ratio 0.4998 -> parameter sparsity 74.91%
+2026-12-06 07:49:20   [structured_75 oneshot] start val 10.18%
+2026-12-06 07:50:22   [structured_75 oneshot] epoch 1/5 loss 0.8763 val 81.60% (57.1s)
+2026-12-06 07:51:23   [structured_75 oneshot] epoch 2/5 loss 0.4946 val 85.80% (56.6s)
+2026-12-06 07:52:24   [structured_75 oneshot] epoch 3/5 loss 0.3824 val 87.50% (56.7s)
+2026-12-06 07:53:24   [structured_75 oneshot] epoch 4/5 loss 0.3206 val 88.74% (55.9s)
+2026-12-06 07:54:24   [structured_75 oneshot] epoch 5/5 loss 0.2769 val 90.36% (55.9s)
+2026-12-06 07:54:28     structured_75 oneshot: val 90.36%
+2026-12-06 07:54:32     channel ratio 0.4998 -> parameter sparsity 74.91%
+2026-12-06 07:54:44     channel ratio 0.2053 -> parameter sparsity 37.04%
+2026-12-06 07:54:54   [structured_75 iterative round 1/3] start val 10.18%
+2026-12-06 07:56:53   [structured_75 iterative round 1/3] epoch 1/2 loss 0.2026 val 95.02% (111.5s)
+2026-12-06 07:58:50   [structured_75 iterative round 1/3] epoch 2/2 loss 0.1026 val 95.20% (109.5s)
+2026-12-06 07:58:53     channel ratio 0.2046 -> parameter sparsity 60.31%
+2026-12-06 07:59:00   [structured_75 iterative round 2/3] start val 8.50%
+2026-12-06 08:00:31   [structured_75 iterative round 2/3] epoch 1/2 loss 0.4185 val 89.96% (84.8s)
+2026-12-06 08:02:00   [structured_75 iterative round 2/3] epoch 2/2 loss 0.2421 val 91.48% (83.3s)
+2026-12-06 08:02:03     channel ratio 0.2050 -> parameter sparsity 75.08%
+2026-12-06 08:02:08   [structured_75 iterative round 3/3] start val 10.30%
+2026-12-06 08:03:11   [structured_75 iterative round 3/3] epoch 1/1 loss 0.5516 val 85.94% (58.5s)
+2026-12-06 08:03:15     structured_75 iterative: val 85.94%
+2026-12-06 08:03:31     chosen on validation: oneshot
+2026-12-06 08:03:43   -> structured_75 s0: acc 89.71% | size 23.7178 MB | 3.98x | agree 90.09%
+2026-12-06 08:03:43 ##### stage prune done in 85.9 min
+2026-12-06 08:03:43 ##### stage kmeans
+2026-12-06 08:03:43 [kmeans s0] kmeans_2
+2026-12-06 08:04:15   [kmeans_2] start val 10.00%
+2026-12-06 08:07:07   [kmeans_2] epoch 1/3 loss 0.9284 val 81.00% (162.6s)
+2026-12-06 08:09:59   [kmeans_2] epoch 2/3 loss 0.5702 val 84.96% (162.7s)
+2026-12-06 08:12:51   [kmeans_2] epoch 3/3 loss 0.4394 val 86.98% (162.9s)
+2026-12-06 08:13:20   -> kmeans_2 s0: acc 86.74% | size 6.2947 MB | 14.99x | agree 87.11%
+2026-12-06 08:13:20 [kmeans s0] kmeans_4
+2026-12-06 08:13:51   [kmeans_4] start val 12.84%
+2026-12-06 08:16:35   [kmeans_4] epoch 1/3 loss 0.0116 val 97.42% (155.3s)
+2026-12-06 08:19:20   [kmeans_4] epoch 2/3 loss 0.0122 val 97.44% (155.4s)
+2026-12-06 08:22:05   [kmeans_4] epoch 3/3 loss 0.0114 val 97.36% (155.4s)
+2026-12-06 08:22:33   -> kmeans_4 s0: acc 97.18% | size 12.1662 MB | 7.75x | agree 98.74%
+2026-12-06 08:22:33 [kmeans s0] kmeans_8
+2026-12-06 08:23:04   [kmeans_8] start val 10.20%
+2026-12-06 08:25:46   [kmeans_8] epoch 1/3 loss 0.0059 val 98.04% (152.7s)
+2026-12-06 08:28:28   [kmeans_8] epoch 2/3 loss 0.0064 val 98.10% (152.8s)
+2026-12-06 08:31:10   [kmeans_8] epoch 3/3 loss 0.0057 val 97.98% (152.8s)
+2026-12-06 08:31:39   -> kmeans_8 s0: acc 97.57% | size 23.9557 MB | 3.94x | agree 99.59%
+2026-12-06 08:31:39 ##### stage kmeans done in 27.9 min
+2026-12-06 08:31:39 ##### stage int8
+2026-12-06 08:31:39 [int8 s0] calibrating on 2000 validation images
+2026-12-06 08:36:11     our integer re-execution vs PyTorch INT8 kernels: {'images': 100, 'top1_agree_pct': 100.0, 'max_abs_diff_lsb': 5.000001044151626}
+2026-12-06 08:44:20   -> int8_ptq s0: acc 97.28% | size 23.6882 MB | 3.98x | agree 99.03%
+2026-12-06 08:46:34   -> int8_int s0: acc 97.27% | size 23.6882 MB | 3.98x | agree 98.99%
+2026-12-06 08:46:34 [int8 s0] quantization-aware training
+2026-12-06 08:46:53   [int8_qat] start val 95.88%
+2026-12-06 08:55:16   [int8_qat] epoch 1/2 loss 0.0427 val 97.08% (483.4s)
+2026-12-06 09:03:31   [int8_qat] epoch 2/2 loss 0.0330 val 96.92% (477.3s)
+2026-12-06 09:05:46   -> int8_qat s0: acc 96.51% | size 23.6882 MB | 3.98x | agree 97.52%
+2026-12-06 09:05:46 ##### stage int8 done in 34.1 min
+2026-12-06 09:05:46 ##### stage ablations
+2026-12-06 09:05:46 [ablation] structured_50_random
+2026-12-06 09:05:49     channel ratio 0.2929 -> parameter sparsity 49.96%
+2026-12-06 09:06:08   [structured_50_random] start val 8.94%
+2026-12-06 09:07:49   [structured_50_random] epoch 1/5 loss 0.4687 val 90.64% (94.0s)
+2026-12-06 09:09:30   [structured_50_random] epoch 2/5 loss 0.2255 val 92.44% (94.1s)
+2026-12-06 09:11:10   [structured_50_random] epoch 3/5 loss 0.1591 val 93.92% (94.2s)
+2026-12-06 09:12:51   [structured_50_random] epoch 4/5 loss 0.1270 val 93.54% (94.1s)
+2026-12-06 09:14:31   [structured_50_random] epoch 5/5 loss 0.1064 val 94.36% (94.1s)
+2026-12-06 09:15:13 [ablation] kmeans_init_linear_2: 10.00%
+2026-12-06 09:15:36 [ablation] kmeans_init_random_2: 10.00%
+2026-12-06 09:15:57 [ablation] kmeans_init_linear_4: 12.55%
+2026-12-06 09:16:19 [ablation] kmeans_init_random_4: 10.00%
+2026-12-06 09:18:37 [ablation] int8_perchannel_histogram_100: 97.29%
+2026-12-06 09:21:19 [ablation] int8_perchannel_histogram_500: 97.26%
+2026-12-06 09:25:24 [ablation] int8_perchannel_histogram_2000: 97.27%
+2026-12-06 09:27:38 [ablation] int8_perchannel_minmax_100: 95.73%
+2026-12-06 09:30:11 [ablation] int8_perchannel_minmax_500: 94.45%
+2026-12-06 09:33:43 [ablation] int8_perchannel_minmax_2000: 89.93%
+2026-12-06 09:37:48 [ablation] int8_pertensor_histogram_2000: 97.14%
+2026-12-06 09:37:48 [ablation] sensitivity scan
+2026-12-06 09:39:21 [ablation] combined_prune50_kmeans4
+2026-12-06 09:39:51   [combined_prune50_kmeans4] start val 85.08%
+2026-12-06 09:42:28   [combined_prune50_kmeans4] epoch 1/3 loss 0.0091 val 97.66% (147.0s)
+2026-12-06 09:45:04   [combined_prune50_kmeans4] epoch 2/3 loss 0.0089 val 97.64% (147.0s)
+2026-12-06 09:47:40   [combined_prune50_kmeans4] epoch 3/3 loss 0.0091 val 97.66% (147.0s)
+2026-12-06 09:47:59 ##### stage ablations done in 42.2 min
+2026-12-06 09:47:59 ##### stage seeds
+2026-12-06 09:47:59 [prune s1] unstructured_50
+2026-12-06 09:48:27   [unstructured_50 oneshot round 1/1] start val 96.52%
+2026-12-06 09:50:45   [unstructured_50 oneshot round 1/1] epoch 1/5 loss 0.0093 val 97.90% (128.3s)
+2026-12-06 09:53:03   [unstructured_50 oneshot round 1/1] epoch 2/5 loss 0.0078 val 98.00% (128.2s)
+2026-12-06 09:55:20   [unstructured_50 oneshot round 1/1] epoch 3/5 loss 0.0075 val 98.04% (128.2s)
+2026-12-06 09:57:38   [unstructured_50 oneshot round 1/1] epoch 4/5 loss 0.0068 val 98.10% (128.2s)
+2026-12-06 09:59:55   [unstructured_50 oneshot round 1/1] epoch 5/5 loss 0.0064 val 98.20% (128.2s)
+2026-12-06 10:00:05     unstructured_50 oneshot: val 98.20%
+2026-12-06 10:00:24   -> unstructured_50 s1: acc 97.52% | size 50.3102 MB | 1.87x | agree 98.92%
+2026-12-06 10:00:24 [prune s1] structured_50
+2026-12-06 10:00:28     channel ratio 0.2929 -> parameter sparsity 49.96%
+2026-12-06 10:00:48   [structured_50 oneshot] start val 10.18%
+2026-12-06 10:02:28   [structured_50 oneshot] epoch 1/5 loss 0.3650 val 92.34% (94.1s)
+2026-12-06 10:04:09   [structured_50 oneshot] epoch 2/5 loss 0.1916 val 93.28% (94.0s)
+2026-12-06 10:05:49   [structured_50 oneshot] epoch 3/5 loss 0.1370 val 93.82% (94.1s)
+2026-12-06 10:07:30   [structured_50 oneshot] epoch 4/5 loss 0.1088 val 94.34% (94.1s)
+2026-12-06 10:09:11   [structured_50 oneshot] epoch 5/5 loss 0.0859 val 94.80% (94.1s)
+2026-12-06 10:09:17     structured_50 oneshot: val 94.80%
+2026-12-06 10:09:31   -> structured_50 s1: acc 94.69% | size 47.2437 MB | 2.00x | agree 95.13%
+2026-12-06 10:09:31 [prune s2] unstructured_50
+2026-12-06 10:09:59   [unstructured_50 oneshot round 1/1] start val 96.52%
+2026-12-06 10:12:17   [unstructured_50 oneshot round 1/1] epoch 1/5 loss 0.0095 val 97.96% (128.2s)
+2026-12-06 10:14:35   [unstructured_50 oneshot round 1/1] epoch 2/5 loss 0.0077 val 98.02% (128.2s)
+2026-12-06 10:16:52   [unstructured_50 oneshot round 1/1] epoch 3/5 loss 0.0077 val 97.88% (128.2s)
+2026-12-06 10:19:10   [unstructured_50 oneshot round 1/1] epoch 4/5 loss 0.0069 val 98.08% (128.2s)
+2026-12-06 10:21:27   [unstructured_50 oneshot round 1/1] epoch 5/5 loss 0.0064 val 98.08% (128.2s)
+2026-12-06 10:21:37     unstructured_50 oneshot: val 98.08%
+2026-12-06 10:21:56   -> unstructured_50 s2: acc 97.52% | size 50.3102 MB | 1.87x | agree 98.93%
+2026-12-06 10:21:56 [prune s2] structured_50
+2026-12-06 10:22:00     channel ratio 0.2929 -> parameter sparsity 49.96%
+2026-12-06 10:22:20   [structured_50 oneshot] start val 10.18%
+2026-12-06 10:24:01   [structured_50 oneshot] epoch 1/5 loss 0.3706 val 92.04% (94.1s)
+2026-12-06 10:25:41   [structured_50 oneshot] epoch 2/5 loss 0.1871 val 93.10% (94.1s)
+2026-12-06 10:27:22   [structured_50 oneshot] epoch 3/5 loss 0.1372 val 94.44% (94.1s)
+2026-12-06 10:29:02   [structured_50 oneshot] epoch 4/5 loss 0.1083 val 94.30% (94.1s)
+2026-12-06 10:30:43   [structured_50 oneshot] epoch 5/5 loss 0.0875 val 95.28% (94.1s)
+2026-12-06 10:30:49     structured_50 oneshot: val 95.28%
+2026-12-06 10:31:03   -> structured_50 s2: acc 94.64% | size 47.2437 MB | 2.00x | agree 95.27%
+2026-12-06 10:31:03 [kmeans s1] kmeans_4
+2026-12-06 10:31:34   [kmeans_4] start val 12.86%
+2026-12-06 10:34:19   [kmeans_4] epoch 1/3 loss 0.0131 val 97.48% (155.5s)
+2026-12-06 10:37:04   [kmeans_4] epoch 2/3 loss 0.0117 val 97.52% (155.5s)
+2026-12-06 10:39:49   [kmeans_4] epoch 3/3 loss 0.0123 val 97.52% (155.5s)
+2026-12-06 10:40:18   -> kmeans_4 s1: acc 97.17% | size 12.1662 MB | 7.75x | agree 98.73%
+2026-12-06 10:40:18 [kmeans s2] kmeans_4
+2026-12-06 10:40:49   [kmeans_4] start val 12.88%
+2026-12-06 10:43:33   [kmeans_4] epoch 1/3 loss 0.0121 val 97.44% (155.1s)
+2026-12-06 10:46:17   [kmeans_4] epoch 2/3 loss 0.0117 val 97.56% (155.0s)
+2026-12-06 10:49:02   [kmeans_4] epoch 3/3 loss 0.0116 val 97.46% (155.4s)
+2026-12-06 10:49:31   -> kmeans_4 s2: acc 97.15% | size 12.1662 MB | 7.75x | agree 98.74%
+2026-12-06 10:49:31 ##### stage seeds done in 61.5 min
+2026-12-06 10:49:31 ##### stage latency
+2026-12-06 10:49:31 [latency] CPU, batch 1, 4 threads, median of 200 runs
+2026-12-06 10:49:45   fp32: CPU 48.621 ms, GPU 4.405 ms
+2026-12-06 10:49:48   int8_int: CPU 13.866 ms
+2026-12-06 10:50:34   int8_ptq: CPU 178.011 ms
+2026-12-06 10:50:38   int8_qat: CPU 14.940 ms
+2026-12-06 10:50:48   kmeans_2: CPU 41.478 ms, GPU 4.212 ms
+2026-12-06 10:50:59   kmeans_4: CPU 40.553 ms, GPU 4.432 ms
+2026-12-06 10:51:09   kmeans_8: CPU 39.571 ms, GPU 4.207 ms
+2026-12-06 10:51:19   structured_25: CPU 37.540 ms, GPU 3.898 ms
+2026-12-06 10:51:27   structured_50: CPU 28.181 ms, GPU 3.701 ms
+2026-12-06 10:51:32   structured_75: CPU 17.233 ms, GPU 3.854 ms
+2026-12-06 10:51:43   unstructured_25: CPU 40.725 ms, GPU 4.283 ms
+2026-12-06 10:51:53   unstructured_50: CPU 41.641 ms, GPU 4.204 ms
+2026-12-06 10:52:04   unstructured_75: CPU 41.338 ms, GPU 4.575 ms
+2026-12-06 10:52:04 ##### stage latency done in 2.6 min
+2026-12-06 10:52:04 All requested stages finished in 335.0 min
+2026-12-06 13:43:19 === resnet50 | device cuda | smoke=False | data {'train': 45000, 'val': 5000, 'test': 10000}
+2026-12-06 13:43:19 ##### stage latency
+2026-12-06 13:43:19 [latency] CPU, batch 1, 4 threads, median of 200 runs
+2026-12-06 13:43:30   fp32: CPU 40.450 ms, GPU 4.147 ms
+2026-12-06 13:43:34   int8_int: CPU 15.258 ms
+2026-12-06 13:44:19   int8_ptq: CPU 174.707 ms
+2026-12-06 13:44:23   int8_qat: CPU 14.668 ms
+2026-12-06 13:44:34   kmeans_2: CPU 40.414 ms, GPU 4.022 ms
+2026-12-06 13:44:44   kmeans_4: CPU 41.015 ms, GPU 3.962 ms
+2026-12-06 13:44:55   kmeans_8: CPU 41.129 ms, GPU 3.987 ms
+2026-12-06 13:45:05   structured_25: CPU 35.424 ms, GPU 3.767 ms
+2026-12-06 13:45:12   structured_50: CPU 28.001 ms, GPU 3.394 ms
+2026-12-06 13:45:17   structured_75: CPU 15.214 ms, GPU 3.026 ms
+2026-12-06 13:45:28   unstructured_25: CPU 42.277 ms, GPU 3.962 ms
+2026-12-06 13:45:38   unstructured_50: CPU 40.106 ms, GPU 3.919 ms
+2026-12-06 13:45:49   unstructured_75: CPU 40.849 ms, GPU 3.986 ms
+2026-12-06 13:45:49 ##### stage latency done in 2.5 min
+2026-12-06 13:45:49 All requested stages finished in 2.5 min
+2026-12-06 13:49:30 === resnet50 | device cuda | smoke=False | data {'train': 45000, 'val': 5000, 'test': 10000}
+2026-12-06 17:19:25 === resnet50 | device cuda | smoke=False | data {'train': 45000, 'val': 5000, 'test': 10000}
+2026-12-06 17:23:19 === resnet50 | device cuda | smoke=False | data {'train': 45000, 'val': 5000, 'test': 10000}
+2026-12-06 19:20:10 === resnet50 | device cuda | smoke=False | data {'train': 45000, 'val': 5000, 'test': 10000}

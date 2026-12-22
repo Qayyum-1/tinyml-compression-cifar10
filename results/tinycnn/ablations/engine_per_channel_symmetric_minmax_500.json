@@ -1,0 +1,14 @@
+{
+  "ablation": "own engine weight scheme/calibration",
+  "row": "engine_per_channel_symmetric_minmax_500",
+  "scheme": "per_channel_symmetric",
+  "method": "minmax",
+  "calib_images": 500,
+  "accuracy": 75.39,
+  "storage_bytes": 137753,
+  "baseline_seed": 0,
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401"
+}

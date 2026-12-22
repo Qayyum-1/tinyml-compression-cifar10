@@ -1,0 +1,13 @@
+{
+  "ablation": "INT8 granularity/calibration",
+  "row": "int8_pertensor_histogram_2000",
+  "per_channel": false,
+  "observer": "histogram",
+  "calib_images": 2000,
+  "accuracy": 97.14,
+  "baseline_seed": 0,
+  "cfg_hash": "a3ba4835c4",
+  "smoke": false,
+  "model": "resnet50",
+  "baseline_run_id": "54cfa16abbc44c14b272495d7c6b126e"
+}

@@ -1,0 +1,150 @@
+{
+  "row": "int8_int",
+  "seed": 1,
+  "baseline_seed": 1,
+  "accuracy": 74.21,
+  "accuracy_drop_pp": 0.15000000000000568,
+  "accuracy_no_recovery": null,
+  "size_bytes": 137753,
+  "size_mb": 0.137753,
+  "compression_ratio": 3.97447605496795,
+  "checks": {
+    "output_shape": [
+      256,
+      10
+    ],
+    "finite": true,
+    "max_abs_logit_diff": 0.3514418601989746,
+    "logit_cosine": 0.9996730089187622,
+    "fixed_batch_top1_agree_pct": 98.4375,
+    "test_top1_agree_pct": 98.11999797821045
+  },
+  "checkpoint": ".\\checkpoints\\tinycnn\\s1\\int8_engine_spec.pt",
+  "checkpoint_kind": "engine",
+  "minutes": 0.53,
+  "calibration": "min/max over 2000 validation images",
+  "weights": "per-channel symmetric int8, activations asymmetric uint8",
+  "qparam_table": [
+    {
+      "tensor": "input",
+      "scale": 0.00392156862745098,
+      "zero_point": 0
+    },
+    {
+      "tensor": "conv1 output",
+      "scale": 0.022787127775304457,
+      "zero_point": 0,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.0017434409049552257,
+      "weight_scale_max": 0.009896221123342439,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 1135058759,
+      "shift_example": 41,
+      "int32_bias_min": -75240,
+      "int32_bias_max": 62400
+    },
+    {
+      "tensor": "conv2 output",
+      "scale": 0.03668058806774663,
+      "zero_point": 0,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.00038746530263442694,
+      "weight_scale_max": 0.006569078588110256,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 1403913189,
+      "shift_example": 39,
+      "int32_bias_min": -8160,
+      "int32_bias_max": 8340
+    },
+    {
+      "tensor": "fc1 output",
+      "scale": 0.06168295542399089,
+      "zero_point": 0,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.00011288907056249032,
+      "weight_scale_max": 0.002113334775909664,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 1727766433,
+      "shift_example": 41,
+      "int32_bias_min": -3165,
+      "int32_bias_max": 7545
+    },
+    {
+      "tensor": "fc2 output",
+      "scale": 0.12406427346023859,
+      "zero_point": 105,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.00362168428466076,
+      "weight_scale_max": 0.007163364117539774,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 2146746256,
+      "shift_example": 40,
+      "int32_bias_min": -1476,
+      "int32_bias_max": 1722
+    }
+  ],
+  "int_vs_sim_max_lsb": 0.0,
+  "int_vs_sim_exact_pct": 100.0,
+  "error_vs_fp32": {
+    "mse": 0.0077816621409454965,
+    "max_abs_err": 1.5330171024098114,
+    "sqnr_db": 31.83189630508423,
+    "cosine": 0.9996726427916742
+  },
+  "layer_sqnr_db": {
+    "conv1": 36.996376514434814,
+    "conv2": 32.40039348602295,
+    "fc1": 32.7143931388855,
+    "fc2": 31.906747817993164
+  },
+  "example": {
+    "label": 3,
+    "int8_output": [
+      87,
+      82,
+      97,
+      158,
+      94,
+      147,
+      106,
+      102,
+      118,
+      76
+    ],
+    "dequantized_logits": [
+      -2.2331569222842944,
+      -2.8534782895854875,
+      -0.9925141876819087,
+      6.575406493392645,
+      -1.3647070080626245,
+      5.210699485330021,
+      0.12406427346023859,
+      -0.37219282038071577,
+      1.6128355549831017,
+      -3.597863930346919
+    ],
+    "fp32_logits": [
+      -2.399390459060669,
+      -2.9193592071533203,
+      -1.0169291496276855,
+      6.60703182220459,
+      -1.1874057054519653,
+      5.339165210723877,
+      0.02299320325255394,
+      -0.4081236720085144,
+      1.6040388345718384,
+      -3.5137741565704346
+    ],
+    "output_scale": 0.12406427346023859,
+    "output_zero_point": 105
+  },
+  "accumulator_dtype": "int32",
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "64563d0d6207428584102d887e010e56"
+}

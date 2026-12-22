@@ -1,0 +1,82 @@
+{
+  "row": "int8_ptq",
+  "seed": 0,
+  "baseline_seed": 0,
+  "accuracy": 97.28,
+  "accuracy_drop_pp": 0.37000000000000455,
+  "accuracy_no_recovery": null,
+  "size_bytes": 23688237.0,
+  "size_mb": 23.688237,
+  "compression_ratio": 3.982000348949565,
+  "checks": {
+    "output_shape": [
+      256,
+      10
+    ],
+    "finite": true,
+    "max_abs_logit_diff": 3.1874122619628906,
+    "logit_cosine": 0.9962102770805359,
+    "fixed_batch_top1_agree_pct": 100.0,
+    "test_top1_agree_pct": 99.02999997138977
+  },
+  "checkpoint": "",
+  "checkpoint_kind": "none",
+  "minutes": 12.69,
+  "note": "simulated INT8: quantize/dequantize around FP32 ops, same scales as the integer row",
+  "qparams": [
+    {
+      "layer": "conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.2521550953388214,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0018403064459562302,
+      "w_scale_max": 0.01836317405104637
+    },
+    {
+      "layer": "layer1.0.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.1089809238910675,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0011098633985966444,
+      "w_scale_max": 0.014665991999208927
+    },
+    {
+      "layer": "layer1.0.conv2",
+      "type": "ConvReLU2d",
+      "out_scale": 0.15037105977535248,
+      "out_zero_point": 0,
+      "w_scale_min": 0.00025655250647105277,
+      "w_scale_max": 0.004343154840171337
+    },
+    {
+      "layer": "layer1.0.conv3",
+      "type": "Conv2d",
+      "out_scale": 0.22149154543876648,
+      "out_zero_point": 67,
+      "w_scale_min": 1.1920928955078125e-07,
+      "w_scale_max": 0.013967681676149368
+    },
+    {
+      "layer": "layer1.0.downsample.0",
+      "type": "Conv2d",
+      "out_scale": 0.40034905076026917,
+      "out_zero_point": 82,
+      "w_scale_min": 1.1920928955078125e-07,
+      "w_scale_max": 0.016914386302232742
+    },
+    {
+      "layer": "layer1.1.conv1",
+      "type": "ConvReLU2d",
+      "out_scale": 0.10550221800804138,
+      "out_zero_point": 0,
+      "w_scale_min": 1.1920928955078125e-07,
+      "w_scale_max": 0.029706094413995743
+    }
+  ],
+  "cfg_hash": "a3ba4835c4",
+  "smoke": false,
+  "model": "resnet50",
+  "baseline_run_id": "54cfa16abbc44c14b272495d7c6b126e",
+  "latency_ms_cpu": 174.70659999889904,
+  "latency_threads": 4
+}

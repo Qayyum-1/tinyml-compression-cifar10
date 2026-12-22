@@ -1,0 +1,8 @@
+# Install PyTorch FIRST, with CUDA 12.4 (see README):
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu124
+# then:  pip install -r requirements.txt
+# These are the exact versions the code was tested with.
+torch-pruning==1.6.1
+torchprofile==0.1.0
+numpy==2.4.6
+matplotlib==3.11.2

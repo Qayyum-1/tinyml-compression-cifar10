@@ -1,0 +1,111 @@
+{
+  "ablation": "recovery recipe",
+  "row": "recovery_lr_rewind_kd",
+  "mode": "lr_rewind",
+  "kd": true,
+  "val_acc": 75.5,
+  "accuracy": 75.17,
+  "accuracy_no_recovery": 75.08,
+  "history": [
+    {
+      "epoch": 0,
+      "val_acc": 75.34
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.08581551445642767,
+      "sec": 1.0,
+      "val_acc": 75.4
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.08141403025456644,
+      "sec": 1.0,
+      "val_acc": 75.36
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.08076419859615147,
+      "sec": 1.0,
+      "val_acc": 75.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0797736121293826,
+      "sec": 1.0,
+      "val_acc": 75.18
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.07920169061914809,
+      "sec": 1.0,
+      "val_acc": 75.28
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0790238946230493,
+      "sec": 1.0,
+      "val_acc": 75.26
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.07859120156053465,
+      "sec": 1.0,
+      "val_acc": 75.14
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.07745288415384768,
+      "sec": 1.0,
+      "val_acc": 75.28
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.07780970828315811,
+      "sec": 1.0,
+      "val_acc": 75.38
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.07684820321550397,
+      "sec": 1.0,
+      "val_acc": 75.32
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.07719338755322318,
+      "sec": 1.1,
+      "val_acc": 75.38
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.07640671293832298,
+      "sec": 1.0,
+      "val_acc": 75.44
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.07637925892856047,
+      "sec": 1.0,
+      "val_acc": 75.42
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.07638371868478266,
+      "sec": 1.1,
+      "val_acc": 75.48
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.07662561996455206,
+      "sec": 1.1,
+      "val_acc": 75.46
+    }
+  ],
+  "minutes": 0.26,
+  "baseline_seed": 0,
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401"
+}

@@ -1,0 +1,37 @@
+{
+  "ablation": "layer sensitivity",
+  "row": "sensitivity",
+  "val_baseline": 75.64,
+  "scan": {
+    "features.0": {
+      "0.25": 72.84,
+      "0.5": 54.12,
+      "0.75": 21.94,
+      "0.9": 23.2
+    },
+    "features.3": {
+      "0.25": 75.38,
+      "0.5": 74.3,
+      "0.75": 60.34,
+      "0.9": 35.8
+    },
+    "classifier.0": {
+      "0.25": 75.42,
+      "0.5": 75.1,
+      "0.75": 71.84,
+      "0.9": 54.5
+    },
+    "classifier.2": {
+      "0.25": 75.16,
+      "0.5": 71.6,
+      "0.75": 63.5,
+      "0.9": 51.98
+    }
+  },
+  "val_images": 5000,
+  "baseline_seed": 0,
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401"
+}

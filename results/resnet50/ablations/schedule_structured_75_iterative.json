@@ -1,0 +1,14 @@
+{
+  "ablation": "one-shot vs iterative",
+  "row": "structured_75",
+  "schedule": "iterative",
+  "val_acc": 85.94,
+  "accuracy": 85.59,
+  "accuracy_no_recovery": 10.0,
+  "sparsity": 75.08128644884707,
+  "baseline_seed": 0,
+  "cfg_hash": "a3ba4835c4",
+  "smoke": false,
+  "model": "resnet50",
+  "baseline_run_id": "54cfa16abbc44c14b272495d7c6b126e"
+}

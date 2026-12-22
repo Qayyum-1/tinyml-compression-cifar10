@@ -1,0 +1,13 @@
+{
+  "ablation": "k-means init",
+  "row": "kmeans_init_linear_4",
+  "bits": 4,
+  "init": "linear",
+  "accuracy": 72.77,
+  "weight_mse": 3.345085043607015e-05,
+  "baseline_seed": 0,
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401"
+}

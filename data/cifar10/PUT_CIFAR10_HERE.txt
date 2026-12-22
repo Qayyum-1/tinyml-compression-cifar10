@@ -1,0 +1,2 @@
+Put cifar-10-python.tar.gz here (from https://www.cs.toronto.edu/~kriz/cifar.html).
+The code extracts it automatically the first time it runs.

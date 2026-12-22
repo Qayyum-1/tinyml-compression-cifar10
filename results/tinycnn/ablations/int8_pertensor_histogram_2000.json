@@ -1,0 +1,13 @@
+{
+  "ablation": "INT8 granularity/calibration",
+  "row": "int8_pertensor_histogram_2000",
+  "per_channel": false,
+  "observer": "histogram",
+  "calib_images": 2000,
+  "accuracy": 75.03,
+  "baseline_seed": 0,
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401"
+}

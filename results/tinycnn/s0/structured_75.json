@@ -1,0 +1,162 @@
+{
+  "row": "structured_75",
+  "seed": 0,
+  "baseline_seed": 0,
+  "accuracy": 70.86,
+  "accuracy_drop_pp": 4.510000000000005,
+  "accuracy_no_recovery": 31.75,
+  "size_bytes": 138088,
+  "size_mb": 0.138088,
+  "compression_ratio": 3.964834018886507,
+  "checks": {
+    "output_shape": [
+      256,
+      10
+    ],
+    "finite": true,
+    "max_abs_logit_diff": 4.301553249359131,
+    "logit_cosine": 0.9428179264068604,
+    "fixed_batch_top1_agree_pct": 79.6875,
+    "test_top1_agree_pct": 81.25
+  },
+  "checkpoint": ".\\checkpoints\\tinycnn\\s0\\structured_75.pt",
+  "checkpoint_kind": "float",
+  "minutes": 0.34,
+  "method": "structured",
+  "target_sparsity_pct": 75.0,
+  "schedule": "oneshot",
+  "val_acc": 71.16,
+  "actual_sparsity": {
+    "weight_sparsity_pct": 74.8040248040248,
+    "param_sparsity_pct": 74.77826322018791,
+    "nonzero_weights": 34456,
+    "nonzero_params": 34522,
+    "original_weights": 136752,
+    "original_params": 136874
+  },
+  "sparsity": {
+    "weight_sparsity_pct": 0.0,
+    "param_sparsity_pct": 0.0,
+    "nonzero_params": 34522,
+    "total_params": 34522,
+    "per_layer_sparsity_pct": {
+      "features.0": 0.0,
+      "features.3": 0.0,
+      "classifier.0": 0.0,
+      "classifier.2": 0.0
+    }
+  },
+  "nonzero_params": 34522,
+  "params": 34522,
+  "dense_size_mb": 0.138088,
+  "history": [
+    {
+      "epoch": 0,
+      "val_acc": 31.02
+    },
+    {
+      "epoch": 1,
+      "train_loss": 1.2059761299366965,
+      "sec": 0.7,
+      "val_acc": 65.32
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.0780846444290249,
+      "sec": 0.6,
+      "val_acc": 66.66
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.058998777995422,
+      "sec": 0.6,
+      "val_acc": 66.8
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.033991959869352,
+      "sec": 0.6,
+      "val_acc": 66.04
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.0127536503338066,
+      "sec": 0.6,
+      "val_acc": 67.18
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.0012384243840167,
+      "sec": 0.6,
+      "val_acc": 67.88
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.9842762415565317,
+      "sec": 0.7,
+      "val_acc": 68.62
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.9601236391610909,
+      "sec": 0.6,
+      "val_acc": 66.86
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.9459645778704913,
+      "sec": 0.6,
+      "val_acc": 69.6
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.9281925603195473,
+      "sec": 0.6,
+      "val_acc": 69.82
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.9203836345604682,
+      "sec": 0.6,
+      "val_acc": 70.18
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.9023630641124867,
+      "sec": 0.7,
+      "val_acc": 70.7
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.8957658464412743,
+      "sec": 0.6,
+      "val_acc": 70.86
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.8904289479269262,
+      "sec": 0.7,
+      "val_acc": 71.12
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.8920480695545164,
+      "sec": 0.7,
+      "val_acc": 71.16
+    }
+  ],
+  "macs": 549184,
+  "rebuild_max_abs_diff": 5.125999450683594e-06,
+  "widths": [
+    8,
+    16,
+    32
+  ],
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401",
+  "latency_ms_cpu": 0.10040000051958486,
+  "latency_threads": 4,
+  "latency_ms_gpu": 0.1884160041809082
+}

@@ -1,0 +1,68 @@
+{
+  "row": "int8_qat",
+  "seed": 0,
+  "baseline_seed": 0,
+  "accuracy": 75.31,
+  "accuracy_drop_pp": 0.060000000000002274,
+  "accuracy_no_recovery": null,
+  "size_bytes": 137763.0,
+  "size_mb": 0.137763,
+  "compression_ratio": 3.9741875539876452,
+  "checks": {
+    "output_shape": [
+      256,
+      10
+    ],
+    "finite": true,
+    "max_abs_logit_diff": 0.47507333755493164,
+    "logit_cosine": 0.9993306398391724,
+    "fixed_batch_top1_agree_pct": 98.046875,
+    "test_top1_agree_pct": 97.49000072479248
+  },
+  "checkpoint": ".\\checkpoints\\tinycnn\\s0\\int8_qat.ts",
+  "checkpoint_kind": "torchscript",
+  "minutes": 0.12,
+  "history": [
+    {
+      "epoch": 0,
+      "val_acc": 75.36
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.7241214333776056,
+      "sec": 1.3,
+      "val_acc": 74.94
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7211109578100026,
+      "sec": 1.2,
+      "val_acc": 74.62
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7164614608145168,
+      "sec": 1.2,
+      "val_acc": 75.24
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7105755544455982,
+      "sec": 1.3,
+      "val_acc": 74.88
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.7084910427233433,
+      "sec": 1.2,
+      "val_acc": 75.34
+    }
+  ],
+  "file_size_mb": 0.166864,
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401",
+  "latency_ms_cpu": 0.09340000178781338,
+  "latency_threads": 4
+}

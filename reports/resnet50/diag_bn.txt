@@ -1,0 +1,12 @@
+Files already downloaded and verified
+Files already downloaded and verified
+=== resnet50 | device cuda | smoke=False | data {'train': 45000, 'val': 5000, 'test': 10000}
+BN channels: 26560, with stored variance < 1e-3: 20, < 1e-5: 19, smallest 5.61e-45
+All accuracies below are on the 5000 VALIDATION images.
+
+FP32 baseline                                  98.04%
+k-means 8-bit (ours, per layer)                10.20%  -> after BN re-estimation only:  96.98%
+k-means 4-bit (ours, per layer)                12.82%  -> after BN re-estimation only:  96.26%
+uniform 8-bit per-tensor (no BN folding)       98.00%  -> after BN re-estimation only:  97.00%
+uniform 8-bit per-channel (no BN folding)      98.02%  -> after BN re-estimation only:  97.14%
+structured pruning 25% (L1)                    11.52%  -> after BN re-estimation only:  86.54%

@@ -1,0 +1,7 @@
+# Large or generated files: recreated by running the code (see README)
+checkpoints/
+smoke_run/
+data/cifar10/*
+!data/cifar10/PUT_CIFAR10_HERE.txt
+__pycache__/
+*.pyc

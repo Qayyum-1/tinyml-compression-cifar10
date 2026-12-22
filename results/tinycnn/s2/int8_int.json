@@ -1,0 +1,150 @@
+{
+  "row": "int8_int",
+  "seed": 2,
+  "baseline_seed": 2,
+  "accuracy": 75.82,
+  "accuracy_drop_pp": 0.060000000000002274,
+  "accuracy_no_recovery": null,
+  "size_bytes": 137753,
+  "size_mb": 0.137753,
+  "compression_ratio": 3.97447605496795,
+  "checks": {
+    "output_shape": [
+      256,
+      10
+    ],
+    "finite": true,
+    "max_abs_logit_diff": 0.2857391834259033,
+    "logit_cosine": 0.9997624158859253,
+    "fixed_batch_top1_agree_pct": 98.828125,
+    "test_top1_agree_pct": 98.40999841690063
+  },
+  "checkpoint": ".\\checkpoints\\tinycnn\\s2\\int8_engine_spec.pt",
+  "checkpoint_kind": "engine",
+  "minutes": 0.51,
+  "calibration": "min/max over 2000 validation images",
+  "weights": "per-channel symmetric int8, activations asymmetric uint8",
+  "qparam_table": [
+    {
+      "tensor": "input",
+      "scale": 0.00392156862745098,
+      "zero_point": 0
+    },
+    {
+      "tensor": "conv1 output",
+      "scale": 0.020427221410414753,
+      "zero_point": 0,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.0007664364740604491,
+      "weight_scale_max": 0.010147446722496213,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 1626729361,
+      "shift_example": 40,
+      "int32_bias_min": -35670,
+      "int32_bias_max": 16594
+    },
+    {
+      "tensor": "conv2 output",
+      "scale": 0.031480863982555916,
+      "zero_point": 0,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.0012201899149286465,
+      "weight_scale_max": 0.004532477048438365,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 1174994113,
+      "shift_example": 39,
+      "int32_bias_min": -6537,
+      "int32_bias_max": 16754
+    },
+    {
+      "tensor": "fc1 output",
+      "scale": 0.049727529637953814,
+      "zero_point": 0,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.00011439025255404119,
+      "weight_scale_max": 0.001980587018756416,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 1772134210,
+      "shift_example": 41,
+      "int32_bias_min": -4954,
+      "int32_bias_max": 6707
+    },
+    {
+      "tensor": "fc2 output",
+      "scale": 0.11962735793169807,
+      "zero_point": 99,
+      "weight_scheme": "per_channel_symmetric",
+      "weight_scale_min": 0.0037883799376450186,
+      "weight_scale_max": 0.006897863909954161,
+      "weight_zero_point_min": 0,
+      "weight_zero_point_max": 0,
+      "M0_example": 1129333024,
+      "shift_example": 39,
+      "int32_bias_min": -1545,
+      "int32_bias_max": 1849
+    }
+  ],
+  "int_vs_sim_max_lsb": 0.0,
+  "int_vs_sim_exact_pct": 100.0,
+  "error_vs_fp32": {
+    "mse": 0.005488214810229554,
+    "max_abs_err": 0.7938010496251717,
+    "sqnr_db": 33.47017526626587,
+    "cosine": 0.9997805803504329
+  },
+  "layer_sqnr_db": {
+    "conv1": 38.600873947143555,
+    "conv2": 33.46546411514282,
+    "fc1": 35.498831272125244,
+    "fc2": 33.568222522735596
+  },
+  "example": {
+    "label": 3,
+    "int8_output": [
+      76,
+      84,
+      99,
+      143,
+      88,
+      143,
+      110,
+      81,
+      102,
+      61
+    ],
+    "dequantized_logits": [
+      -2.7514292324290555,
+      -1.7944103689754711,
+      0.0,
+      5.263603748994715,
+      -1.3159009372486787,
+      5.263603748994715,
+      1.3159009372486787,
+      -2.153292442770565,
+      0.3588820737950942,
+      -4.545839601404527
+    ],
+    "fp32_logits": [
+      -2.802935838699341,
+      -1.6544604301452637,
+      -0.06324449926614761,
+      5.311095237731934,
+      -1.366642951965332,
+      5.260416507720947,
+      1.2524317502975464,
+      -2.159088134765625,
+      0.43514561653137207,
+      -4.442845344543457
+    ],
+    "output_scale": 0.11962735793169807,
+    "output_zero_point": 99
+  },
+  "accumulator_dtype": "int32",
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "642000c6f223461cbcb5392be92b2a4f"
+}

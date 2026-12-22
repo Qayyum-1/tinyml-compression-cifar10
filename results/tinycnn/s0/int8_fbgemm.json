@@ -1,0 +1,72 @@
+{
+  "row": "int8_fbgemm",
+  "seed": 0,
+  "baseline_seed": 0,
+  "accuracy": 75.07,
+  "accuracy_drop_pp": 0.30000000000001137,
+  "accuracy_no_recovery": null,
+  "size_bytes": 137763.0,
+  "size_mb": 0.137763,
+  "compression_ratio": 3.9741875539876452,
+  "checks": {
+    "output_shape": [
+      256,
+      10
+    ],
+    "finite": true,
+    "max_abs_logit_diff": 0.42058682441711426,
+    "logit_cosine": 0.9994666576385498,
+    "fixed_batch_top1_agree_pct": 98.046875,
+    "test_top1_agree_pct": 97.50999808311462
+  },
+  "checkpoint": ".\\checkpoints\\tinycnn\\s0\\int8_fbgemm.ts",
+  "checkpoint_kind": "torchscript",
+  "minutes": 0.06,
+  "note": "PyTorch x86/fbgemm INT8 kernels",
+  "qparams": [
+    {
+      "layer": "features.0",
+      "type": "ConvReLU2d",
+      "out_scale": 0.03053189255297184,
+      "out_zero_point": 0,
+      "w_scale_min": 0.002487288322299719,
+      "w_scale_max": 0.008795643225312233
+    },
+    {
+      "layer": "features.3",
+      "type": "ConvReLU2d",
+      "out_scale": 0.0436113178730011,
+      "out_zero_point": 0,
+      "w_scale_min": 0.0017909185262396932,
+      "w_scale_max": 0.006120533682405949
+    },
+    {
+      "layer": "classifier.0",
+      "type": "LinearReLU",
+      "out_scale": 0.09241808205842972,
+      "out_zero_point": 0,
+      "w_scale_min": 0.00013601126556750387,
+      "w_scale_max": 0.002245257142931223
+    },
+    {
+      "layer": "classifier.2",
+      "type": "Linear",
+      "out_scale": 0.2351030558347702,
+      "out_zero_point": 55,
+      "w_scale_min": 0.0035619810223579407,
+      "w_scale_max": 0.006325953174382448
+    }
+  ],
+  "interpreter_check": {
+    "images": 2000,
+    "top1_agree_pct": 99.80000257492065,
+    "max_abs_diff_lsb": 1.0000019014420474
+  },
+  "file_size_mb": 0.165543,
+  "cfg_hash": "01cd3ab74b",
+  "smoke": false,
+  "model": "tinycnn",
+  "baseline_run_id": "e6fb7b9927d9464a826c37a1f2d3b401",
+  "latency_ms_cpu": 0.1005000012810342,
+  "latency_threads": 4
+}

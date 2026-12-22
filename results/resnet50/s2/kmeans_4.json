@@ -1,0 +1,493 @@
+{
+  "row": "kmeans_4",
+  "seed": 2,
+  "baseline_seed": 0,
+  "accuracy": 97.15,
+  "accuracy_drop_pp": 0.5,
+  "accuracy_no_recovery": 12.55,
+  "size_bytes": 12166152.0,
+  "size_mb": 12.166152,
+  "compression_ratio": 7.753196573575606,
+  "checks": {
+    "output_shape": [
+      256,
+      10
+    ],
+    "finite": true,
+    "max_abs_logit_diff": 6.094088554382324,
+    "logit_cosine": 0.9913778305053711,
+    "fixed_batch_top1_agree_pct": 99.21875,
+    "test_top1_agree_pct": 98.73999953269958
+  },
+  "checkpoint": ".\\checkpoints\\resnet50\\s2\\kmeans_4.pt",
+  "checkpoint_kind": "float",
+  "minutes": 9.22,
+  "bits": 4,
+  "centroids_per_layer": 16,
+  "layers": {
+    "conv1": {
+      "weights": 9408,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 37632,
+      "index_bytes": 4704.0
+    },
+    "layer1.0.conv1": {
+      "weights": 4096,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 16384,
+      "index_bytes": 2048.0
+    },
+    "layer1.0.conv2": {
+      "weights": 36864,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 147456,
+      "index_bytes": 18432.0
+    },
+    "layer1.0.conv3": {
+      "weights": 16384,
+      "centroids": 16,
+      "unique_values": 15,
+      "codebook_bytes": 64,
+      "index_bits": 65536,
+      "index_bytes": 8192.0
+    },
+    "layer1.0.downsample.0": {
+      "weights": 16384,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 65536,
+      "index_bytes": 8192.0
+    },
+    "layer1.1.conv1": {
+      "weights": 16384,
+      "centroids": 16,
+      "unique_values": 15,
+      "codebook_bytes": 64,
+      "index_bits": 65536,
+      "index_bytes": 8192.0
+    },
+    "layer1.1.conv2": {
+      "weights": 36864,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 147456,
+      "index_bytes": 18432.0
+    },
+    "layer1.1.conv3": {
+      "weights": 16384,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 65536,
+      "index_bytes": 8192.0
+    },
+    "layer1.2.conv1": {
+      "weights": 16384,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 65536,
+      "index_bytes": 8192.0
+    },
+    "layer1.2.conv2": {
+      "weights": 36864,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 147456,
+      "index_bytes": 18432.0
+    },
+    "layer1.2.conv3": {
+      "weights": 16384,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 65536,
+      "index_bytes": 8192.0
+    },
+    "layer2.0.conv1": {
+      "weights": 32768,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 131072,
+      "index_bytes": 16384.0
+    },
+    "layer2.0.conv2": {
+      "weights": 147456,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 589824,
+      "index_bytes": 73728.0
+    },
+    "layer2.0.conv3": {
+      "weights": 65536,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 262144,
+      "index_bytes": 32768.0
+    },
+    "layer2.0.downsample.0": {
+      "weights": 131072,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 524288,
+      "index_bytes": 65536.0
+    },
+    "layer2.1.conv1": {
+      "weights": 65536,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 262144,
+      "index_bytes": 32768.0
+    },
+    "layer2.1.conv2": {
+      "weights": 147456,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 589824,
+      "index_bytes": 73728.0
+    },
+    "layer2.1.conv3": {
+      "weights": 65536,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 262144,
+      "index_bytes": 32768.0
+    },
+    "layer2.2.conv1": {
+      "weights": 65536,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 262144,
+      "index_bytes": 32768.0
+    },
+    "layer2.2.conv2": {
+      "weights": 147456,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 589824,
+      "index_bytes": 73728.0
+    },
+    "layer2.2.conv3": {
+      "weights": 65536,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 262144,
+      "index_bytes": 32768.0
+    },
+    "layer2.3.conv1": {
+      "weights": 65536,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 262144,
+      "index_bytes": 32768.0
+    },
+    "layer2.3.conv2": {
+      "weights": 147456,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 589824,
+      "index_bytes": 73728.0
+    },
+    "layer2.3.conv3": {
+      "weights": 65536,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 262144,
+      "index_bytes": 32768.0
+    },
+    "layer3.0.conv1": {
+      "weights": 131072,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 524288,
+      "index_bytes": 65536.0
+    },
+    "layer3.0.conv2": {
+      "weights": 589824,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 2359296,
+      "index_bytes": 294912.0
+    },
+    "layer3.0.conv3": {
+      "weights": 262144,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 1048576,
+      "index_bytes": 131072.0
+    },
+    "layer3.0.downsample.0": {
+      "weights": 524288,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 2097152,
+      "index_bytes": 262144.0
+    },
+    "layer3.1.conv1": {
+      "weights": 262144,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 1048576,
+      "index_bytes": 131072.0
+    },
+    "layer3.1.conv2": {
+      "weights": 589824,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 2359296,
+      "index_bytes": 294912.0
+    },
+    "layer3.1.conv3": {
+      "weights": 262144,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 1048576,
+      "index_bytes": 131072.0
+    },
+    "layer3.2.conv1": {
+      "weights": 262144,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 1048576,
+      "index_bytes": 131072.0
+    },
+    "layer3.2.conv2": {
+      "weights": 589824,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 2359296,
+      "index_bytes": 294912.0
+    },
+    "layer3.2.conv3": {
+      "weights": 262144,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 1048576,
+      "index_bytes": 131072.0
+    },
+    "layer3.3.conv1": {
+      "weights": 262144,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 1048576,
+      "index_bytes": 131072.0
+    },
+    "layer3.3.conv2": {
+      "weights": 589824,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 2359296,
+      "index_bytes": 294912.0
+    },
+    "layer3.3.conv3": {
+      "weights": 262144,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 1048576,
+      "index_bytes": 131072.0
+    },
+    "layer3.4.conv1": {
+      "weights": 262144,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 1048576,
+      "index_bytes": 131072.0
+    },
+    "layer3.4.conv2": {
+      "weights": 589824,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 2359296,
+      "index_bytes": 294912.0
+    },
+    "layer3.4.conv3": {
+      "weights": 262144,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 1048576,
+      "index_bytes": 131072.0
+    },
+    "layer3.5.conv1": {
+      "weights": 262144,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 1048576,
+      "index_bytes": 131072.0
+    },
+    "layer3.5.conv2": {
+      "weights": 589824,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 2359296,
+      "index_bytes": 294912.0
+    },
+    "layer3.5.conv3": {
+      "weights": 262144,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 1048576,
+      "index_bytes": 131072.0
+    },
+    "layer4.0.conv1": {
+      "weights": 524288,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 2097152,
+      "index_bytes": 262144.0
+    },
+    "layer4.0.conv2": {
+      "weights": 2359296,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 9437184,
+      "index_bytes": 1179648.0
+    },
+    "layer4.0.conv3": {
+      "weights": 1048576,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 4194304,
+      "index_bytes": 524288.0
+    },
+    "layer4.0.downsample.0": {
+      "weights": 2097152,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 8388608,
+      "index_bytes": 1048576.0
+    },
+    "layer4.1.conv1": {
+      "weights": 1048576,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 4194304,
+      "index_bytes": 524288.0
+    },
+    "layer4.1.conv2": {
+      "weights": 2359296,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 9437184,
+      "index_bytes": 1179648.0
+    },
+    "layer4.1.conv3": {
+      "weights": 1048576,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 4194304,
+      "index_bytes": 524288.0
+    },
+    "layer4.2.conv1": {
+      "weights": 1048576,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 4194304,
+      "index_bytes": 524288.0
+    },
+    "layer4.2.conv2": {
+      "weights": 2359296,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 9437184,
+      "index_bytes": 1179648.0
+    },
+    "layer4.2.conv3": {
+      "weights": 1048576,
+      "centroids": 16,
+      "unique_values": 16,
+      "codebook_bytes": 64,
+      "index_bits": 4194304,
+      "index_bytes": 524288.0
+    },
+    "fc": {
+      "weights": 20480,
+      "centroids": 16,
+      "unique_values": 15,
+      "codebook_bytes": 64,
+      "index_bits": 81920,
+      "index_bytes": 10240.0
+    }
+  },
+  "codebook_bytes_total": 3456,
+  "index_bytes_total": 11737696.0,
+  "unique_values_total": 861,
+  "val_acc": 97.56,
+  "history": [
+    {
+      "epoch": 0,
+      "val_acc": 12.88
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.012134027706093524,
+      "sec": 155.1,
+      "val_acc": 97.44
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.011686120751270148,
+      "sec": 155.0,
+      "val_acc": 97.56
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.01156732867643102,
+      "sec": 155.4,
+      "val_acc": 97.46
+    }
+  ],
+  "cfg_hash": "a3ba4835c4",
+  "smoke": false,
+  "model": "resnet50",
+  "baseline_run_id": "54cfa16abbc44c14b272495d7c6b126e"
+}

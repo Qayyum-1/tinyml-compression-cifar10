@@ -1,0 +1,16 @@
+Files already downloaded and verified
+Files already downloaded and verified
+=== resnet50 | device cuda | smoke=False | data {'train': 45000, 'val': 5000, 'test': 10000}
+dead BN channels: 19; of these, filters with ALL weights exactly 0: 0
+exactly-zero weights in the whole model: 0 of 23,475,392 (0.000%)
+
+All accuracies on the 5000 VALIDATION images, no recovery, no BN re-estimation.
+k-means 8-bit, plain (as in the run)           10.20%
+k-means 8-bit, exact zeros kept at 0           10.20%
+k-means 8-bit, centroid nearest 0 pinned to 0  98.06%
+k-means 4-bit, plain (as in the run)           12.94%
+k-means 4-bit, exact zeros kept at 0           12.96%
+k-means 4-bit, centroid nearest 0 pinned to 0  70.78%
+k-means 2-bit, plain (as in the run)           10.00%
+k-means 2-bit, exact zeros kept at 0           10.00%
+k-means 2-bit, centroid nearest 0 pinned to 0  10.12%
